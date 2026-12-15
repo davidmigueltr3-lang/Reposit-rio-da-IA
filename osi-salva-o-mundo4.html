@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#111"><title>Osi Salva o Mundo - Ositec Solar</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+html,body{margin:0;height:100%;background:#111;font-family:system-ui,Arial,sans-serif;color:#fff;overflow:hidden}
+html,body{overscroll-behavior:none}
+canvas{touch-action:none}
+#app{position:relative;display:flex;flex-direction:column;height:100%;padding-top:env(safe-area-inset-top,0px)}
+#stage{flex:1;position:relative;min-height:0}
+canvas{width:100%;height:100%;object-fit:contain;display:block;background:#222}
+#ui{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px;overflow:auto;background:rgba(0,0,0,.35)}
+.box{background:linear-gradient(160deg,rgba(10,18,40,.96),rgba(22,10,44,.96));border:2px solid #35e0ff;box-shadow:0 0 22px #35e0ff55;border-radius:16px;padding:16px;max-width:520px;width:100%;text-align:center;max-height:100%;overflow:auto}
+h1{color:#ffc400;margin:4px 0 6px;font-size:30px}h2{color:#ffc400;margin:4px 0 6px;font-size:22px}
+p{line-height:1.4;margin:8px 0;font-size:15px}
+.b{display:block;width:100%;margin:8px 0;padding:13px;font-size:17px;font-weight:700;border:0;border-radius:12px;background:#ffc400;color:#222}
+.b.alt{background:linear-gradient(90deg,#1e6bff,#35c8ff);color:#fff}.b:disabled{opacity:.4}
+.it{display:flex;align-items:center;gap:8px;text-align:left;background:#2b2b44;border-radius:10px;padding:8px;margin:6px 0}
+.it div{flex:1;font-size:13px}.it b{font-size:15px}.it button{padding:10px;border:0;border-radius:10px;background:#ffc400;font-weight:700;min-width:84px}.it button:disabled{opacity:.4}
+#ctl{display:none;position:absolute;top:calc(8px + env(safe-area-inset-top,0px));right:calc(10px + env(safe-area-inset-right,0px));z-index:6}
+#ctl button{width:46px;height:46px;border-radius:50%;background:rgba(10,18,40,.6);color:#fff;font-size:20px;border:2px solid #35e0ff}
+#rot{display:none;position:absolute;top:6px;left:0;right:0;text-align:center;font-size:13px;color:#ffd91a;pointer-events:none;z-index:5}
+@media (orientation:portrait){#rot{display:block}}
+@media (max-height:480px){.box{padding:10px}.b{padding:9px;font-size:15px;margin:5px 0}h1{font-size:24px}h2{font-size:19px}p{font-size:13px;margin:5px 0}}
+
+</style></head><body>
+<div id="app"><div id="rot">↻ Gire o celular para jogar melhor</div><div id="stage"><canvas id="cv"></canvas><div id="ui"></div></div>
+<div id="ctl"><button id="bp">⏸</button></div></div>
+<script>
+let W=800;const cv=document.getElementById('cv'),x=cv.getContext('2d'),H=440,GY=335;
+const K=Math.min(window.devicePixelRatio||1,1.5);cv.width=W*K;cv.height=H*K;
+const ui=document.getElementById('ui'),ctl=document.getElementById('ctl');
+const DEF=()=>({sois:0,up:{vida:0,tiro:0,ima:0,pulo:0,esc:0,cor:0,res:0,inv:0},max:1});
+let S=DEF(),st=0;const CH={inf:0,god:0,tiro:0,rs:0};
+try{const o=JSON.parse(localStorage.getItem('osi_save2'));if(o&&o.up){S.sois=o.sois|0;S.max=o.max||1;Object.assign(S.up,o.up)}}catch(e){}
+function save(){try{localStorage.setItem('osi_save2',JSON.stringify(S))}catch(e){}}
+
+const F=[
+{n:'Cidade Suja',sky:['#8d949c','#c9c2b4'],gr:'#4b4b50',len:9000,sp:4.5,
+ intro:'Ano 2150. A cidade neon perdeu o brilho: o céu amanheceu cinza e a fumaça cobre as torres. Ninguém mais lembra como é o brilho do sol de verdade. A Ositec Solar acordou o Osi, seu mascote, para uma missão: espalhar energia limpa! Corra, pule os obstáculos e pegue os ☀️!',
+ fim:'As primeiras ruas estão respirando de novo! Mas a fumaça vem de longe... do Rio das Cinzas.'},
+{n:'Rio Sujo',sky:['#7a8a80','#b5b9a0'],gr:'#3d4a44',len:10500,sp:4.9,
+ intro:'O rio que alimentava a cidade virou uma pista de lixo e óleo. Os peixes sumiram. Osi precisa atravessar as margens sujas e descobrir quem está por trás de tanta poluição.',
+ fim:'Osi achou um papel boiando: uma conta enorme, com um carimbo vermelho. "Alguém lucra com o escuro", pensou ele.'},
+{n:'Floresta Seca',sky:['#9c7a5a','#d2b07a'],gr:'#5a4632',len:12000,sp:5.3,
+ intro:'A floresta virou cinza e seca. Sem árvores, o calor só aumenta e a conta de luz de todo mundo também! A fumaça das fábricas é cada vez mais densa. Siga em frente, Osi!',
+ fim:'Uma folhinha verde nasceu onde o raio do Osi passou. Ainda há esperança! A trilha leva à Fábrica Sombria.'},
+{n:'Fábrica Sombria',sky:['#5c5560','#8c7f86'],gr:'#333038',len:13500,sp:5.7,
+ intro:'Chaminés sem fim cospem fumaça preta. Aqui o ar pesa e os barris tóxicos se acumulam. Dizem que o grande vilão se esconde logo depois dela: a temida Fatura de Luz Alta!',
+ fim:'A porta do covil se abriu. Lá dentro, um papel gigante rosnava: "Todo mundo vai pagar caro... para sempre!"'},
+{n:'Covil da Fatura',sky:['#3a2f45','#7a3f4a'],gr:'#2a2230',len:5000,sp:5.2,boss:1,
+ intro:'É ele: a FATURA DE LUZ ALTA! Quanto mais escuro o mundo, mais ela cresce. Só a luz do sol pode derrotá-la. Seu raio só é liberado quando ela aparecer! Atire, desvie das moedas "R$" e acabe com ela, Osi!',
+ fim:''}];
+
+let mode='ui',ph=0,g=null,held=false,ct=0;
+function show(h,w){ui.innerHTML='<div class="box" style="max-width:'+(w||520)+'px">'+h+'</div>';ui.style.display='flex';ctl.style.display='none'}
+function hide(){ui.style.display='none';ctl.style.display='flex'}
+function menu(){mode='ui';show('<h1>☀️ OSI</h1><p><b>Salve o mundo da poluição!</b><br>Ano 2150 · Ositec Solar</p><p>Moedas: <b>'+S.sois+'</b></p><button class="b" onclick="mapa()">▶ Jogar</button><button class="b alt" onclick="opcoes()">⚙️ Opções</button><button class="b alt" onclick="sair()">🚪 Sair</button>')}
+const PT=[[50,120],[105,85],[165,125],[225,88],[285,120]],ICO=['🏙️','🌊','🌳','🏭','🧾'],ACS=['#35e0ff','#4de6a0','#ffb347','#c26bff','#ff5a6a'];
+function mapa(){mode='ui';let s='<svg viewBox="0 26 340 186" style="width:100%;max-height:64vh;display:block"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16305f"/><stop offset="1" stop-color="#0a1226"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b5b7a"/><stop offset="1" stop-color="#1f3350"/></linearGradient></defs><rect width="340" height="215" rx="12" fill="url(#mg)"/>';
+ for(let i=0;i<30;i++)s+='<circle cx="'+((i*47)%340)+'" cy="'+((i*29)%40)+'" r="'+(i%3?.7:1.2)+'" fill="#fff" opacity=".6"/>';
+ s+='<polygon points="10,115 170,190 170,205 10,130" fill="#0f1d33"/><polygon points="330,115 170,190 170,205 330,130" fill="#0a1426"/><polygon points="170,40 330,115 170,190 10,115" fill="url(#gt)" stroke="#35e0ff" stroke-width="1.2"/><g stroke="#35e0ff" opacity=".18">';
+ for(let k=1;k<8;k++)s+='<line x1="'+(10+20*k)+'" y1="'+(115-9.375*k)+'" x2="'+(170+20*k)+'" y2="'+(190-9.375*k)+'"/><line x1="'+(10+20*k)+'" y1="'+(115+9.375*k)+'" x2="'+(170+20*k)+'" y2="'+(40+9.375*k)+'"/>';
+ s+='</g><polyline points="'+PT.map(q=>q.join()).join(' ')+'" fill="none" stroke="#ffc400" stroke-width="3" stroke-dasharray="7 5"/>';
+ PT.map((q,i)=>i).sort((a,b)=>PT[a][1]-PT[b][1]).forEach(i=>{const cx=PT[i][0],cy=PT[i][1],ok=i+1<=S.max,c=ok?ACS[i]:'#5b6270';
+  s+='<g '+(ok?'onclick="story('+i+')" style="cursor:pointer"':'')+'><ellipse cx="'+cx+'" cy="'+(cy+20)+'" rx="26" ry="6" fill="#000" opacity=".35"/>'
+  +'<polygon points="'+(cx-22)+','+cy+' '+cx+','+(cy+9)+' '+cx+','+(cy+19)+' '+(cx-22)+','+(cy+10)+'" fill="'+(ok?'#1b2a44':'#2c3039')+'"/>'
+  +'<polygon points="'+(cx+22)+','+cy+' '+cx+','+(cy+9)+' '+cx+','+(cy+19)+' '+(cx+22)+','+(cy+10)+'" fill="#0e1830"/>'
+  +'<polygon points="'+cx+','+(cy-9)+' '+(cx+22)+','+cy+' '+cx+','+(cy+9)+' '+(cx-22)+','+cy+'" fill="'+c+'" stroke="#fff" stroke-width="1.5"/>'
+  +'<text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="13">'+(ok?ICO[i]:'🔒')+'</text>'
+  +'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2s" repeatCount="indefinite"/><circle cx="'+cx+'" cy="'+(cy-22)+'" r="10" fill="'+(ok?'#ffc400':'#666')+'" stroke="#fff" stroke-width="2"/><text x="'+cx+'" y="'+(cy-17)+'" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">'+(i+1)+'</text></g>'
+  +'<text x="'+cx+'" y="'+(cy+33)+'" text-anchor="middle" font-size="9" fill="#fff">'+(ok?F[i].n:'???')+'</text></g>'});
+ show('<h2>🗺️ Mapa do Mundo</h2>'+s+'</svg><div style="display:flex;gap:8px"><button class="b alt" onclick="shop()">🛒 Loja</button><button class="b" onclick="menu()">Voltar</button></div>',960)}
+function story(i){ph=i;show('<h2>Fase '+(i+1)+': '+F[i].n+'</h2><p>'+F[i].intro+'</p><button class="b" onclick="start('+i+')">▶ Continuar</button><button class="b alt" onclick="mapa()">Voltar ao mapa</button>')}
+function help(){show('<h2>Como jogar</h2><p>👆 <b>Toque no lado esquerdo</b> da tela: pular. Toque de novo no ar para o pulo duplo (Botas Solares).<br>👉 <b>Segure o lado direito</b>: atirar raios (só liberado na luta contra o chefe final).<br>⏸ Botão no canto: pausar.<br>Pegue os ☀️ para ganhar moedas e gaste na loja.</p><button class="b" onclick="opcoes()">Voltar</button>')}
+function opcoes(){show('<h2>⚙️ Opções</h2><button class="b alt" onclick="tgMus()">🎵 Música: '+(musicOn?'LIGADA':'DESLIGADA')+'</button><button class="b alt" onclick="tgSfx()">🔊 Efeitos: '+(sfxOn?'LIGADOS':'DESLIGADOS')+'</button><button class="b alt" onclick="tgFx()">✨ Shader: '+(!gl?'INDISPONÍVEL':fxOn?'LIGADO':'DESLIGADO')+'</button><button class="b alt" onclick="cheats()">🧪 Painel de cheats</button><button class="b alt" onclick="help()">❓ Como jogar</button><button class="b" onclick="menu()">Voltar</button>')}
+function tgMus(){musicOn=!musicOn;if(musicOn)music();else stopMusic();opcoes()}
+function tgSfx(){sfxOn=!sfxOn;opcoes()}
+function sair(){stopMusic();show('<h2>Até logo! ☀️</h2><p>Obrigado por jogar. Deixe o Sol pagar sua conta!</p><button class="b" onclick="menu()">Voltar ao menu</button>');try{window.close()}catch(e){}}
+function cheats(){const t=v=>v?'ON':'OFF';show('<h2>🧪 Cheats</h2><button class="b alt" onclick="ch(\'m1\')">+1.000 moedas</button><button class="b alt" onclick="ch(\'m2\')">+100.000 moedas</button><button class="b alt" onclick="ch(\'fases\')">Liberar todas as fases</button><button class="b alt" onclick="ch(\'max\')">Tudo no nível máximo</button><button class="b alt" onclick="ch(\'inf\')">Vidas infinitas: '+t(CH.inf)+'</button><button class="b alt" onclick="ch(\'god\')">Invencível: '+t(CH.god)+'</button><button class="b alt" onclick="ch(\'tiro\')">Raio em todas as fases: '+t(CH.tiro)+'</button><button class="b alt" onclick="ch(\'reset\')">'+(CH.rs?'⚠️ Toque de novo para confirmar':'⚠️ Apagar progresso')+'</button><button class="b" onclick="opcoes()">Voltar</button>')}
+function ch(k){if(k==='m1')S.sois+=1000;if(k==='m2')S.sois+=100000;if(k==='fases')S.max=F.length;if(k==='max')ALL.forEach(u=>S.up[u[0]]=u[3]);
+ if(['inf','god','tiro'].includes(k))CH[k]=CH[k]?0:1;
+ if(k==='reset'){if(!CH.rs){CH.rs=1;cheats();return}CH.rs=0;S=DEF()}else CH.rs=0;
+ save();cheats()}
+const IT=[['esc','🛡️ Escudo solar','Bloqueia 1 dano na próxima corrida (estoque)',5,[150]],
+['cor','❤️ Coração extra','+1 vida na próxima corrida (estoque)',3,[200]],
+['pulo','👟 Botas solares','Libera o pulo duplo (permanente)',1,[800]]];
+const UPS=[['vida','❤️ Vidas extras','+1 vida inicial por nível',5,[100,500,1500,3000,6000]],
+['res','🧱 Resistência','12% de chance por nível de ignorar um dano',5,[100,500,1500,3000,6000]],
+['inv','🔆 Inversor solar','Duplicador de moedas: x2, x3, x4',3,[500,3000,8000]],
+['ima','🧲 Ímã solar','Atrai ☀️ de mais longe',4,[100,500,1500,3000]],
+['tiro','⚡ Raio potente','Raio mais rápido e forte (no chefe)',5,[100,500,1500,3000,6000]]];
+const ALL=IT.concat(UPS);let tab=0;
+function cst(u,l){return u[4][Math.min(l,u[4].length-1)]}
+function shop(t){if(t!==undefined)tab=t;let h='<h2>🛒 Loja</h2><p>Moedas: <b>'+S.sois+'</b></p><div style="display:flex;gap:6px"><button class="b '+(tab?'alt':'')+'" onclick="shop(0)">Itens</button><button class="b '+(tab?'':'alt')+'" onclick="shop(1)">Upgrades</button></div>';
+ (tab?UPS:IT).forEach(u=>{const l=S.up[u[0]],c=cst(u,l),mx=l>=u[3];h+='<div class="it"><div><b>'+u[1]+'</b> ('+(tab?'nível ':'')+l+'/'+u[3]+')<br>'+u[2]+'</div><button '+(mx||S.sois<c?'disabled':'')+' onclick="buy(\''+u[0]+'\')">'+(mx?'MAX':'🪙 '+c)+'</button></div>'});
+ show(h+'<button class="b alt" onclick="mapa()">Voltar</button>')}
+function buy(k){const u=ALL.find(a=>a[0]===k),l=S.up[k],c=cst(u,l);if(S.sois>=c&&l<u[3]){S.sois-=c;S.up[k]++;save();sfx(900,.1,'triangle');shop()}}
+
+function start(i){ph=i;const f=F[i];
+ g={d:0,next:500,p:{x:90,y:GY-52,vy:0,j:0,inv:0,cd:0,sh:S.up.esc>0?1:0},lives:3+S.up.vida+S.up.cor,coins:0,obs:[],suns:[],rays:[],pr:[],boss:null,sp:f.sp,got:0,t:0};
+ if(S.up.esc>0)S.up.esc--;S.up.cor=0;
+ mode='play';hide();try{navigator.wakeLock&&navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}}
+function jump(){if(mode!=='play')return;const p=g.p;if(p.j<1+S.up.pulo){p.vy=-13;p.j++;sfx(500,.1,'square')}}
+function shoot(){const p=g.p;p.cd=Math.max(9,26-S.up.tiro*3);sfx(900,.06,'sawtooth');g.rays.push({x:p.x+36,y:p.y+26,d:1+(S.up.tiro>>1)})}
+function ov(a,b){return a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y}
+function hurt(){const p=g.p;if(p.inv>0||CH.god)return;if(Math.random()<S.up.res*.12){p.inv=40;return}if(p.sh>0){p.sh=0;p.inv=60;return}
+ if(!CH.inf)g.lives--;sfx(120,.25,'sawtooth');try{navigator.vibrate&&navigator.vibrate(40)}catch(e){}p.inv=100;if(g.lives<=0)over()}
+function over(){mode='ui';save();show('<h2>Ah não!</h2><p>A poluição venceu desta vez... mas o Osi nunca desiste!</p><p>☀️ coletados: <b>'+g.got+'</b> (+'+g.coins+' moedas, já estão com você)</p><button class="b" onclick="start('+ph+')">🔁 Tentar de novo</button><button class="b alt" onclick="shop()">🛒 Loja</button><button class="b alt" onclick="menu()">Menu</button>')}
+function win(){mode='ui';S.max=Math.max(S.max,ph+2);save();
+ show('<h2>Fase completa! ✨</h2><p>'+F[ph].fim+'</p><p>☀️ coletados: <b>'+g.got+'</b> (+'+g.coins+' moedas)</p><button class="b" onclick="story('+(ph+1)+')">▶ Próxima fase</button><button class="b alt" onclick="shop()">🛒 Loja</button><button class="b alt" onclick="menu()">Menu</button>')}
+function spawn(){const X=W+40,r=Math.random();
+ const sunsAt=(n,x0,fy)=>{for(let i=0;i<n;i++)g.suns.push({x:x0+i*38,y:fy(i,n)})};
+ if(r<.38){g.obs.push({t:'l',x:X,y:GY-44,w:40,h:44,hp:3});sunsAt(4,X-45,(i,n)=>GY-85-Math.sin(i/(n-1)*Math.PI)*55)}
+ else if(r<.6){g.obs.push({t:'b',x:X,y:GY-44,w:70,h:44,hp:4});sunsAt(5,X-25,(i,n)=>GY-90-Math.sin(i/(n-1)*Math.PI)*60)}
+ else if(r<.82){g.obs.push({t:'n',x:X,y:GY-72,w:60,h:38,hp:2});sunsAt(3,X+110,()=>GY-30)}
+ else{g.obs.push({t:'n',x:X,y:GY-160,w:60,h:38,hp:2});sunsAt(4,X+10,()=>GY-30)}}
+
+function step(){
+ if(mode==='splash'){st++;return}
+ if(mode==='cut'){ct++;if(ct===760)endScreen();return}
+ if(mode!=='play')return;
+ const f=F[ph],p=g.p;g.t++;g.bg=(g.bg||0)+g.sp;
+ const bossOn=f.boss&&g.d>=f.len;
+ if(!bossOn){g.d+=g.sp;g.sp=f.sp+Math.min(1.5,g.d/f.len*1.5)}
+ p.vy+=.7;p.y+=p.vy;if(p.y>=GY-52){p.y=GY-52;p.vy=0;p.j=0}
+ if(p.inv>0)p.inv--;if(p.cd>0)p.cd--;
+ if(held&&p.cd<=0&&(bossOn||CH.tiro))shoot();
+ if(!bossOn&&g.d<f.len&&g.d>=g.next){spawn();g.next=g.d+280+Math.random()*180}
+ if(!bossOn&&!f.boss&&g.d>=f.len&&g.obs.length===0){win();return}
+ const hb={x:p.x+8,y:p.y+6,w:26,h:44},sp=g.sp;
+ g.obs.forEach(o=>{o.x-=sp;if(ov(hb,{x:o.x+5,y:o.y+6,w:o.w-10,h:o.h-8})){hurt();o.hp=0;o.hit=1}});
+ g.suns.forEach(s=>{s.x-=sp;const dx=p.x+20-s.x,dy=p.y+26-s.y,d=Math.hypot(dx,dy),R=S.up.ima*38;
+  if(R&&d<R+30){s.x+=dx*.14;s.y+=dy*.14}
+  if(d<28){s.dead=1;g.got++;const v=10*(1+S.up.inv);g.coins+=v;S.sois+=v;sfx(1200,.08,'triangle')}});
+ g.rays.forEach(r=>{r.x+=12;
+  g.obs.forEach(o=>{if(!r.dead&&o.hp>0&&ov({x:r.x,y:r.y-3,w:22,h:6},o)){o.hp-=r.d;r.dead=1}});
+  g.pr.forEach(q=>{if(!r.dead&&ov({x:r.x,y:r.y-3,w:22,h:6},q)){q.dead=1;r.dead=1}});
+  const b=g.boss;if(b&&!r.dead&&ov({x:r.x,y:r.y-3,w:22,h:6},{x:b.x,y:b.y,w:130,h:200})){b.hp-=r.d;b.fl=6;r.dead=1}
+  if(r.x>W)r.dead=1});
+ g.obs.forEach(o=>{if(o.hp<=0&&!o.hit)g.suns.push({x:o.x+o.w/2,y:o.y+o.h/2})});
+ if(bossOn){
+  if(!g.boss)g.boss={x:W+100,y:0,hp:50,max:50,cd:90,t:0,fl:0};
+  const b=g.boss;b.t++;if(b.fl>0)b.fl--;if(b.x>W-190)b.x-=2;b.y=GY-205+Math.sin(b.t/30)*14;
+  b.cd--;if(b.cd<=0&&b.x<=W-188){b.cd=55+Math.random()*40;g.pr.push({x:b.x,y:Math.random()<.5?GY-85:GY-34,w:34,h:30,vx:-(6+Math.random()*2.5)})}
+  if(b.hp<=0){S.sois+=400;g.coins+=400;save();mode='cut';ct=0;ctl.style.display='none';return}}
+ g.pr.forEach(q=>{q.x+=q.vx;if(ov(hb,q)){hurt();q.dead=1}if(q.x<-50)q.dead=1});
+ g.obs=g.obs.filter(o=>o.x>-120&&o.hp>0);g.suns=g.suns.filter(s=>s.x>-30&&!s.dead);
+ g.rays=g.rays.filter(r=>!r.dead);g.pr=g.pr.filter(q=>!q.dead);
+ if(mode==='play'&&!g.boss&&f.boss&&false)return}
+
+function hex(c){return[1,3,5].map(i=>parseInt(c.substr(i,2),16))}
+function mix(a,b,t){const A=hex(a),B=hex(b);return'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*t)).join()+')'}
+function sun(cx,cy,r,rot){x.save();x.translate(cx,cy);x.rotate(rot||0);x.fillStyle='#ffb300';x.beginPath();
+ for(let i=0;i<16;i++){const a=i*Math.PI/8,rr=i%2?r*.75:r*1.3;x.lineTo(Math.cos(a)*rr,Math.sin(a)*rr)}
+ x.closePath();x.fill();x.fillStyle='#ffd91a';x.beginPath();x.arc(0,0,r*.75,0,7);x.fill();x.restore()}
+function world(f,off,clean,t){
+ const AC=['#35e0ff','#4de6a0','#ffb347','#c26bff','#ff5a6a'][ph]||'#35e0ff';
+ const g1=x.createLinearGradient(0,0,0,GY);g1.addColorStop(0,mix(f.sky[0],'#1e6bff',clean));g1.addColorStop(1,mix(f.sky[1],'#bdeaff',clean));
+ x.fillStyle=g1;x.fillRect(0,0,W,H);
+ if(clean>0){x.globalAlpha=clean;sun(W-120,70,34,t/60);x.globalAlpha=1}
+ for(let i=0;i<16;i++){const bx=((i*80-off*.2)%1280+1280)%1280-100,bh=90+((i*53)%6)*30,bw=34+(i%3)*10;
+  x.fillStyle=mix('#4a4e58','#7fa8d8',clean);x.fillRect(bx,GY-bh,bw,bh);x.fillRect(bx+bw/2-1,GY-bh-14,2,14);
+  x.fillStyle=mix('#2c2f38','#e8f6ff',clean*.8);for(let k=0;k<bh-12;k+=14)x.fillRect(bx+6,GY-bh+6+k,bw-12,3);
+  x.fillStyle=AC;x.fillRect(bx+bw/2-2,GY-bh-16,4,3)}
+ for(let i=0;i<4;i++){const cx=((i*260-off*(.5+i*.15))%1100+1100)%1100-100,cy=70+i*38;x.fillStyle='rgba(20,22,30,.8)';x.fillRect(cx,cy,22,6);x.fillStyle=AC;x.fillRect(cx+(i%2?0:18),cy+1,4,3)}
+ x.globalAlpha=.6;x.fillStyle=mix('#3a3d45','#9bbbe0',clean);x.fillRect(0,GY-120,W,5);for(let i=0;i<10;i++){const px=((i*140-off*.5)%1400+1400)%1400-60;x.fillRect(px,GY-115,7,115)}
+ const tx=((W-off*.9)%(W+400)+W+400)%(W+400)-200;x.fillStyle=AC;x.fillRect(tx,GY-134,110,14);x.fillStyle='#fff';for(let k=0;k<5;k++)x.fillRect(tx+8+k*20,GY-131,10,5);x.globalAlpha=1;
+ for(let i=0;i<9;i++){const bx=((i*130-off*.6)%1170+1170)%1170-70;
+  x.fillStyle=mix('#40372f','#6b4a2b',clean);x.fillRect(bx+14,GY-50,8,50);
+  x.fillStyle=mix('#4d4a42','#2fa84f',clean);x.beginPath();x.arc(bx+18,GY-58,22,0,7);x.fill();
+  const lx=bx+70;x.fillStyle=mix('#32353d','#cfe6f5',clean);x.fillRect(lx,GY-70,4,70);x.fillStyle=AC;x.globalAlpha=.55+.45*clean;x.beginPath();x.arc(lx+2,GY-72,5,0,7);x.fill();x.globalAlpha=1}
+ x.fillStyle='rgba(80,75,70,'+(.3*(1-clean))+')';x.fillRect(0,0,W,GY);
+ if(clean<1){x.fillStyle='rgba(50,48,52,'+(.7*(1-clean))+')';for(let i=0;i<7;i++){const cx=((i*170-off*.15)%1190+1190)%1190-100,cy=40+(i%3)*30;
+  x.beginPath();x.arc(cx,cy,34,0,7);x.arc(cx+34,cy+6,28,0,7);x.arc(cx-30,cy+8,24,0,7);x.fill()}}
+ const gg=x.createLinearGradient(0,GY,0,H);gg.addColorStop(0,mix(f.gr,'#3b4a63',clean));gg.addColorStop(1,mix('#15151a','#1a2236',clean*.5));x.fillStyle=gg;x.fillRect(0,GY,W,H-GY);
+ x.fillStyle=AC;x.globalAlpha=.8;x.fillRect(0,GY,W,3);x.globalAlpha=1;
+ x.fillStyle=mix('#777','#fff',clean);for(let i=0;i<16;i++){const gx=((i*80-off)%1280+1280)%1280-80;x.fillRect(gx,GY+16,44,4)}
+ x.strokeStyle=AC;x.globalAlpha=.25;x.lineWidth=1;x.beginPath();
+ for(let i=0;i<20;i++){const gx=((i*70-off*.9)%1400+1400)%1400-100;x.moveTo(gx,GY+4);x.lineTo(W/2+(gx-W/2)*2.2,H)}
+ for(let k=1;k<4;k++){const yy=GY+4+k*k*8;x.moveTo(0,yy);x.lineTo(W,yy)}x.stroke();x.globalAlpha=1}
+function osi(px,py,r,air){x.save();x.translate(px,py);const l=Math.sin(r*.35)*6,O='#5a2d00';
+ x.fillStyle='#2a3f6b';x.fillRect(-4,28,9,18);x.fillStyle='#35e0ff';x.fillRect(-3,30,3,14);
+ if(air){x.fillStyle='#ff9d2e';x.beginPath();x.moveTo(-4,46);x.lineTo(5,46);x.lineTo(0,58+Math.random()*6);x.fill()}
+ x.fillStyle='#eaf2ff';x.fillRect(10,44,10,8-Math.max(0,l)*.6);x.fillRect(22,44,10,8+Math.min(0,l)*.6);
+ x.fillStyle='#35e0ff';x.fillRect(10,50-Math.max(0,l)*.6,10,2);x.fillRect(22,50+Math.min(0,l)*.6,10,2);
+ x.fillStyle='#ff9f1a';x.strokeStyle=O;x.lineWidth=2;x.fillRect(9,30,24,16);x.strokeRect(9,30,24,16);
+ x.fillStyle='#1d4fd8';x.fillRect(13,33,16,10);x.strokeStyle='#8fc1ff';x.lineWidth=1;x.beginPath();x.moveTo(21,33);x.lineTo(21,43);x.moveTo(13,38);x.lineTo(29,38);x.stroke();
+ x.fillStyle='#fff';x.strokeStyle=O;x.lineWidth=1.5;x.beginPath();x.arc(6,38+l*.4,5,0,7);x.fill();x.stroke();x.beginPath();x.arc(36,38-l*.4,5,0,7);x.fill();x.stroke();
+ x.strokeStyle='#8fc1ff';x.lineWidth=2;x.beginPath();x.moveTo(21,-6);x.lineTo(21,-12);x.stroke();x.fillStyle='#35e0ff';x.beginPath();x.arc(21,-13,2.5,0,7);x.fill();
+ x.fillStyle='#ffb400';x.strokeStyle=O;x.lineWidth=2;x.beginPath();for(let i=0;i<28;i++){const a=i*Math.PI/14,rr=i%2?16:23;x.lineTo(21+Math.cos(a)*rr,16+Math.sin(a)*rr)}x.closePath();x.fill();x.stroke();
+ x.fillStyle='#ffe066';x.beginPath();x.arc(21,17,13,0,7);x.fill();
+ x.fillStyle='#fff';x.beginPath();x.arc(16,14,4.2,0,7);x.arc(26,14,4.2,0,7);x.fill();
+ x.fillStyle='#222';x.beginPath();x.arc(17,14,2.2,0,7);x.arc(27,14,2.2,0,7);x.fill();x.fillStyle='#fff';x.fillRect(17,12,1.5,1.5);x.fillRect(27,12,1.5,1.5);
+ x.fillStyle='rgba(255,110,80,.5)';x.beginPath();x.arc(12,20,3,0,7);x.arc(30,20,3,0,7);x.fill();
+ x.strokeStyle='#7a3b00';x.lineWidth=2;x.beginPath();x.arc(21,18,6,.2,Math.PI-.2);x.stroke();x.restore()}
+function drawBoss(b){const bx=b.x,by=b.y;x.save();if(b.fl>0)x.globalAlpha=.6;
+ x.fillStyle='#f4f1e8';x.fillRect(bx,by,130,200);x.fillStyle='#c62828';x.fillRect(bx,by,130,30);
+ x.fillStyle='#fff';x.font='bold 13px sans-serif';x.textAlign='center';x.fillText('FATURA DE LUZ',bx+65,by+20);
+ x.fillStyle='#b71c1c';x.font='bold 24px sans-serif';x.fillText('R$ 9.999',bx+65,by+170);
+ x.fillStyle='#fff';x.fillRect(bx+25,by+50,32,26);x.fillRect(bx+73,by+50,32,26);
+ x.fillStyle='#b71c1c';x.beginPath();x.arc(bx+44,by+65,7,0,7);x.arc(bx+92,by+65,7,0,7);x.fill();
+ x.strokeStyle='#222';x.lineWidth=4;x.beginPath();x.moveTo(bx+22,by+42);x.lineTo(bx+58,by+54);x.moveTo(bx+108,by+42);x.lineTo(bx+72,by+54);x.stroke();
+ x.lineWidth=3;x.beginPath();x.moveTo(bx+30,by+110);for(let i=1;i<=7;i++)x.lineTo(bx+30+i*10,by+(i%2?100:116));x.stroke();
+ x.fillStyle='#bbb';for(let i=0;i<3;i++)x.fillRect(bx+20,by+130+i*10,90,3);x.restore()}
+function hud(){const f=F[ph];x.fillStyle='rgba(8,16,36,.55)';x.fillRect(8,6,200,40);x.textAlign='left';x.font='bold 18px sans-serif';sun(24,24,9);
+ x.fillStyle='#fff';x.strokeStyle='#000';x.lineWidth=3;x.strokeText(S.sois,42,30);x.fillText(S.sois,42,30);
+ let h='';for(let i=0;i<g.lives;i++)h+='♥';x.fillStyle='#ff4d6d';x.strokeText(h,120,30);x.fillText(h,120,30);
+ if(g.p.sh>0){x.fillStyle='#4fc3f7';x.fillText('🛡',W-100,30)}
+ x.fillStyle='rgba(0,0,0,.5)';x.fillRect(220,14,360,12);
+ if(g.boss){x.fillStyle='#e53935';x.fillRect(220,14,360*Math.max(0,g.boss.hp)/g.boss.max,12);x.fillStyle='#fff';x.font='bold 12px sans-serif';x.fillText('FATURA DE LUZ ALTA',224,38)}
+ else{x.fillStyle='#ffc400';x.fillRect(220,14,360*Math.min(1,g.d/f.len),12);x.fillStyle='#fff';x.font='bold 12px sans-serif';x.fillText('Fase '+(ph+1)+' - '+f.n,224,38)}}
+function draw(){x.setTransform(K,0,0,K,0,0);
+ if(mode==='splash'){x.fillStyle='#0b1b3a';x.fillRect(0,0,W,H);const k=Math.min(1,st/90);x.fillStyle='rgba(255,200,0,'+(.15*k)+')';x.beginPath();x.arc(W/2,170,150*k,0,7);x.fill();sun(W/2,170,60*k,st/40);x.textAlign='center';x.globalAlpha=Math.min(1,Math.max(0,(st-50)/40));x.fillStyle='#fff';x.font='bold 46px sans-serif';x.fillText('Ositec Solar',W/2,290);x.fillStyle='#ffd91a';x.font='20px sans-serif';x.fillText('Deixe o Sol pagar sua conta!',W/2,325);x.globalAlpha=1;if(st>140&&(st>>5)%2){x.fillStyle='#fff';x.font='16px sans-serif';x.fillText('Toque para começar',W/2,375)}return}
+ if(mode==='cut'){const cl=Math.min(1,ct/420);world(F[4],ct*3,cl,ct);
+  osi(W/2-20,GY-52,ct,0);for(let i=0;i<8;i++)sun((ct*2+i*110)%900-50,60+Math.sin(ct/30+i)*25,8,ct/20);
+  x.textAlign='center';x.strokeStyle='#000';x.lineWidth=4;x.font='bold 30px sans-serif';
+  const a=Math.min(1,Math.max(0,(ct-200)/60));x.globalAlpha=a;x.fillStyle='#fff';x.strokeText('O mundo está limpo!',W/2,150);x.fillText('O mundo está limpo!',W/2,150);
+  x.globalAlpha=Math.min(1,Math.max(0,(ct-500)/60));x.font='bold 24px sans-serif';x.fillStyle='#ffd91a';
+  x.strokeText('Ositec Solar: deixe o Sol pagar sua conta!',W/2,200);x.fillText('Ositec Solar: deixe o Sol pagar sua conta!',W/2,200);x.globalAlpha=1;return}
+ if(!g){world(F[0],performance.now()/10,0,0);osi(380,GY-52,performance.now()/16);return}
+ const f=F[ph],p=g.p;world(f,g.bg||0,0,0);
+ g.suns.forEach(s=>sun(s.x,s.y,9,g.t/20));
+ g.obs.forEach(o=>{const cy=o.y+o.h/2;
+  if(o.t==='l'){x.fillStyle='#3a3a40';x.beginPath();x.moveTo(o.x-2,GY);x.lineTo(o.x+8,o.y+14);x.lineTo(o.x+22,o.y);x.lineTo(o.x+34,o.y+16);x.lineTo(o.x+42,GY);x.fill();
+   x.strokeStyle='#14141a';x.lineWidth=2;x.stroke();x.fillStyle='#6fff7a';x.fillRect(o.x+10,GY-18,6,4);x.fillRect(o.x+24,GY-26,5,4);x.fillStyle='#2f9e44';x.beginPath();x.ellipse(o.x+20,GY-1,24,4,0,0,7);x.fill()}
+  else if(o.t==='b'){for(let k=0;k<2;k++){const bx=o.x+k*35;x.fillStyle='#4a5a1a';x.fillRect(bx+1,o.y,33,44);x.fillStyle='#8bd12b';x.fillRect(bx+1,o.y+8,33,6);x.fillRect(bx+1,o.y+30,33,6);x.strokeStyle='#14141a';x.lineWidth=2;x.strokeRect(bx+1,o.y,33,44);x.fillStyle='#ffeb3b';x.font='bold 16px sans-serif';x.textAlign='center';x.fillText('☢',bx+17,o.y+27)}}
+  else{x.fillStyle='#2e2e36';x.beginPath();x.arc(o.x+18,cy+3,15,0,7);x.arc(o.x+42,cy+2,13,0,7);x.arc(o.x+30,cy-6,15,0,7);x.fill();x.strokeStyle='#111';x.lineWidth=2;x.stroke();
+   x.fillStyle='#ff3b3b';x.fillRect(o.x+22,cy-3,6,5);x.fillRect(o.x+36,cy-3,6,5);x.fillStyle='#ff9a9a';x.fillRect(o.x+23,cy-2,2,2);x.fillRect(o.x+37,cy-2,2,2)}});
+ if(g.boss)drawBoss(g.boss);
+ g.pr.forEach(q=>{x.fillStyle='#e53935';x.beginPath();x.arc(q.x+17,q.y+15,16,0,7);x.fill();x.fillStyle='#fff';x.font='bold 13px sans-serif';x.textAlign='center';x.fillText('R$',q.x+17,q.y+20)});
+ g.rays.forEach(r=>{x.fillStyle='#ffe082';x.fillRect(r.x-2,r.y-4,26,8);x.fillStyle='#fff';x.fillRect(r.x,r.y-2,22,4)});
+ if(!(p.inv>0&&(p.inv/5|0)%2))osi(p.x,p.y,g.t,p.y<GY-53);
+ if(g.boss&&g.boss.t<150){x.textAlign='center';x.font='bold 28px sans-serif';x.strokeStyle='#000';x.lineWidth=4;x.strokeText('☀ RAIO LIBERADO!',W/2,110);x.fillStyle='#ffe082';x.fillText('☀ RAIO LIBERADO!',W/2,110)}
+ if(g.t<360||(g.boss&&g.boss.t<200)){x.globalAlpha=.6;x.fillStyle='#fff';x.font='bold 15px sans-serif';x.textAlign='center';x.fillText('◀ TOQUE: PULAR',W*.25,GY+40);x.fillText(g.boss||CH.tiro?'SEGURE: ☀ RAIO ▶':'🔒 RAIO SÓ NO CHEFE',W*.75,GY+40);x.globalAlpha=1}
+ hud()}
+
+let AC=null,musicOn=true,sfxOn=true,mt=null,ms=0;
+const MEL=[523,659,784,659,880,784,659,523,587,698,880,698,784,659,587,392],BAS=[131,131,196,196,175,175,196,147];
+function tone(f,t,d,ty,v){const o=AC.createOscillator(),n=AC.createGain();o.type=ty;o.frequency.value=f;n.gain.setValueAtTime(v,t);n.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(n);n.connect(AC.destination);o.start(t);o.stop(t+d)}
+function sfx(f,d,ty){if(!AC||!sfxOn||AC.state!=='running')return;try{tone(f,AC.currentTime,d,ty||'square',.05)}catch(e){}}
+function music(){if(!musicOn)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){return}
+ if(mt)return;mt=setInterval(()=>{if(!AC||AC.state!=='running')return;const t=AC.currentTime;tone(MEL[ms%16],t,.2,'square',.035);if(ms%2==0)tone(BAS[(ms>>1)%8],t,.4,'triangle',.07);ms++},230)}
+function stopMusic(){clearInterval(mt);mt=null}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();if(AC)document.hidden?AC.suspend():AC.resume()});
+const gc=document.createElement('canvas');
+let gl=null,fxOn=true,GT=null,GU={},GCL=.3,GH=0,slow=0,fs=0;
+try{fxOn=localStorage.getItem('osi_fx')!=='0'}catch(e){}
+function initGL(){try{
+ gc.width=cv.width;gc.height=cv.height;
+ gl=gc.getContext('webgl',{antialias:false,alpha:false});if(!gl)return;
+ const vs='attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
+ const fs=['precision mediump float;varying vec2 v;uniform sampler2D t;uniform vec2 px;uniform float cl,h;',
+ 'void main(){vec3 c=texture2D(t,v).rgb;vec2 o=px*4.;',
+ 'vec3 b=(texture2D(t,v+vec2(o.x,0.)).rgb+texture2D(t,v-vec2(o.x,0.)).rgb+texture2D(t,v+vec2(0.,o.y)).rgb+texture2D(t,v-vec2(0.,o.y)).rgb)*.25;',
+ 'float l=dot(b,vec3(.3,.59,.11));c+=b*smoothstep(.8,1.,l)*.35;',
+ 'float g=dot(c,vec3(.3,.59,.11));c=mix(vec3(g),c,.85+.4*cl);',
+ 'c*=mix(vec3(.96,.94,.9),vec3(1.04,1.02,.97),cl);',
+ 'vec2 d=v-.5;c*=1.-dot(d,d)*.9;c=mix(c,vec3(1.,.2,.2),h*.4);gl_FragColor=vec4(c,1.);}'].join('');
+ const sh=(ty,src)=>{const o=gl.createShader(ty);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw 1;return o};
+ const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
+ if(!gl.getProgramParameter(pr,gl.LINK_STATUS))throw 1;gl.useProgram(pr);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+ const al=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
+ GT=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,GT);
+ [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]].forEach(a=>gl.texParameteri(gl.TEXTURE_2D,a[0],a[1]));
+ ['px','cl','h'].forEach(n=>GU[n]=gl.getUniformLocation(pr,n));gl.uniform2f(GU.px,1/gc.width,1/gc.height);
+ document.getElementById('stage').insertBefore(gc,cv);
+ gc.addEventListener('webglcontextlost',e=>{e.preventDefault();gl=null;applyFx()});
+}catch(e){gl=null}applyFx()}
+function sizeCanvas(){const q=document.getElementById('stage').getBoundingClientRect();if(q.width>50&&q.height>50)W=Math.max(640,Math.min(1000,Math.round(H*q.width/q.height)));cv.width=W*K;cv.height=H*K;gc.width=cv.width;gc.height=cv.height;if(gl&&GU.px)gl.uniform2f(GU.px,1/gc.width,1/gc.height)}
+addEventListener('resize',()=>setTimeout(sizeCanvas,60));
+function applyFx(){const on=!!gl&&fxOn;gc.style.display=on?'block':'none';cv.style.display=on?'none':'block'}
+function fxRender(){if(!gl||!fxOn)return;
+ GCL=mode==='cut'?Math.min(1,ct/420):(mode==='play'||mode==='pause'?0:.3);GH=(g&&mode==='play'&&g.p.inv>85)?(g.p.inv-85)/15:0;
+ if(slow>150){fxOn=false;applyFx();return}
+ try{gl.viewport(0,0,gc.width,gc.height);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,cv);gl.uniform1f(GU.cl,GCL);gl.uniform1f(GU.h,GH);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}catch(e){gl=null;applyFx()}}
+function tgFx(){if(!gl)return;fxOn=!fxOn;slow=0;try{localStorage.setItem('osi_fx',fxOn?'1':'0')}catch(e){}applyFx();opcoes()}
+function pause(){if(mode!=='play')return;mode='pause';held=false;sp.clear();show('<h2>⏸ Pausado</h2><button class="b" onclick="resume()">▶ Continuar</button><button class="b alt" onclick="mapa()">Sair da fase</button>')}
+function resume(){mode='play';hide()}
+function goFS(){if(fs)return;fs=1;try{const e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen;if(f){const p=f.call(e);if(p&&p.then)p.then(()=>{try{screen.orientation.lock('landscape').catch(()=>{})}catch(e){}}).catch(()=>{})}}catch(e){}}
+let last=0,acc=0;
+function loop(ts){const dt=Math.min(50,ts-last);last=ts;acc+=dt;if(dt>34)slow++;else if(slow>0)slow--;while(acc>=16.67){step();acc-=16.67}draw();fxRender();requestAnimationFrame(loop)}
+function endScreen(){show('<h1>🌍☀️ Parabéns!</h1><p>Osi derrotou a Fatura de Luz Alta e o mundo voltou a brilhar! Com energia solar, o Sol paga a conta.</p><p>Bônus: +400 moedas</p><p><b>Ositec Solar</b> – Deixe o Sol pagar sua conta!</p><button class="b" onclick="menu()">Voltar ao menu</button>')}
+addEventListener('keydown',e=>{music();if(mode==='splash'&&st>140)menu();if(e.code==='KeyP')pause();if(['Space','ArrowUp','KeyW'].includes(e.code)){e.preventDefault();jump()}if(['KeyX','KeyZ','KeyF','ArrowRight'].includes(e.code))held=true});
+addEventListener('keyup',e=>{if(['KeyX','KeyZ','KeyF','ArrowRight'].includes(e.code))held=false});
+const stg=document.getElementById('stage'),sp=new Set();
+stg.addEventListener('pointerdown',e=>{if(mode!=='play')return;const q=stg.getBoundingClientRect();if(e.clientX<q.left+q.width/2)jump();else{sp.add(e.pointerId);held=true}});
+['pointerup','pointercancel'].forEach(n=>addEventListener(n,e=>{if(sp.delete(e.pointerId)&&!sp.size)held=false}));
+document.getElementById('bp').addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();pause()});
+addEventListener('pointerdown',()=>{music();if(matchMedia('(pointer:coarse)').matches)goFS();if(mode==='splash'&&st>140)menu()});
+sizeCanvas();initGL();mode='splash';st=0;ui.style.display='none';requestAnimationFrame(loop);
+</script></body></html>
