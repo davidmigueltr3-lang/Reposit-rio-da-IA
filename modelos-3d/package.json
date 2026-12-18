@@ -1,0 +1,12 @@
+{
+  "name": "modelos-3d",
+  "private": true,
+  "type": "module",
+  "description": "Modelos 3D procedurais (Three.js) para os vídeos de ciência",
+  "scripts": {
+    "test": "node --no-warnings --experimental-loader ./pessoas/three-loader.mjs testar.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}
