@@ -1,0 +1,10 @@
+{
+  "name": "vetor-vivo",
+  "version": "0.1.0",
+  "description": "Biblioteca de animação Vetor Vivo: Shorts e Reels explicativos em vetor 3D feito em código (Three.js), com câmera que anda, um cenário por ato, elenco de personagens, o corpo humano por dentro e muito mais. Cria o projeto na sua pasta, guia o vídeo em fases e entrega o MP4 vertical com voz, legenda, trilha e efeitos.",
+  "author": { "name": "LABS" },
+  "homepage": "https://github.com/paullabs/vetor-vivo",
+  "repository": "https://github.com/paullabs/vetor-vivo",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "reels", "animation", "explainer", "threejs", "webgl", "vertical"]
+}

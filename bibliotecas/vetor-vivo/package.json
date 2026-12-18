@@ -1,0 +1,17 @@
+{
+  "name": "vetor-vivo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Estúdio de Shorts e Reels explicativos em vetor 3D feito em código (Three.js). As dependências ficam em estudio/motor3d.",
+  "scripts": {
+    "preparar": "node estudio/preparar.mjs",
+    "instalar": "node estudio/instalar.mjs",
+    "doctor": "node estudio/doctor.mjs",
+    "video": "node estudio/vetor_vivo/ferramentas/video.mjs",
+    "catalogo": "node estudio/vetor_vivo/ferramentas/abrir_catalogo.mjs",
+    "indice": "node estudio/vetor_vivo/indice.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

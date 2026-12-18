@@ -1,0 +1,14 @@
+{
+ "titulo": "Você sabia que o seu coração nunca para?",
+ "pergunta": "Quantas vezes o coração bate?",
+ "formato": "Short e Reels 9:16 (este molde tem 2 frases; um vídeo de verdade tem de 60 a 70 s)",
+ "voz_guia": { "mac": "Luciana", "taxa": 190 },
+ "voz_final": { "modelo": "eleven_multilingual_v2", "estabilidade": 0.45, "semelhanca": 0.8, "estilo": 0.25 },
+ "frases": [
+  { "id": "f01", "texto": "Você sabia que o seu coração nunca para?", "emocao": "curioso" },
+  { "id": "f02", "texto": "Ele bate mais ou menos uma vez por segundo, a vida inteira.", "emocao": "calmo" }
+ ],
+ "fontes": [
+  { "afirma": "Em repouso, o coração de um adulto bate de 60 a 100 vezes por minuto (mais ou menos uma vez por segundo)", "fonte": "American Heart Association: faixa normal da frequência cardíaca em repouso" }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "formato": "vertical 9:16",
+ "legenda": true,
+ "trilha": { "bpm": 74 },
+ "atos": [
+  { "id": "pergunta", "nome": "1. A pergunta", "cenario": "violeta, luz magenta", "humor": "neutro", "clima": "misterio" },
+  { "id": "resposta", "nome": "2. A resposta", "cenario": "azul-petróleo, luz turquesa", "humor": "neutro", "clima": "calmo" }
+ ],
+ "planos": [
+  { "id": "p01", "fala": "Você sabia que o seu coração nunca para?", "ato": "pergunta", "mostra": "o coração batendo, grande, no terço de cima", "pecas": ["corpo/coracao"], "som": { "nome": "sino", "em": 0.1 } },
+  { "id": "p02", "fala": "Ele bate mais ou menos uma vez por segundo, a vida inteira.", "ato": "resposta", "mostra": "cenário novo: a câmera chega perto do coração; a placa com o número", "pecas": ["corpo/coracao"], "texto": "1 POR SEGUNDO", "som": "plim" }
+ ]
+}

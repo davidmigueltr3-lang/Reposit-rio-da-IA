@@ -1,0 +1,35 @@
+{
+ "titulo": "Você tem gordura no fígado e não sabia?",
+ "pergunta": "Gordura no fígado: até onde dá para reverter?",
+ "formato": "Short e Reels 9:16, 60 a 70 s, em degraus (a escada de cinco degraus do fígado)",
+ "voz_guia": { "mac": "Luciana", "taxa": 200 },
+ "voz_final": { "modelo": "eleven_multilingual_v2", "estabilidade": 0.45, "semelhanca": 0.8, "estilo": 0.25 },
+ "frases": [
+  { "id": "f01", "texto": "Você tem gordura no fígado e não sabia?", "emocao": "curioso" },
+  { "id": "f02", "texto": "Cerca de três em cada dez adultos no mundo têm.", "emocao": "sério" },
+  { "id": "f03", "texto": "E ela pode piorar, bem devagar, até virar cirrose.", "emocao": "grave" },
+  { "id": "f04", "texto": "Mas dá para reverter? Até onde?", "pausa": 0.55, "emocao": "urgente" },
+  { "id": "f05", "texto": "Vem comigo: o fígado piora numa escada de cinco degraus.", "emocao": "firme, convida" },
+  { "id": "f06", "texto": "No primeiro degrau, ele é saudável: tem um pouco de gordura, mas menos de uma célula em cada vinte.", "emocao": "calmo" },
+  { "id": "f07", "texto": "No segundo, passou disso: já é gordura no fígado, e quase ninguém sente.", "emocao": "preocupado" },
+  { "id": "f08", "texto": "No terceiro, a gordura machuca as células e o fígado inflama.", "emocao": "preocupado, rápido" },
+  { "id": "f09", "texto": "No quarto, ele cria cicatriz, que leva em média sete anos para avançar.", "emocao": "grave" },
+  { "id": "f10", "texto": "No quinto, a cicatriz toma o fígado todo, e ele endurece.", "pausa": 0.4, "emocao": "grave" },
+  { "id": "f11", "texto": "É a cirrose.", "emocao": "dramático" },
+  { "id": "f12", "texto": "Só que chegar aí é raro, e costuma levar mais de vinte anos.", "emocao": "calmo" },
+  { "id": "f13", "texto": "E o fígado sabe se recuperar: antes da cirrose, pode dar para reverter.", "pausa": 0.55, "emocao": "esperançoso, caloroso" },
+  { "id": "f14", "texto": "Como? Perdendo peso.", "emocao": "encorajador" },
+  { "id": "f15", "texto": "Se você está acima do peso, perder cinco por cento do peso já reduz a gordura; de sete a dez por cento, a inflamação melhora.", "emocao": "encorajador, rápido" },
+  { "id": "f16", "texto": "E num estudo, quase metade de quem perdeu dez por cento ou mais viu a cicatriz diminuir.", "emocao": "encorajador" },
+  { "id": "f17", "texto": "Só um exame, pedido por um médico, mostra em que degrau você está.", "emocao": "sério" },
+  { "id": "f18", "texto": "Você já fez?", "emocao": "curioso" }
+ ],
+ "fontes": [
+  { "afirma": "Cerca de três em cada dez adultos no mundo têm gordura no fígado", "fonte": "Younossi e outros, Hepatology, 2023 (revisão sistemática: 30% dos adultos)" },
+  { "afirma": "Normal é menos de uma célula em cada vinte com gordura (menos de 5% das células)", "fonte": "AASLD, Practice Guidance on NAFLD, Hepatology 2023;77(5):1797-1835" },
+  { "afirma": "Numa minoria, a gordura inflama o fígado e a cicatriz pode chegar à cirrose; 3 a 5 em cada 100, muitas vezes depois de mais de 20 anos", "fonte": "Hagström e outros, Natural history and progression of MASLD, Lancet Gastroenterol Hepatol 2024;9(10):944-956" },
+  { "afirma": "A cicatriz avança em média um estágio a cada sete anos em quem tem inflamação", "fonte": "AASLD, Hepatology 2023" },
+  { "afirma": "Perder 5% do peso reduz a gordura; 7 a 10% melhora a inflamação; 10% ou mais melhora a cicatriz (em quem está acima do peso)", "fonte": "EASL-EASD-EASO, Clinical Practice Guidelines on MASLD, Diabetologia 2024;67:2375-2392" },
+  { "afirma": "Num estudo, 45% de quem perdeu 10% ou mais do peso teve a cicatriz diminuída", "fonte": "Vilar-Gomez e outros, Gastroenterology 2015;149(2):367-378" }
+ ]
+}

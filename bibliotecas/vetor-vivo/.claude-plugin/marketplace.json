@@ -1,0 +1,12 @@
+{
+  "name": "vetor-vivo",
+  "description": "Shorts e Reels explicativos em vetor 3D feito em código",
+  "owner": { "name": "LABS" },
+  "plugins": [
+    {
+      "name": "vetor-vivo",
+      "source": "./",
+      "description": "Cria o projeto Vetor Vivo na sua pasta (skill novo-projeto), guia o vídeo vertical da pergunta ao MP4 (skill novo-video), abre o catálogo das peças (skill catalogo) e atualiza projetos antigos (skill atualizar-projeto)."
+    }
+  ]
+}
