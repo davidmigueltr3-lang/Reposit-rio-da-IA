@@ -28,6 +28,7 @@ export const FAMILIAS = [
   { id: 'personagens', nome: 'Personagens' },
   { id: 'pessoas', nome: 'Pessoas' },
   { id: 'ambientes', nome: 'Ambientes' },
+  { id: 'robo', nome: 'Robô militar' },
 ];
 const ROTULO_HUMOR = { fofinho: 'Fofinho', neutro: 'Neutro', serio: 'Sério', tenso: 'Tenso' };
 const MINI = { w: 384, h: 240 };     // miniatura da grade, em pixels (16:10)

@@ -153,6 +153,17 @@ Gerado por `node vetor_vivo/indice.mjs`. Cada linha é um item da folha de conta
 | `sorteados` | 8 | 2 | 48 | criarPessoa({ semente }) sem mais nada: corpo, pele, cabelo, roupa, cores e acessório saem da semente (mesma s |
 | `corpos` | 3 | 2 | 214 | Os 5 corpos lado a lado na mesma escala (magro, médio, robusto, criança de 1,20 m e idoso curvado), em 3 compo |
 
+## Robô militar
+
+| Item | Variantes | Quadros | Malhas | Descrição |
+|---|---|---|---|---|
+| `robo-militar` | 3 | 4 | 441 | Robô de reconhecimento sobre esteiras: casco com camuflagem, cabeça com lente de visão noturna, lente térmica  |
+| `mina-enterrada` | 3 | 4 | 110 | Corte de terreno (grama, terra, pedra) com um artefato enterrado: régua de profundidade, halo de alerta e anéi |
+| `varredura-do-solo` | 3 | 4 | 177 | Radar de penetração no solo: o sensor passa sobre o chão, as ondas descem, batem no objeto enterrado e voltam, |
+| `radar` | 3 | 4 | 275 | Tela de radar circular: moldura de metal, anéis de distância, feixe que gira com rastro que se apaga, ecos que |
+| `visao-noturna` | 3 | 4 | 316 | Visão noturna monocromática: cenas de floresta, deserto e ruína com lua, estrelas, mato que balança e uma silh |
+| `visao-termica` | 3 | 4 | 497 | Visão térmica: o calor aparece em camadas do magenta ao amarelo-branco sobre um fundo frio roxo; pessoa atrás  |
+
 ---
 
-**Total:** 8 família(s), 111 itens, 435 variantes.
+**Total:** 9 família(s), 117 itens, 453 variantes.
