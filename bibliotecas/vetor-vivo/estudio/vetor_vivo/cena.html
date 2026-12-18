@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cena · vetor vivo</title>
+<style>
+@font-face { font-family: 'Legenda'; src: url('/vetor_vivo/fontes/Outfit.ttf') format('truetype'); font-weight: 100 900; }
+html, body { margin: 0; background: #000; overflow: hidden; }
+canvas { display: block; }
+/* legenda: caixa alta, contorno escuro e sombra, centrada na altura `v` da tela (74% por padrão). Duas camadas: o contorno atrás e o texto na frente. */
+#legenda { position: absolute; left: 0; right: 0; display: none; place-items: center; pointer-events: none; font-family: 'Legenda', sans-serif; font-weight: 800; text-transform: uppercase; white-space: nowrap; line-height: 1; letter-spacing: 0.01em; }
+#legenda span { grid-area: 1 / 1; }
+#legenda .contorno { color: #14122E; -webkit-text-stroke: 0.16em #14122E; text-shadow: 0 0.08em 0.12em rgba(8, 6, 28, 0.55); }
+#legenda .texto { color: #FFFFFF; }
+</style>
+<script type="importmap">{"imports":{"three":"/motor3d/node_modules/three/build/three.module.js","three/addons/":"/motor3d/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="legenda"><span class="contorno"></span><span class="texto"></span></div>
+<script type="module">
+// Página de renderização de uma CENA. Duas origens:
+//   ?cena=<nome>      vetor_vivo/cenas/<nome>.js (demonstrações da biblioteca)
+//   ?projeto=<nome>   vetor_vivo/projetos/<nome>/cena.js, com os tempos de vetor_vivo/projetos/<nome>/tempos.json (o vídeo de um projeto)
+// A cena exporta criarCena({ w, h, semente, tempos, projeto }) -> { raiz, animar(t), duracao, enquadre: { cx, cy, altura }, fundo,
+//   [camadasDof], [humores], [diagnosticar], [textoNaTela(t)], [momentos()] }.
+// window.__desenhar(t) pinta o instante t (função pura de t) e a legenda do projeto por cima; o render tira a foto da página.
+import * as THREE from 'three';
+const q = new URLSearchParams(location.search);
+const W = Number(q.get('w') || 1280), H = Number(q.get('h') || 720);
+try {
+  const projeto = q.get('projeto');
+  let tempos = null;
+  if (projeto) {
+    const r = await fetch(`/vetor_vivo/projetos/${encodeURIComponent(projeto)}/tempos.json`, { cache: 'no-store' });
+    if (!r.ok) throw new Error(`o projeto "${projeto}" não tem tempos.json (rode: npm run video -- tempos ${projeto})`);
+    tempos = await r.json();
+  }
+  globalThis.__cenaNome = projeto || q.get('cena') || 'vitrine';
+  globalThis.__tempos = tempos;
+  // humor (?humor=fofinho|neutro|serio|tenso): troca a paleta do kit ANTES de a cena e os ativos carregarem (alguns fixam cores no topo do módulo)
+  if (q.get('humor')) { const { aplicarHumor } = await import('./kit/humor.js'); globalThis.__humor = aplicarHumor(q.get('humor')); }
+  const mod = await import(projeto ? `./projetos/${projeto}/cena.js` : `./cenas/${globalThis.__cenaNome.replace(/-/g, '_')}.js`);
+  const cena = await mod.criarCena({ w: W, h: H, semente: Number(q.get('semente') || 1), tempos, projeto });
+  const canvas = document.getElementById('c');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, stencil: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(W, H, false);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  const cena3 = new THREE.Scene();
+  cena3.background = new THREE.Color(cena.fundo || '#07061C');
+  cena3.add(cena.raiz);
+  const e = cena.enquadre || { cx: 0, cy: 0, altura: 10 };
+  const asp = W / H, meiaH = e.altura / 2;
+  const cam = new THREE.OrthographicCamera(e.cx - meiaH * asp, e.cx + meiaH * asp, e.cy + meiaH, e.cy - meiaH, -200, 200);
+  window.__duracao = cena.duracao || (tempos && tempos.total) || 10;
+  window.__trechosHumor = cena.humores || null; // [[t0, humor], ...]: o render reabre a página com o humor de cada trecho
+  window.__cena3 = cena3; window.__cam = cam;
+  // ---- PROFUNDIDADE DE CAMPO POR CAMADA (lente): o plano do assunto fica nítido e cada outra camada sai de foco conforme a distância a ele
+  // (cena.camadasDof = [{ nome, obj, desfoque }], de trás para a frente; desfoque = sigma em pixels a 1080 de altura, 0 = nítido).
+  const usarDof = !!cena.camadasDof && q.get('dof') !== '0';
+  let desenhaDof = null;
+  if (usarDof) {
+    const tipo = THREE.HalfFloatType, opts = { type: tipo, format: THREE.RGBAFormat, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, depthBuffer: true, stencilBuffer: true };
+    const rtCamada = new THREE.WebGLRenderTarget(W, H, { ...opts, samples: 4 });
+    const rtA = new THREE.WebGLRenderTarget(W, H, { ...opts, depthBuffer: false, stencilBuffer: false });
+    const rtB = new THREE.WebGLRenderTarget(W, H, { ...opts, depthBuffer: false, stencilBuffer: false });
+    const rtAcc = new THREE.WebGLRenderTarget(W, H, { ...opts, depthBuffer: false, stencilBuffer: false });
+    const quadCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), geo = new THREE.PlaneGeometry(2, 2);
+    const vert = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
+    const matBlur = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { tex: { value: null }, passo: { value: new THREE.Vector2() }, sigma: { value: 1 } }, vertexShader: vert,
+      fragmentShader: 'uniform sampler2D tex; uniform vec2 passo; uniform float sigma; varying vec2 vUv; void main(){ float dp = max(sigma * 3.0 / 16.0, 0.6); vec4 soma = vec4(0.0); float ws = 0.0; for (int i = -16; i <= 16; i++) { float o = float(i) * dp; float w = exp(-0.5 * o * o / (sigma * sigma)); soma += texture2D(tex, vUv + passo * o) * w; ws += w; } gl_FragColor = soma / ws; }' });
+    const matSobre = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, transparent: true, blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneMinusSrcAlphaFactor,
+      uniforms: { tex: { value: null } }, vertexShader: vert, fragmentShader: 'uniform sampler2D tex; varying vec2 vUv; void main(){ gl_FragColor = texture2D(tex, vUv); }' });
+    const matFim = new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, uniforms: { tex: { value: null }, vinheta: { value: cena.vinheta ?? 0.1 } }, vertexShader: vert,
+      fragmentShader: 'uniform sampler2D tex; uniform float vinheta; varying vec2 vUv;\nvoid main(){ vec3 c = texture2D(tex, vUv).rgb; vec2 d = vUv - 0.5; float v = 1.0 - vinheta * smoothstep(0.25, 0.75, dot(d, d) * 2.0); gl_FragColor = vec4(c * v, 1.0);\n#include <colorspace_fragment>\n}' });
+    const quad = new THREE.Mesh(geo, matSobre), quadCena = new THREE.Scene(); quadCena.add(quad);
+    const passe = (mat, alvo) => { quad.material = mat; renderer.setRenderTarget(alvo); renderer.render(quadCena, quadCam); };
+    const corFundo = new THREE.Color(cena.fundo || '#07061C');
+    desenhaDof = (t) => {
+      cena.animar(t);
+      renderer.autoClear = false;
+      const fundoAnt = cena3.background; cena3.background = null;
+      renderer.setRenderTarget(rtAcc); renderer.setClearColor(corFundo, 1); renderer.clear(true, true, true);
+      const vis = cena.camadasDof.map((c) => c.obj.visible);
+      for (let i = 0; i < cena.camadasDof.length; i++) {
+        cena.camadasDof.forEach((c, k) => { c.obj.visible = k === i; });
+        renderer.setRenderTarget(rtCamada); renderer.setClearColor(0x000000, 0); renderer.clear(true, true, true);
+        renderer.render(cena3, cam);
+        let fonte = rtCamada.texture;
+        const sg = (cena.camadasDof[i].desfoque || 0) * (H / 1080);
+        if (sg > 0.2) {
+          matBlur.uniforms.sigma.value = sg;
+          matBlur.uniforms.tex.value = fonte; matBlur.uniforms.passo.value.set(1 / W, 0); passe(matBlur, rtA);
+          matBlur.uniforms.tex.value = rtA.texture; matBlur.uniforms.passo.value.set(0, 1 / H); passe(matBlur, rtB);
+          fonte = rtB.texture;
+        }
+        matSobre.uniforms.tex.value = fonte; passe(matSobre, rtAcc);
+      }
+      cena.camadasDof.forEach((c, k) => { c.obj.visible = vis[k]; });
+      cena3.background = fundoAnt;
+      matFim.uniforms.tex.value = rtAcc.texture; passe(matFim, null);
+      renderer.autoClear = true;
+    };
+  }
+  // ---- LEGENDA do projeto (blocos curtos de tempos.json), por cima do quadro; some quando a cena mostra um texto (um texto por vez)
+  const LEG = q.get('legenda') !== '0' && tempos && Array.isArray(tempos.legenda) ? tempos.legenda : [];
+  const elLeg = document.getElementById('legenda'), spans = elLeg.querySelectorAll('span');
+  const tamLeg = Math.round(H * (64 / 1920));
+  elLeg.style.fontSize = tamLeg + 'px';
+  if (LEG.length) { await document.fonts.load(`800 ${tamLeg}px Legenda`, 'ÁÉÍÓÚÂÊÔÃÕÇ'); await document.fonts.ready; }
+  const legendaEm = (t) => {
+    if (!LEG.length || (cena.textoNaTela && cena.textoNaTela(t))) return null;
+    return LEG.find((b) => t >= b.t0 && t < b.t1) || null;
+  };
+  let legAtual = null;
+  const pintarLegenda = (t) => {
+    const b = legendaEm(t);
+    if (b === legAtual) return;
+    legAtual = b;
+    if (!b) { elLeg.style.display = 'none'; return; }
+    spans.forEach((s) => { s.textContent = b.texto; });
+    elLeg.style.top = `${Math.round((b.v ?? 0.74) * H - tamLeg / 2)}px`;
+    elLeg.style.display = 'grid';
+  };
+  window.__desenhar = (t) => { if (desenhaDof) desenhaDof(t); else { cena.animar(t); renderer.render(cena3, cam); } pintarLegenda(t); };
+  window.__legendaEm = (t) => { const b = legendaEm(t); return b && b.texto; };
+  window.__dof = usarDof;
+  window.__momentos = cena.momentos ? () => cena.momentos() : null; // { idDoPlano: t } o melhor instante de cada plano para a folha de quadros
+  // MAPA DE PROFUNDIDADE: a mesma cena, cada pixel colorido pelo z de quem está na frente (azul = longe, vermelho = perto), sem recorte nem brilho.
+  const matProf = new THREE.ShaderMaterial({
+    side: THREE.DoubleSide, uniforms: { zmin: { value: -3.2 }, zmax: { value: 2.4 } },
+    vertexShader: 'varying float vZ; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vZ = w.z; gl_Position = projectionMatrix * viewMatrix * w; }',
+    fragmentShader: 'uniform float zmin; uniform float zmax; varying float vZ; vec3 rampa(float u){ return vec3(clamp(1.5-abs(4.0*u-3.0),0.0,1.0), clamp(1.5-abs(4.0*u-2.0),0.0,1.0), clamp(1.5-abs(4.0*u-1.0),0.0,1.0)); } void main(){ float u = clamp((vZ - zmin) / (zmax - zmin), 0.0, 1.0); gl_FragColor = vec4(rampa(u), 1.0); }',
+  });
+  window.__profundidade = (t) => {
+    cena.animar(t);
+    const ocultos = [];
+    cena3.traverse((o) => { if (o.isMesh && (o.isInstancedMesh || (o.material && o.material.blending === THREE.AdditiveBlending)) && o.visible) { o.visible = false; ocultos.push(o); } });
+    const fundoAnt = cena3.background;
+    cena3.overrideMaterial = matProf; cena3.background = new THREE.Color('#000000');
+    renderer.render(cena3, cam);
+    cena3.overrideMaterial = null; cena3.background = fundoAnt;
+    ocultos.forEach((o) => { o.visible = true; });
+    elLeg.style.display = 'none'; legAtual = null;
+  };
+  window.__diag = cena.diagnosticar ? (opcoes) => cena.diagnosticar(opcoes) : null;
+  window.__desenhar(0);
+  window.__pronto = true;
+} catch (err) {
+  window.__erro = String((err && err.stack) || err);
+}
+</script>
+</body>
+</html>

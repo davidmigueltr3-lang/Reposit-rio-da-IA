@@ -1,0 +1,6096 @@
+{
+ "itens": {
+  "bacterias/bacilo": {
+   "fundo_noite": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 83.9,
+    "razao": 7.82,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 93.4,
+    "razao": 6.82,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.003,
+    "borda": 43.9,
+    "razao": 1.81,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 52.1,
+    "razao": 1.73,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 93.4,
+    "razao": 6.82,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 72.4,
+    "razao": 5.4,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.71,
+    "some": 0.017,
+    "borda": 42.1,
+    "razao": 3.48,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.69,
+    "some": 0.106,
+    "borda": 41.7,
+    "razao": 2.81,
+    "classe": "ok"
+   }
+  },
+  "bacterias/coco": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 41.8,
+    "razao": 2.84,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 53.6,
+    "razao": 2.59,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.011,
+    "borda": 41.2,
+    "razao": 2.07,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 51.7,
+    "razao": 2.03,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 53.6,
+    "razao": 2.59,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 37.5,
+    "razao": 2.13,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.49,
+    "some": 0.002,
+    "borda": 17.7,
+    "razao": 1.59,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.48,
+    "some": 0.087,
+    "borda": 13.9,
+    "razao": 1.22,
+    "classe": "fraco"
+   }
+  },
+  "bacterias/diplococo-e-cadeia": {
+   "fundo_noite": {
+    "separa": 0.86,
+    "some": 0,
+    "borda": 37.3,
+    "razao": 3.07,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.87,
+    "some": 0,
+    "borda": 41.8,
+    "razao": 2.88,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.68,
+    "some": 0.017,
+    "borda": 20.8,
+    "razao": 1.23,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.72,
+    "some": 0,
+    "borda": 28.1,
+    "razao": 1.22,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.87,
+    "some": 0,
+    "borda": 41.8,
+    "razao": 2.88,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.61,
+    "some": 0,
+    "borda": 33.9,
+    "razao": 2.47,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.54,
+    "some": 0,
+    "borda": 20,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.46,
+    "some": 0.019,
+    "borda": 13.6,
+    "razao": 1.45,
+    "classe": "fraco"
+   }
+  },
+  "bacterias/espirilo": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0.012,
+    "borda": 55.3,
+    "razao": 4.12,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 68.1,
+    "razao": 3.6,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 48.4,
+    "razao": 3.55,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 52.5,
+    "razao": 3.47,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 68.1,
+    "razao": 3.6,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 50,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.54,
+    "some": 0.039,
+    "borda": 22.6,
+    "razao": 1.92,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.41,
+    "some": 0.263,
+    "borda": 13.6,
+    "razao": 1.1,
+    "classe": "fraco"
+   }
+  },
+  "bacterias/vibriao": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 97.5,
+    "razao": 4.88,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 99.7,
+    "razao": 4.48,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 88.5,
+    "razao": 2.34,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 89.2,
+    "razao": 2.23,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 99.7,
+    "razao": 4.48,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 92.3,
+    "razao": 3.63,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 46.4,
+    "razao": 2.52,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 43.7,
+    "razao": 1.87,
+    "classe": "ok"
+   }
+  },
+  "bacterias/bacteria-com-flagelo": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0.006,
+    "borda": 66.8,
+    "razao": 5.69,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 79.5,
+    "razao": 5.09,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 44.7,
+    "razao": 2.3,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 52.1,
+    "razao": 2.28,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 79.5,
+    "razao": 5.09,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 60.2,
+    "razao": 3.95,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.61,
+    "some": 0.018,
+    "borda": 34.3,
+    "razao": 2.63,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.57,
+    "some": 0.121,
+    "borda": 26.2,
+    "razao": 1.66,
+    "classe": "ok"
+   }
+  },
+  "bacterias/bacteria-em-corte": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 87.9,
+    "razao": 6.1,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 92.2,
+    "razao": 5.35,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 67.7,
+    "razao": 2,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 1,
+    "some": 0.007,
+    "borda": 70.2,
+    "razao": 1.95,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 92.2,
+    "razao": 5.35,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 81.6,
+    "razao": 4.83,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 55.5,
+    "razao": 4.11,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.98,
+    "some": 0.043,
+    "borda": 56.4,
+    "razao": 3.73,
+    "classe": "ok"
+   }
+  },
+  "bacterias/divisao-binaria": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 104.8,
+    "razao": 7.48,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 122.2,
+    "razao": 6.49,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 64.6,
+    "razao": 1.53,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 77.6,
+    "razao": 1.5,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 122.2,
+    "razao": 6.49,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 96.7,
+    "razao": 4.31,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 37.3,
+    "razao": 3.06,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.6,
+    "some": 0,
+    "borda": 31.3,
+    "razao": 2.01,
+    "classe": "ok"
+   }
+  },
+  "bacterias/colonia": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 61.8,
+    "razao": 3.18,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 53.5,
+    "razao": 2.75,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 1,
+    "some": 0,
+    "borda": 76.4,
+    "razao": 3.32,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 68.3,
+    "razao": 3.26,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 53.5,
+    "razao": 2.75,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 50.9,
+    "razao": 2.58,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.91,
+    "some": 0.005,
+    "borda": 37.6,
+    "razao": 1.78,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.87,
+    "some": 0.005,
+    "borda": 44.7,
+    "razao": 1.99,
+    "classe": "ok"
+   }
+  },
+  "bacterias/virus": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 113.7,
+    "razao": 9.1,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 131.4,
+    "razao": 7.8,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 70.8,
+    "razao": 1.57,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 85.4,
+    "razao": 1.56,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 131.4,
+    "razao": 7.8,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 106.2,
+    "razao": 5.73,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 53.6,
+    "razao": 4.15,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.95,
+    "some": 0.01,
+    "borda": 53,
+    "razao": 3.24,
+    "classe": "ok"
+   }
+  },
+  "bacterias/globulo-branco": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 77.7,
+    "razao": 8.23,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 66.4,
+    "razao": 7.61,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.77,
+    "some": 0.002,
+    "borda": 59.8,
+    "razao": 1.1,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.71,
+    "some": 0.331,
+    "borda": 48.2,
+    "razao": 1.13,
+    "classe": "some"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 66.4,
+    "razao": 7.61,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 66.8,
+    "razao": 8.82,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0.003,
+    "borda": 66.7,
+    "razao": 9.03,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.98,
+    "some": 0.012,
+    "borda": 58.4,
+    "razao": 6.5,
+    "classe": "ok"
+   }
+  },
+  "bacterias/celula-humana-em-corte": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 77.7,
+    "razao": 4.59,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 73,
+    "razao": 4.12,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 76.6,
+    "razao": 2.42,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 68.4,
+    "razao": 2.32,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 73,
+    "razao": 4.12,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 66.2,
+    "razao": 3.74,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0.004,
+    "borda": 54.3,
+    "razao": 2.5,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.99,
+    "some": 0.017,
+    "borda": 69.9,
+    "razao": 3.03,
+    "classe": "ok"
+   }
+  },
+  "bacterias/campo-do-microscopio": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.301,
+    "borda": 71.5,
+    "razao": 5.03,
+    "classe": "some"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.003,
+    "borda": 64,
+    "razao": 4.76,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 60.7,
+    "razao": 1.47,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 53.1,
+    "razao": 1.45,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0.301,
+    "borda": 71.5,
+    "razao": 5.03,
+    "classe": "some"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.413,
+    "borda": 61.4,
+    "razao": 4.52,
+    "classe": "some"
+   },
+   "humor_serio": {
+    "separa": 0.95,
+    "some": 0.648,
+    "borda": 46.7,
+    "razao": 3.89,
+    "classe": "some"
+   },
+   "humor_tenso": {
+    "separa": 0.88,
+    "some": 0.748,
+    "borda": 41.6,
+    "razao": 1.93,
+    "classe": "some"
+   }
+  },
+  "carros/sedan": {
+   "fundo_noite": {
+    "separa": 0.58,
+    "some": 0.086,
+    "borda": 31.6,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.63,
+    "some": 0.007,
+    "borda": 29.4,
+    "razao": 1.7,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 73.5,
+    "razao": 3.37,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.039,
+    "borda": 66.7,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.58,
+    "some": 0.086,
+    "borda": 31.6,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.53,
+    "some": 0.097,
+    "borda": 26.9,
+    "razao": 1.92,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.53,
+    "some": 0.096,
+    "borda": 23.7,
+    "razao": 1.81,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.52,
+    "some": 0.132,
+    "borda": 23.7,
+    "razao": 1.62,
+    "classe": "ok"
+   }
+  },
+  "carros/hatch": {
+   "fundo_noite": {
+    "separa": 0.56,
+    "some": 0.08,
+    "borda": 30.3,
+    "razao": 2.18,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.64,
+    "some": 0.003,
+    "borda": 30.6,
+    "razao": 1.97,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.001,
+    "borda": 46.4,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.94,
+    "some": 0.038,
+    "borda": 54.2,
+    "razao": 3,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.56,
+    "some": 0.08,
+    "borda": 30.3,
+    "razao": 2.18,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.53,
+    "some": 0.09,
+    "borda": 29.1,
+    "razao": 2.06,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.52,
+    "some": 0.092,
+    "borda": 22.8,
+    "razao": 1.86,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.45,
+    "some": 0.152,
+    "borda": 15.1,
+    "razao": 1.37,
+    "classe": "fraco"
+   }
+  },
+  "carros/suv": {
+   "fundo_noite": {
+    "separa": 0.44,
+    "some": 0.09,
+    "borda": 15.6,
+    "razao": 1.45,
+    "classe": "fraco"
+   },
+   "fundo_violeta": {
+    "separa": 0.67,
+    "some": 0.008,
+    "borda": 29.7,
+    "razao": 1.24,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 72.7,
+    "razao": 4.31,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.045,
+    "borda": 67.6,
+    "razao": 4.06,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.44,
+    "some": 0.09,
+    "borda": 15.6,
+    "razao": 1.45,
+    "classe": "fraco"
+   },
+   "humor_neutro": {
+    "separa": 0.42,
+    "some": 0.1,
+    "borda": 14.7,
+    "razao": 1.42,
+    "classe": "fraco"
+   },
+   "humor_serio": {
+    "separa": 0.42,
+    "some": 0.105,
+    "borda": 13.7,
+    "razao": 1.39,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.41,
+    "some": 0.15,
+    "borda": 8.9,
+    "razao": 1.17,
+    "classe": "fraco"
+   }
+  },
+  "carros/van": {
+   "fundo_noite": {
+    "separa": 0.42,
+    "some": 0.058,
+    "borda": 15.4,
+    "razao": 1.45,
+    "classe": "fraco"
+   },
+   "fundo_violeta": {
+    "separa": 0.66,
+    "some": 0.01,
+    "borda": 31.2,
+    "razao": 1.23,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 48,
+    "razao": 4.3,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.021,
+    "borda": 55.7,
+    "razao": 4.06,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.42,
+    "some": 0.058,
+    "borda": 15.4,
+    "razao": 1.45,
+    "classe": "fraco"
+   },
+   "humor_neutro": {
+    "separa": 0.41,
+    "some": 0.071,
+    "borda": 14.4,
+    "razao": 1.41,
+    "classe": "fraco"
+   },
+   "humor_serio": {
+    "separa": 0.4,
+    "some": 0.077,
+    "borda": 13.3,
+    "razao": 1.38,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.37,
+    "some": 0.12,
+    "borda": 8.8,
+    "razao": 1.16,
+    "classe": "fraco"
+   }
+  },
+  "carros/picape": {
+   "fundo_noite": {
+    "separa": 0.56,
+    "some": 0.091,
+    "borda": 36.8,
+    "razao": 1.81,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.6,
+    "some": 0.015,
+    "borda": 33.8,
+    "razao": 1.66,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 57.5,
+    "razao": 3.91,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.038,
+    "borda": 49.4,
+    "razao": 3.71,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.56,
+    "some": 0.091,
+    "borda": 36.8,
+    "razao": 1.81,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.54,
+    "some": 0.102,
+    "borda": 34.7,
+    "razao": 1.75,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.52,
+    "some": 0.111,
+    "borda": 23,
+    "razao": 1.71,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.49,
+    "some": 0.171,
+    "borda": 18.9,
+    "razao": 1.36,
+    "classe": "fraco"
+   }
+  },
+  "carros/caminhao": {
+   "fundo_noite": {
+    "separa": 0.6,
+    "some": 0.065,
+    "borda": 57.6,
+    "razao": 3.98,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.82,
+    "some": 0.003,
+    "borda": 65.2,
+    "razao": 3.43,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 66.6,
+    "razao": 3.08,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.033,
+    "borda": 59.9,
+    "razao": 2.92,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.6,
+    "some": 0.065,
+    "borda": 57.6,
+    "razao": 3.98,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.6,
+    "some": 0.073,
+    "borda": 52.1,
+    "razao": 3.42,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.59,
+    "some": 0.073,
+    "borda": 39.7,
+    "razao": 2.96,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.54,
+    "some": 0.097,
+    "borda": 38.6,
+    "razao": 2.06,
+    "classe": "ok"
+   }
+  },
+  "carros/onibus": {
+   "fundo_noite": {
+    "separa": 0.56,
+    "some": 0.054,
+    "borda": 43,
+    "razao": 3.56,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.65,
+    "some": 0.004,
+    "borda": 39.6,
+    "razao": 3.03,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 60.1,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.015,
+    "borda": 63.4,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.56,
+    "some": 0.054,
+    "borda": 43,
+    "razao": 3.56,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.56,
+    "some": 0.064,
+    "borda": 39.5,
+    "razao": 3.43,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.55,
+    "some": 0.075,
+    "borda": 41.9,
+    "razao": 3.52,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.54,
+    "some": 0.113,
+    "borda": 27.4,
+    "razao": 1.87,
+    "classe": "ok"
+   }
+  },
+  "carros/taxi": {
+   "fundo_noite": {
+    "separa": 0.59,
+    "some": 0.111,
+    "borda": 50.4,
+    "razao": 3.16,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.65,
+    "some": 0.002,
+    "borda": 56.1,
+    "razao": 2.84,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 64.1,
+    "razao": 1.98,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.072,
+    "borda": 65.7,
+    "razao": 2.03,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.59,
+    "some": 0.111,
+    "borda": 50.4,
+    "razao": 3.16,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.57,
+    "some": 0.126,
+    "borda": 47.6,
+    "razao": 3.16,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.58,
+    "some": 0.123,
+    "borda": 41.1,
+    "razao": 2.77,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.55,
+    "some": 0.16,
+    "borda": 38.9,
+    "razao": 2.26,
+    "classe": "ok"
+   }
+  },
+  "carros/ambulancia": {
+   "fundo_noite": {
+    "separa": 0.57,
+    "some": 0.051,
+    "borda": 35.9,
+    "razao": 2.73,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.65,
+    "some": 0.004,
+    "borda": 35.6,
+    "razao": 2.39,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.66,
+    "some": 0.012,
+    "borda": 44,
+    "razao": 2.14,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.64,
+    "some": 0.4,
+    "borda": 39.8,
+    "razao": 2.17,
+    "classe": "some"
+   },
+   "humor_fofinho": {
+    "separa": 0.57,
+    "some": 0.051,
+    "borda": 35.9,
+    "razao": 2.73,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.56,
+    "some": 0.065,
+    "borda": 35,
+    "razao": 2.77,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.56,
+    "some": 0.071,
+    "borda": 33.2,
+    "razao": 2.74,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.55,
+    "some": 0.096,
+    "borda": 32.7,
+    "razao": 1.88,
+    "classe": "ok"
+   }
+  },
+  "carros/carro-de-policia": {
+   "fundo_noite": {
+    "separa": 0.56,
+    "some": 0.083,
+    "borda": 29.9,
+    "razao": 1.9,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.65,
+    "some": 0.007,
+    "borda": 29.5,
+    "razao": 1.7,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0.002,
+    "borda": 60,
+    "razao": 3.44,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.236,
+    "borda": 55.6,
+    "razao": 3.38,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.56,
+    "some": 0.083,
+    "borda": 29.9,
+    "razao": 1.9,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.53,
+    "some": 0.094,
+    "borda": 26.4,
+    "razao": 1.79,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.51,
+    "some": 0.096,
+    "borda": 21.4,
+    "razao": 1.76,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.49,
+    "some": 0.135,
+    "borda": 18.1,
+    "razao": 1.4,
+    "classe": "fraco"
+   }
+  },
+  "carros/carro-de-bombeiro": {
+   "fundo_noite": {
+    "separa": 0.79,
+    "some": 0.057,
+    "borda": 82.3,
+    "razao": 6.26,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.81,
+    "some": 0.008,
+    "borda": 81.9,
+    "razao": 5.4,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.72,
+    "some": 0.019,
+    "borda": 48.1,
+    "razao": 1.71,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.66,
+    "some": 0.055,
+    "borda": 43.8,
+    "razao": 1.78,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.79,
+    "some": 0.057,
+    "borda": 82.3,
+    "razao": 6.26,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.78,
+    "some": 0.072,
+    "borda": 79.2,
+    "razao": 6.12,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.78,
+    "some": 0.087,
+    "borda": 65.7,
+    "razao": 4.82,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.78,
+    "some": 0.104,
+    "borda": 79.4,
+    "razao": 5.38,
+    "classe": "ok"
+   }
+  },
+  "carros/moto": {
+   "fundo_noite": {
+    "separa": 0.61,
+    "some": 0.066,
+    "borda": 33.5,
+    "razao": 2.2,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.79,
+    "some": 0.01,
+    "borda": 43.6,
+    "razao": 1.97,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.94,
+    "some": 0.003,
+    "borda": 68.7,
+    "razao": 3.61,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.92,
+    "some": 0.097,
+    "borda": 67.6,
+    "razao": 3.42,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.61,
+    "some": 0.066,
+    "borda": 33.5,
+    "razao": 2.2,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.57,
+    "some": 0.094,
+    "borda": 29.8,
+    "razao": 2.06,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.54,
+    "some": 0.095,
+    "borda": 25.4,
+    "razao": 1.82,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.48,
+    "some": 0.157,
+    "borda": 17.7,
+    "razao": 1.4,
+    "classe": "fraco"
+   }
+  },
+  "carros/bicicleta": {
+   "fundo_noite": {
+    "separa": 0.9,
+    "some": 0.009,
+    "borda": 67.9,
+    "razao": 6.2,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.87,
+    "some": 0.01,
+    "borda": 66.9,
+    "razao": 5.46,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.92,
+    "some": 0.036,
+    "borda": 45.4,
+    "razao": 1.68,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.63,
+    "some": 0.072,
+    "borda": 43.6,
+    "razao": 1.56,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.9,
+    "some": 0.009,
+    "borda": 67.9,
+    "razao": 6.2,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.85,
+    "some": 0.023,
+    "borda": 65.7,
+    "razao": 5.63,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.8,
+    "some": 0.041,
+    "borda": 52.5,
+    "razao": 4.61,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.77,
+    "some": 0.069,
+    "borda": 45.9,
+    "razao": 3.32,
+    "classe": "ok"
+   }
+  },
+  "carros/carro-em-corte": {
+   "fundo_noite": {
+    "separa": 0.79,
+    "some": 0.053,
+    "borda": 75.5,
+    "razao": 3.72,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.84,
+    "some": 0.006,
+    "borda": 63.9,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 86.7,
+    "razao": 3.66,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.03,
+    "borda": 75.5,
+    "razao": 3.54,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.006,
+    "borda": 63.9,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.77,
+    "some": 0.015,
+    "borda": 60.7,
+    "razao": 2.99,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.75,
+    "some": 0.224,
+    "borda": 44.4,
+    "razao": 1.98,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.77,
+    "some": 0.318,
+    "borda": 56.8,
+    "razao": 2.21,
+    "classe": "some"
+   }
+  },
+  "carros/farol-e-luzes": {
+   "fundo_noite": {
+    "separa": 0.6,
+    "some": 0.029,
+    "borda": 40.3,
+    "razao": 2.41,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.87,
+    "some": 0.007,
+    "borda": 43.7,
+    "razao": 2.13,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.011,
+    "borda": 48.4,
+    "razao": 3.3,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.01,
+    "borda": 58.5,
+    "razao": 3.16,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.6,
+    "some": 0.029,
+    "borda": 40.3,
+    "razao": 2.41,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.58,
+    "some": 0.033,
+    "borda": 34.3,
+    "razao": 2.2,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.55,
+    "some": 0.033,
+    "borda": 24.4,
+    "razao": 2.07,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.48,
+    "some": 0.078,
+    "borda": 18.5,
+    "razao": 1.52,
+    "classe": "fraco"
+   }
+  },
+  "carros/transito": {
+   "fundo_noite": {
+    "separa": 0.78,
+    "some": 0.064,
+    "borda": 53.2,
+    "razao": 3.22,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.82,
+    "some": 0.013,
+    "borda": 51.4,
+    "razao": 2.91,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.85,
+    "some": 0.027,
+    "borda": 47.5,
+    "razao": 2.15,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.84,
+    "some": 0.193,
+    "borda": 45.5,
+    "razao": 2.08,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.82,
+    "some": 0.013,
+    "borda": 51.4,
+    "razao": 2.91,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.71,
+    "some": 0.04,
+    "borda": 46.6,
+    "razao": 2.82,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.69,
+    "some": 0.125,
+    "borda": 34.2,
+    "razao": 2.45,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.65,
+    "some": 0.136,
+    "borda": 34.3,
+    "razao": 1.99,
+    "classe": "ok"
+   }
+  },
+  "cidades/predios": {
+   "fundo_noite": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 85.3,
+    "razao": 4.78,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.96,
+    "some": 0.007,
+    "borda": 89.2,
+    "razao": 4.11,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.003,
+    "borda": 52.9,
+    "razao": 2.25,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.88,
+    "some": 0.006,
+    "borda": 52.7,
+    "razao": 2.34,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.96,
+    "some": 0.007,
+    "borda": 89.2,
+    "razao": 4.11,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.95,
+    "some": 0.007,
+    "borda": 80.7,
+    "razao": 3.44,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.93,
+    "some": 0.024,
+    "borda": 45.1,
+    "razao": 2.6,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.93,
+    "some": 0.028,
+    "borda": 43.6,
+    "razao": 2.02,
+    "classe": "ok"
+   }
+  },
+  "cidades/skyline-dia": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 81.6,
+    "razao": 5.84,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 74.1,
+    "razao": 5.32,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 70.3,
+    "razao": 2.7,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.005,
+    "borda": 67.2,
+    "razao": 2.46,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 70.3,
+    "razao": 2.7,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.003,
+    "borda": 63.5,
+    "razao": 2.9,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.94,
+    "some": 0.014,
+    "borda": 46,
+    "razao": 3.12,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.94,
+    "some": 0.007,
+    "borda": 44.1,
+    "razao": 2.77,
+    "classe": "ok"
+   }
+  },
+  "cidades/skyline-noite": {
+   "fundo_noite": {
+    "separa": 0.95,
+    "some": 0.013,
+    "borda": 41.2,
+    "razao": 2.04,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.83,
+    "some": 0.078,
+    "borda": 32.2,
+    "razao": 1.87,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 85.2,
+    "razao": 7.41,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 69.4,
+    "razao": 6.67,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.95,
+    "some": 0.013,
+    "borda": 41.2,
+    "razao": 2.04,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.92,
+    "some": 0.012,
+    "borda": 34.7,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.66,
+    "some": 0.136,
+    "borda": 24.9,
+    "razao": 1.68,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.66,
+    "some": 0.115,
+    "borda": 25.8,
+    "razao": 1.42,
+    "classe": "ok"
+   }
+  },
+  "cidades/rua": {
+   "fundo_noite": {
+    "separa": 0.84,
+    "some": 0.02,
+    "borda": 72.7,
+    "razao": 3.18,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.91,
+    "some": 0.003,
+    "borda": 61.4,
+    "razao": 2.79,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.92,
+    "some": 0.006,
+    "borda": 67.1,
+    "razao": 2.4,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.92,
+    "some": 0.053,
+    "borda": 71,
+    "razao": 2.37,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.02,
+    "borda": 72.7,
+    "razao": 3.18,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.81,
+    "some": 0.028,
+    "borda": 62.3,
+    "razao": 3.04,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.76,
+    "some": 0.051,
+    "borda": 37.4,
+    "razao": 2.6,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0.066,
+    "borda": 36.4,
+    "razao": 1.69,
+    "classe": "ok"
+   }
+  },
+  "cidades/arvores-e-parque": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 71.2,
+    "razao": 5.88,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 87.4,
+    "razao": 5.23,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 41,
+    "razao": 2.18,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 51.9,
+    "razao": 2.23,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 87.4,
+    "razao": 5.23,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 69.5,
+    "razao": 4.73,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.92,
+    "some": 0.001,
+    "borda": 41.4,
+    "razao": 3.33,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.84,
+    "some": 0.012,
+    "borda": 34.8,
+    "razao": 2.28,
+    "classe": "ok"
+   }
+  },
+  "cidades/ponte": {
+   "fundo_noite": {
+    "separa": 0.9,
+    "some": 0.015,
+    "borda": 56.7,
+    "razao": 5.53,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.9,
+    "some": 0.017,
+    "borda": 52.9,
+    "razao": 5.03,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.78,
+    "some": 0.161,
+    "borda": 44.5,
+    "razao": 1.51,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.63,
+    "some": 0.296,
+    "borda": 33.7,
+    "razao": 1.45,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.9,
+    "some": 0.017,
+    "borda": 52.9,
+    "razao": 5.03,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.88,
+    "some": 0.025,
+    "borda": 50.8,
+    "razao": 5.15,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.86,
+    "some": 0.047,
+    "borda": 48.6,
+    "razao": 5.04,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0.08,
+    "borda": 40,
+    "razao": 3.39,
+    "classe": "ok"
+   }
+  },
+  "cidades/torre-de-radio": {
+   "fundo_noite": {
+    "separa": 0.92,
+    "some": 0.04,
+    "borda": 57.8,
+    "razao": 5.94,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.92,
+    "some": 0.033,
+    "borda": 54.2,
+    "razao": 5.34,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.91,
+    "some": 0.022,
+    "borda": 51.3,
+    "razao": 2.59,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.76,
+    "some": 0.16,
+    "borda": 33.2,
+    "razao": 2.44,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.92,
+    "some": 0.04,
+    "borda": 57.8,
+    "razao": 5.94,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.9,
+    "some": 0.045,
+    "borda": 56.7,
+    "razao": 6.08,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.89,
+    "some": 0.047,
+    "borda": 55.7,
+    "razao": 5.91,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.88,
+    "some": 0.057,
+    "borda": 43.6,
+    "razao": 3.74,
+    "classe": "ok"
+   }
+  },
+  "cidades/casa-em-corte": {
+   "fundo_noite": {
+    "separa": 0.93,
+    "some": 0.005,
+    "borda": 53.3,
+    "razao": 2.17,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.93,
+    "some": 0.009,
+    "borda": 33.1,
+    "razao": 1.9,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 79.4,
+    "razao": 6.64,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.048,
+    "borda": 70,
+    "razao": 6.79,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 79.4,
+    "razao": 6.64,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.028,
+    "borda": 70.8,
+    "razao": 6,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0.075,
+    "borda": 52.3,
+    "razao": 5.61,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.93,
+    "some": 0.01,
+    "borda": 47.9,
+    "razao": 3.88,
+    "classe": "ok"
+   }
+  },
+  "cidades/metro-subterraneo": {
+   "fundo_noite": {
+    "separa": 0.84,
+    "some": 0.009,
+    "borda": 52.4,
+    "razao": 1.96,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0.027,
+    "borda": 30.2,
+    "razao": 1.82,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 82.2,
+    "razao": 8.58,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.67,
+    "some": 0.028,
+    "borda": 72.4,
+    "razao": 7.4,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.009,
+    "borda": 52.4,
+    "razao": 1.96,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.84,
+    "some": 0.012,
+    "borda": 36.8,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.84,
+    "some": 0.026,
+    "borda": 23.4,
+    "razao": 1.72,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.35,
+    "some": 0.037,
+    "borda": 16,
+    "razao": 1.24,
+    "classe": "fraco"
+   }
+  },
+  "cidades/bairro-completo": {
+   "fundo_noite": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 77.8,
+    "razao": 6.24,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.004,
+    "borda": 68.6,
+    "razao": 5.64,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.93,
+    "some": 0.016,
+    "borda": 54.8,
+    "razao": 2.1,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.84,
+    "some": 0.06,
+    "borda": 54.2,
+    "razao": 1.97,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.93,
+    "some": 0.016,
+    "borda": 54.8,
+    "razao": 2.1,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.81,
+    "some": 0.032,
+    "borda": 47,
+    "razao": 2.11,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.73,
+    "some": 0.127,
+    "borda": 35.2,
+    "razao": 2.41,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.81,
+    "some": 0.071,
+    "borda": 36.6,
+    "razao": 2.01,
+    "classe": "ok"
+   }
+  },
+  "cidades/mobiliario-urbano": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 90.8,
+    "razao": 4.94,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 91.1,
+    "razao": 4.4,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 80.6,
+    "razao": 2.96,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 79.2,
+    "razao": 2.81,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 90.8,
+    "razao": 4.94,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 81.3,
+    "razao": 4.57,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.92,
+    "some": 0.004,
+    "borda": 60.5,
+    "razao": 3.42,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.94,
+    "some": 0.004,
+    "borda": 80.3,
+    "razao": 3.62,
+    "classe": "ok"
+   }
+  },
+  "corpo/silhueta": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 81.8,
+    "razao": 3.71,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 89.2,
+    "razao": 3.39,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.003,
+    "borda": 55.1,
+    "razao": 2.38,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.94,
+    "some": 0.025,
+    "borda": 56.7,
+    "razao": 2.35,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 89.2,
+    "razao": 3.39,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 82.4,
+    "razao": 3.27,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.76,
+    "some": 0.039,
+    "borda": 72.7,
+    "razao": 3.28,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0.078,
+    "borda": 72.3,
+    "razao": 3.63,
+    "classe": "ok"
+   }
+  },
+  "corpo/esqueleto": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 69.1,
+    "razao": 8.13,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0.007,
+    "borda": 75.5,
+    "razao": 7.25,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.33,
+    "some": 0.179,
+    "borda": 15.3,
+    "razao": 1.28,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.67,
+    "some": 0.003,
+    "borda": 23.1,
+    "razao": 1.25,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0.007,
+    "borda": 75.5,
+    "razao": 7.25,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0.012,
+    "borda": 62.8,
+    "razao": 6.77,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.96,
+    "some": 0.012,
+    "borda": 55,
+    "razao": 5.95,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.9,
+    "some": 0.013,
+    "borda": 37.1,
+    "razao": 3.29,
+    "classe": "ok"
+   }
+  },
+  "corpo/corpo-em-camadas": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 84.5,
+    "razao": 4.19,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 94.3,
+    "razao": 3.83,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.93,
+    "some": 0.004,
+    "borda": 48.2,
+    "razao": 2.04,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 55.3,
+    "razao": 1.96,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 94.3,
+    "razao": 3.83,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 84,
+    "razao": 3.75,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 75.7,
+    "razao": 3.81,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 73.9,
+    "razao": 4.14,
+    "classe": "ok"
+   }
+  },
+  "corpo/sistema-camadas-revelar": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 81.5,
+    "razao": 3.72,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 88.6,
+    "razao": 3.41,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.93,
+    "some": 0.009,
+    "borda": 58.4,
+    "razao": 2.81,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.93,
+    "some": 0.026,
+    "borda": 57,
+    "razao": 2.8,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 88.6,
+    "razao": 3.41,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 82.3,
+    "razao": 3.3,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.78,
+    "some": 0.036,
+    "borda": 63.5,
+    "razao": 3.26,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.78,
+    "some": 0.072,
+    "borda": 64,
+    "razao": 3.59,
+    "classe": "ok"
+   }
+  },
+  "corpo/coracao": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 81.7,
+    "razao": 4.9,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 78.1,
+    "razao": 4.49,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 79.4,
+    "razao": 2.62,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.005,
+    "borda": 70,
+    "razao": 2.7,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 78.1,
+    "razao": 4.49,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 74.3,
+    "razao": 3.66,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.8,
+    "some": 0.011,
+    "borda": 43.2,
+    "razao": 2.63,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.89,
+    "some": 0.023,
+    "borda": 50.3,
+    "razao": 1.98,
+    "classe": "ok"
+   }
+  },
+  "corpo/pulmoes": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 80.5,
+    "razao": 8.35,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 70.3,
+    "razao": 7.51,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.87,
+    "some": 0.02,
+    "borda": 42.7,
+    "razao": 1.62,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.66,
+    "some": 0.02,
+    "borda": 31.6,
+    "razao": 1.58,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 70.3,
+    "razao": 7.51,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 62.5,
+    "razao": 7.4,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 56,
+    "razao": 6.53,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.77,
+    "some": 0.005,
+    "borda": 39.7,
+    "razao": 3.42,
+    "classe": "ok"
+   }
+  },
+  "corpo/cerebro": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 75.9,
+    "razao": 4.21,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 61,
+    "razao": 3.82,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 80.7,
+    "razao": 2.83,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.007,
+    "borda": 61.7,
+    "razao": 2.67,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 61,
+    "razao": 3.82,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 49.2,
+    "razao": 3.81,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.94,
+    "some": 0.001,
+    "borda": 37.5,
+    "razao": 3.41,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.49,
+    "some": 0.18,
+    "borda": 19,
+    "razao": 1.58,
+    "classe": "fraco"
+   }
+  },
+  "corpo/sistema-digestivo": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 91.9,
+    "razao": 4.69,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 98.6,
+    "razao": 4.08,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 71,
+    "razao": 2.98,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 71.9,
+    "razao": 3.14,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 98.6,
+    "razao": 4.08,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 84.7,
+    "razao": 3.98,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0.027,
+    "borda": 55.4,
+    "razao": 3.24,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.94,
+    "some": 0.029,
+    "borda": 51.3,
+    "razao": 2.25,
+    "classe": "ok"
+   }
+  },
+  "corpo/sistema-circulatorio": {
+   "fundo_noite": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 67.6,
+    "razao": 2.55,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 62.3,
+    "razao": 2.28,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 68.9,
+    "razao": 2.14,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.019,
+    "borda": 62.4,
+    "razao": 2.14,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 62.3,
+    "razao": 2.28,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 55.8,
+    "razao": 2.01,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.84,
+    "some": 0.01,
+    "borda": 32.3,
+    "razao": 1.53,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.89,
+    "some": 0.071,
+    "borda": 43.6,
+    "razao": 1.46,
+    "classe": "ok"
+   }
+  },
+  "corpo/rins-e-bexiga": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 83.4,
+    "razao": 5.51,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 77.8,
+    "razao": 4.83,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.002,
+    "borda": 73,
+    "razao": 2.5,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.005,
+    "borda": 72.3,
+    "razao": 2.48,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 77.8,
+    "razao": 4.83,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 74.5,
+    "razao": 4.73,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.82,
+    "some": 0.011,
+    "borda": 45.9,
+    "razao": 3.16,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.82,
+    "some": 0.032,
+    "borda": 52.9,
+    "razao": 2.59,
+    "classe": "ok"
+   }
+  },
+  "corpo/olho-em-corte": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 89.1,
+    "razao": 13.95,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 90.1,
+    "razao": 12.49,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.48,
+    "some": 0.204,
+    "borda": 18.5,
+    "razao": 1.09,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.43,
+    "some": 0.097,
+    "borda": 12.5,
+    "razao": 1.09,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 90.1,
+    "razao": 12.49,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 83.6,
+    "razao": 11.22,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 75.5,
+    "razao": 9.36,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 64.4,
+    "razao": 8.02,
+    "classe": "ok"
+   }
+  },
+  "corpo/mao-ossos": {
+   "fundo_noite": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 58.4,
+    "razao": 5.4,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 60.3,
+    "razao": 4.97,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.44,
+    "some": 0.23,
+    "borda": 19.1,
+    "razao": 1.2,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.71,
+    "some": 0.005,
+    "borda": 24,
+    "razao": 1.19,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 60.3,
+    "razao": 4.97,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 52.9,
+    "razao": 4.59,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.94,
+    "some": 0,
+    "borda": 43.6,
+    "razao": 3.8,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.85,
+    "some": 0,
+    "borda": 30.3,
+    "razao": 2.33,
+    "classe": "ok"
+   }
+  },
+  "corpo/dente-em-corte": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 83.4,
+    "razao": 8.61,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 89,
+    "razao": 7.29,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.76,
+    "some": 0.03,
+    "borda": 41.6,
+    "razao": 1.74,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.76,
+    "some": 0.036,
+    "borda": 42.7,
+    "razao": 1.63,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 89,
+    "razao": 7.29,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 70.9,
+    "razao": 7.26,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 57.5,
+    "razao": 6.47,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.94,
+    "some": 0.002,
+    "borda": 50.8,
+    "razao": 4.17,
+    "classe": "ok"
+   }
+  },
+  "espaco/campo-de-estrelas": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 37.7,
+    "razao": 2.81,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 41.6,
+    "razao": 2.56,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.38,
+    "some": 0.106,
+    "borda": 16.3,
+    "razao": 1.11,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.41,
+    "some": 0.251,
+    "borda": 16.8,
+    "razao": 1.11,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 37.7,
+    "razao": 2.81,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 36.1,
+    "razao": 2.75,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 32.1,
+    "razao": 2.74,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.96,
+    "some": 0,
+    "borda": 35.1,
+    "razao": 2.62,
+    "classe": "ok"
+   }
+  },
+  "espaco/planeta-rochoso": {
+   "fundo_noite": {
+    "separa": 0.53,
+    "some": 0,
+    "borda": 23.2,
+    "razao": 1.72,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.9,
+    "some": 0,
+    "borda": 28.7,
+    "razao": 1.5,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.94,
+    "some": 0.021,
+    "borda": 35.4,
+    "razao": 2.88,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.002,
+    "borda": 35,
+    "razao": 2.78,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.53,
+    "some": 0,
+    "borda": 23.2,
+    "razao": 1.72,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.49,
+    "some": 0,
+    "borda": 18.7,
+    "razao": 1.61,
+    "classe": "fraco"
+   },
+   "humor_serio": {
+    "separa": 0.47,
+    "some": 0,
+    "borda": 18.2,
+    "razao": 1.76,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.38,
+    "some": 0.022,
+    "borda": 13.7,
+    "razao": 1.29,
+    "classe": "fraco"
+   }
+  },
+  "espaco/planeta-gasoso-aneis": {
+   "fundo_noite": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 51,
+    "razao": 4.44,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.88,
+    "some": 0,
+    "borda": 46.2,
+    "razao": 4.1,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.71,
+    "some": 0.014,
+    "borda": 31.1,
+    "razao": 1.22,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.63,
+    "some": 0.011,
+    "borda": 23,
+    "razao": 1.22,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 51,
+    "razao": 4.44,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.9,
+    "some": 0,
+    "borda": 48.1,
+    "razao": 4.41,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.75,
+    "some": 0,
+    "borda": 42.9,
+    "razao": 4.11,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.79,
+    "some": 0.006,
+    "borda": 39.6,
+    "razao": 3.37,
+    "classe": "ok"
+   }
+  },
+  "espaco/planeta-oceano": {
+   "fundo_noite": {
+    "separa": 0.93,
+    "some": 0,
+    "borda": 67,
+    "razao": 1.37,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.95,
+    "some": 0,
+    "borda": 54.7,
+    "razao": 1.39,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 1,
+    "some": 0.004,
+    "borda": 99.9,
+    "razao": 4.57,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.93,
+    "some": 0.071,
+    "borda": 91.8,
+    "razao": 4.52,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.93,
+    "some": 0,
+    "borda": 67,
+    "razao": 1.37,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.91,
+    "some": 0,
+    "borda": 51.6,
+    "razao": 1.29,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.17,
+    "some": 0,
+    "borda": 16,
+    "razao": 1.34,
+    "classe": "some"
+   },
+   "humor_tenso": {
+    "separa": 0.79,
+    "some": 0.053,
+    "borda": 24.1,
+    "razao": 1.47,
+    "classe": "ok"
+   }
+  },
+  "espaco/lua-fases": {
+   "fundo_noite": {
+    "separa": 0.28,
+    "some": 0.001,
+    "borda": 16.3,
+    "razao": 1.31,
+    "classe": "some"
+   },
+   "fundo_violeta": {
+    "separa": 0,
+    "some": 0.004,
+    "borda": 8.8,
+    "razao": 1.13,
+    "classe": "some"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 83.1,
+    "razao": 10.53,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 74.4,
+    "razao": 10.2,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.28,
+    "some": 0.001,
+    "borda": 16.3,
+    "razao": 1.31,
+    "classe": "some"
+   },
+   "humor_neutro": {
+    "separa": 0,
+    "some": 0.003,
+    "borda": 12.3,
+    "razao": 1.3,
+    "classe": "some"
+   },
+   "humor_serio": {
+    "separa": 0,
+    "some": 0.004,
+    "borda": 9.3,
+    "razao": 1.27,
+    "classe": "some"
+   },
+   "humor_tenso": {
+    "separa": 0,
+    "some": 0.227,
+    "borda": 7.3,
+    "razao": 1.07,
+    "classe": "some"
+   }
+  },
+  "espaco/estrela-sol": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 75.3,
+    "razao": 4.81,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 84.8,
+    "razao": 4.31,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 53.1,
+    "razao": 1.22,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 60.5,
+    "razao": 1.23,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 75.3,
+    "razao": 4.81,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 68,
+    "razao": 4.59,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 51.7,
+    "razao": 3.91,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 55.6,
+    "razao": 3.71,
+    "classe": "ok"
+   }
+  },
+  "espaco/cometa": {
+   "fundo_noite": {
+    "separa": 0.8,
+    "some": 0,
+    "borda": 39.1,
+    "razao": 2.53,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.83,
+    "some": 0,
+    "borda": 43.2,
+    "razao": 2.41,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.51,
+    "some": 0.049,
+    "borda": 20.7,
+    "razao": 1.08,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.58,
+    "some": 0.08,
+    "borda": 23.6,
+    "razao": 1.06,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.8,
+    "some": 0,
+    "borda": 39.1,
+    "razao": 2.53,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.79,
+    "some": 0,
+    "borda": 36.9,
+    "razao": 2.49,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.71,
+    "some": 0,
+    "borda": 29.2,
+    "razao": 2.34,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0,
+    "borda": 31.8,
+    "razao": 2.16,
+    "classe": "ok"
+   }
+  },
+  "espaco/campo-de-asteroides": {
+   "fundo_noite": {
+    "separa": 0.96,
+    "some": 0.008,
+    "borda": 40.8,
+    "razao": 1.77,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 57.4,
+    "razao": 1.62,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 58.9,
+    "razao": 5.72,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 60.9,
+    "razao": 5.45,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.96,
+    "some": 0.008,
+    "borda": 40.8,
+    "razao": 1.77,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.96,
+    "some": 0.008,
+    "borda": 36.1,
+    "razao": 1.78,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.51,
+    "some": 0.02,
+    "borda": 21.8,
+    "razao": 1.61,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.42,
+    "some": 0.137,
+    "borda": 10.6,
+    "razao": 1.16,
+    "classe": "fraco"
+   }
+  },
+  "espaco/foguete": {
+   "fundo_noite": {
+    "separa": 0.95,
+    "some": 0.002,
+    "borda": 76.3,
+    "razao": 4.41,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 69.5,
+    "razao": 3.8,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 73.2,
+    "razao": 2.86,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 69.9,
+    "razao": 2.71,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.95,
+    "some": 0.002,
+    "borda": 76.3,
+    "razao": 4.41,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.94,
+    "some": 0.005,
+    "borda": 69.1,
+    "razao": 3.91,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.93,
+    "some": 0.006,
+    "borda": 51.5,
+    "razao": 3.15,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.94,
+    "some": 0.019,
+    "borda": 60,
+    "razao": 3.06,
+    "classe": "ok"
+   }
+  },
+  "espaco/nave-exploradora": {
+   "fundo_noite": {
+    "separa": 0.93,
+    "some": 0.015,
+    "borda": 85.9,
+    "razao": 3.18,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 68,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.94,
+    "some": 0.008,
+    "borda": 72.6,
+    "razao": 2.96,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.92,
+    "some": 0.008,
+    "borda": 71.5,
+    "razao": 2.9,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.93,
+    "some": 0.015,
+    "borda": 85.9,
+    "razao": 3.18,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.92,
+    "some": 0.025,
+    "borda": 68.7,
+    "razao": 3,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.72,
+    "some": 0.034,
+    "borda": 43.9,
+    "razao": 2.37,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.69,
+    "some": 0.251,
+    "borda": 53.3,
+    "razao": 2.57,
+    "classe": "fraco"
+   }
+  },
+  "espaco/estacao-espacial": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 73.3,
+    "razao": 4.85,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 57.2,
+    "razao": 4.25,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 74.7,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.94,
+    "some": 0.007,
+    "borda": 61.2,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 73.3,
+    "razao": 4.85,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0.003,
+    "borda": 64.1,
+    "razao": 4.76,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.95,
+    "some": 0.003,
+    "borda": 47.3,
+    "razao": 3.95,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.88,
+    "some": 0.018,
+    "borda": 43.9,
+    "razao": 2.66,
+    "classe": "ok"
+   }
+  },
+  "espaco/satelite": {
+   "fundo_noite": {
+    "separa": 0.86,
+    "some": 0.031,
+    "borda": 74.5,
+    "razao": 4.07,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.93,
+    "some": 0.004,
+    "borda": 58,
+    "razao": 3.58,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 81.1,
+    "razao": 3.33,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.044,
+    "borda": 71.6,
+    "razao": 3.38,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.86,
+    "some": 0.031,
+    "borda": 74.5,
+    "razao": 4.07,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.84,
+    "some": 0.038,
+    "borda": 66.4,
+    "razao": 3.9,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.78,
+    "some": 0.046,
+    "borda": 40.5,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0.052,
+    "borda": 35.9,
+    "razao": 1.9,
+    "classe": "ok"
+   }
+  },
+  "espaco/astronauta": {
+   "fundo_noite": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 77.7,
+    "razao": 8.24,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.9,
+    "some": 0.004,
+    "borda": 72.2,
+    "razao": 7.12,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.88,
+    "some": 0.004,
+    "borda": 55.8,
+    "razao": 1.71,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.75,
+    "some": 0.082,
+    "borda": 48.6,
+    "razao": 1.69,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 77.7,
+    "razao": 8.24,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.88,
+    "some": 0.004,
+    "borda": 76.1,
+    "razao": 7.77,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.88,
+    "some": 0.005,
+    "borda": 68.9,
+    "razao": 6.84,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.85,
+    "some": 0.061,
+    "borda": 66.3,
+    "razao": 5.52,
+    "classe": "ok"
+   }
+  },
+  "espaco/galaxia-espiral": {
+   "fundo_noite": {
+    "separa": 0.85,
+    "some": 0,
+    "borda": 37.2,
+    "razao": 2.16,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.84,
+    "some": 0,
+    "borda": 37.5,
+    "razao": 2.08,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.72,
+    "some": 0.008,
+    "borda": 28.2,
+    "razao": 1.37,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.72,
+    "some": 0.115,
+    "borda": 28.8,
+    "razao": 1.37,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.85,
+    "some": 0,
+    "borda": 37.2,
+    "razao": 2.16,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.74,
+    "some": 0,
+    "borda": 32,
+    "razao": 2.09,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.6,
+    "some": 0,
+    "borda": 24.3,
+    "razao": 2.04,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.7,
+    "some": 0,
+    "borda": 30,
+    "razao": 1.75,
+    "classe": "ok"
+   }
+  },
+  "espaco/buraco-negro": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 63.4,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 52.9,
+    "razao": 2.65,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.008,
+    "borda": 70.8,
+    "razao": 2.27,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.034,
+    "borda": 57,
+    "razao": 2.2,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 63.4,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 52.5,
+    "razao": 2.83,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.9,
+    "some": 0.155,
+    "borda": 33.5,
+    "razao": 2.32,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.68,
+    "some": 0.157,
+    "borda": 31.3,
+    "razao": 1.62,
+    "classe": "ok"
+   }
+  },
+  "espaco/nebulosa": {
+   "fundo_noite": {
+    "separa": 0.68,
+    "some": 0.001,
+    "borda": 27.6,
+    "razao": 1.84,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.69,
+    "some": 0,
+    "borda": 27.9,
+    "razao": 1.81,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.5,
+    "some": 0.001,
+    "borda": 19.9,
+    "razao": 1.34,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.53,
+    "some": 0.013,
+    "borda": 20.8,
+    "razao": 1.33,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.68,
+    "some": 0.001,
+    "borda": 27.6,
+    "razao": 1.84,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.63,
+    "some": 0.002,
+    "borda": 25,
+    "razao": 1.84,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.55,
+    "some": 0.005,
+    "borda": 21.6,
+    "razao": 1.91,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.45,
+    "some": 0.012,
+    "borda": 18,
+    "razao": 1.5,
+    "classe": "fraco"
+   }
+  },
+  "espaco/sistema-solar-orbitas": {
+   "fundo_noite": {
+    "separa": 0.9,
+    "some": 0.018,
+    "borda": 37.5,
+    "razao": 3.08,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.9,
+    "some": 0.014,
+    "borda": 37.9,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.45,
+    "some": 0.071,
+    "borda": 17.9,
+    "razao": 1.29,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.44,
+    "some": 0.097,
+    "borda": 11.2,
+    "razao": 1.27,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.9,
+    "some": 0.018,
+    "borda": 37.5,
+    "razao": 3.08,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.89,
+    "some": 0.023,
+    "borda": 36.7,
+    "razao": 3.04,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.84,
+    "some": 0.027,
+    "borda": 36.3,
+    "razao": 3.04,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.76,
+    "some": 0.04,
+    "borda": 29.1,
+    "razao": 2.18,
+    "classe": "ok"
+   }
+  },
+  "personagens/nico": {
+   "fundo_noite": {
+    "separa": 0.84,
+    "some": 0.007,
+    "borda": 55.7,
+    "razao": 2.3,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.77,
+    "some": 0.113,
+    "borda": 49.3,
+    "razao": 2.04,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 77.4,
+    "razao": 4.62,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.009,
+    "borda": 69.6,
+    "razao": 4.55,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.007,
+    "borda": 55.7,
+    "razao": 2.3,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.76,
+    "some": 0.024,
+    "borda": 45.3,
+    "razao": 2.37,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.7,
+    "some": 0.048,
+    "borda": 29.4,
+    "razao": 2.07,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.61,
+    "some": 0.125,
+    "borda": 23.6,
+    "razao": 1.56,
+    "classe": "ok"
+   }
+  },
+  "personagens/bia": {
+   "fundo_noite": {
+    "separa": 0.61,
+    "some": 0.063,
+    "borda": 32.2,
+    "razao": 1.52,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.69,
+    "some": 0.069,
+    "borda": 33.9,
+    "razao": 1.32,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0.002,
+    "borda": 61.4,
+    "razao": 5.54,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.011,
+    "borda": 64.7,
+    "razao": 5.4,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.61,
+    "some": 0.063,
+    "borda": 32.2,
+    "razao": 1.52,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.53,
+    "some": 0.08,
+    "borda": 23.7,
+    "razao": 1.49,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.58,
+    "some": 0.094,
+    "borda": 23.5,
+    "razao": 1.47,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.49,
+    "some": 0.125,
+    "borda": 19.6,
+    "razao": 1.28,
+    "classe": "fraco"
+   }
+  },
+  "personagens/tico": {
+   "fundo_noite": {
+    "separa": 0.82,
+    "some": 0.007,
+    "borda": 81.4,
+    "razao": 3.67,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.82,
+    "some": 0.07,
+    "borda": 77.9,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.94,
+    "some": 0.002,
+    "borda": 66.5,
+    "razao": 2.9,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.94,
+    "some": 0.035,
+    "borda": 71,
+    "razao": 2.8,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.82,
+    "some": 0.007,
+    "borda": 81.4,
+    "razao": 3.67,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.82,
+    "some": 0.007,
+    "borda": 74.7,
+    "razao": 3.6,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.79,
+    "some": 0.013,
+    "borda": 53.2,
+    "razao": 3.23,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.79,
+    "some": 0.051,
+    "borda": 57.6,
+    "razao": 2.56,
+    "classe": "ok"
+   }
+  },
+  "personagens/vo-ze": {
+   "fundo_noite": {
+    "separa": 0.79,
+    "some": 0.004,
+    "borda": 42.4,
+    "razao": 2.85,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.76,
+    "some": 0.063,
+    "borda": 50.9,
+    "razao": 2.57,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.85,
+    "some": 0.013,
+    "borda": 55.2,
+    "razao": 3.96,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.87,
+    "some": 0.006,
+    "borda": 55.2,
+    "razao": 3.83,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.79,
+    "some": 0.004,
+    "borda": 42.4,
+    "razao": 2.85,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.75,
+    "some": 0.005,
+    "borda": 38.8,
+    "razao": 2.85,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.74,
+    "some": 0.039,
+    "borda": 36.7,
+    "razao": 2.72,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.61,
+    "some": 0.142,
+    "borda": 28.9,
+    "razao": 1.83,
+    "classe": "ok"
+   }
+  },
+  "personagens/dra-lia": {
+   "fundo_noite": {
+    "separa": 0.84,
+    "some": 0.006,
+    "borda": 81.8,
+    "razao": 6.79,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.83,
+    "some": 0.058,
+    "borda": 72.8,
+    "razao": 5.86,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.75,
+    "some": 0.017,
+    "borda": 40.8,
+    "razao": 1.88,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.67,
+    "some": 0.237,
+    "borda": 32.5,
+    "razao": 1.96,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.006,
+    "borda": 81.8,
+    "razao": 6.79,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.84,
+    "some": 0.006,
+    "borda": 78.9,
+    "razao": 6.63,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.81,
+    "some": 0.008,
+    "borda": 76.1,
+    "razao": 6.48,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.77,
+    "some": 0.032,
+    "borda": 70.5,
+    "razao": 6.09,
+    "classe": "ok"
+   }
+  },
+  "personagens/seu-bruno": {
+   "fundo_noite": {
+    "separa": 0.8,
+    "some": 0.054,
+    "borda": 54.5,
+    "razao": 2.43,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.79,
+    "some": 0.048,
+    "borda": 71.4,
+    "razao": 2.1,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.001,
+    "borda": 56,
+    "razao": 4.25,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.004,
+    "borda": 64.6,
+    "razao": 4.05,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.8,
+    "some": 0.054,
+    "borda": 54.5,
+    "razao": 2.43,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.74,
+    "some": 0.056,
+    "borda": 51.6,
+    "razao": 2.37,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.67,
+    "some": 0.07,
+    "borda": 34.2,
+    "razao": 2.25,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.58,
+    "some": 0.148,
+    "borda": 26.8,
+    "razao": 1.67,
+    "classe": "ok"
+   }
+  },
+  "personagens/elenco-lado-a-lado": {
+   "fundo_noite": {
+    "separa": 0.76,
+    "some": 0.025,
+    "borda": 53.7,
+    "razao": 2.44,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.77,
+    "some": 0.072,
+    "borda": 57.6,
+    "razao": 2.15,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.92,
+    "some": 0.006,
+    "borda": 57.9,
+    "razao": 3.76,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.9,
+    "some": 0.048,
+    "borda": 61,
+    "razao": 3.64,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.76,
+    "some": 0.025,
+    "borda": 53.7,
+    "razao": 2.44,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.72,
+    "some": 0.031,
+    "borda": 48.9,
+    "razao": 2.45,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.69,
+    "some": 0.047,
+    "borda": 33.4,
+    "razao": 2.15,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.61,
+    "some": 0.11,
+    "borda": 28,
+    "razao": 1.6,
+    "classe": "ok"
+   }
+  },
+  "personagens/nico-andando": {
+   "fundo_noite": {
+    "separa": 0.88,
+    "some": 0.005,
+    "borda": 47.4,
+    "razao": 2.15,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.68,
+    "some": 0.106,
+    "borda": 45.2,
+    "razao": 1.91,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 75.4,
+    "razao": 4.42,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.006,
+    "borda": 69.3,
+    "razao": 4.47,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.88,
+    "some": 0.005,
+    "borda": 47.4,
+    "razao": 2.15,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.68,
+    "some": 0.016,
+    "borda": 39.4,
+    "razao": 2.25,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.65,
+    "some": 0.039,
+    "borda": 29.3,
+    "razao": 1.96,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.59,
+    "some": 0.107,
+    "borda": 24.4,
+    "razao": 1.56,
+    "classe": "ok"
+   }
+  },
+  "personagens/nico-poses": {
+   "fundo_noite": {
+    "separa": 0.84,
+    "some": 0.005,
+    "borda": 58.4,
+    "razao": 2.27,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.78,
+    "some": 0.119,
+    "borda": 49,
+    "razao": 2.01,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 82.9,
+    "razao": 4.83,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.005,
+    "borda": 70.4,
+    "razao": 4.69,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.84,
+    "some": 0.005,
+    "borda": 58.4,
+    "razao": 2.27,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.77,
+    "some": 0.023,
+    "borda": 50.3,
+    "razao": 2.32,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.68,
+    "some": 0.049,
+    "borda": 28.7,
+    "razao": 2,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.59,
+    "some": 0.127,
+    "borda": 23.1,
+    "razao": 1.53,
+    "classe": "ok"
+   }
+  },
+  "pessoas/adultos": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0.007,
+    "borda": 93.4,
+    "razao": 5.67,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 73.4,
+    "razao": 4.99,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 75.9,
+    "razao": 2.78,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.073,
+    "borda": 73.8,
+    "razao": 2.76,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 73.4,
+    "razao": 4.99,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 69.9,
+    "razao": 4.74,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.88,
+    "some": 0.015,
+    "borda": 64.8,
+    "razao": 4.01,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.89,
+    "some": 0.069,
+    "borda": 59.9,
+    "razao": 3.38,
+    "classe": "ok"
+   }
+  },
+  "pessoas/criancas": {
+   "fundo_noite": {
+    "separa": 0.61,
+    "some": 0.102,
+    "borda": 37,
+    "razao": 1.48,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.92,
+    "some": 0.002,
+    "borda": 56.7,
+    "razao": 1.29,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 76,
+    "razao": 5.89,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.048,
+    "borda": 71.8,
+    "razao": 5.26,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.92,
+    "some": 0.002,
+    "borda": 56.7,
+    "razao": 1.29,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.6,
+    "some": 0.013,
+    "borda": 38.6,
+    "razao": 1.24,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.56,
+    "some": 0.029,
+    "borda": 24.4,
+    "razao": 1.27,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.55,
+    "some": 0.031,
+    "borda": 21.7,
+    "razao": 1.46,
+    "classe": "ok"
+   }
+  },
+  "pessoas/idosos": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.009,
+    "borda": 88.2,
+    "razao": 6.37,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 92.8,
+    "razao": 5.65,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.002,
+    "borda": 57.7,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.058,
+    "borda": 59.1,
+    "razao": 1.88,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 92.8,
+    "razao": 5.65,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 83.7,
+    "razao": 4.89,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.91,
+    "some": 0.051,
+    "borda": 53.9,
+    "razao": 3.93,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.73,
+    "some": 0.115,
+    "borda": 49.3,
+    "razao": 3.12,
+    "classe": "ok"
+   }
+  },
+  "pessoas/ciclo-de-andar": {
+   "fundo_noite": {
+    "separa": 0.76,
+    "some": 0.079,
+    "borda": 52,
+    "razao": 2.35,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 64.1,
+    "razao": 2.14,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 74.2,
+    "razao": 4.28,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.91,
+    "some": 0.067,
+    "borda": 68.1,
+    "razao": 4.19,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 64.1,
+    "razao": 2.14,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.78,
+    "some": 0.014,
+    "borda": 51,
+    "razao": 2.07,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.71,
+    "some": 0.02,
+    "borda": 38.7,
+    "razao": 1.96,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.71,
+    "some": 0.027,
+    "borda": 38,
+    "razao": 2.18,
+    "classe": "ok"
+   }
+  },
+  "pessoas/ciclo-de-corrida": {
+   "fundo_noite": {
+    "separa": 0.77,
+    "some": 0.086,
+    "borda": 51,
+    "razao": 2.31,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 63.7,
+    "razao": 2.02,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 75.2,
+    "razao": 4.31,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.92,
+    "some": 0.067,
+    "borda": 68,
+    "razao": 4.23,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.002,
+    "borda": 63.7,
+    "razao": 2.02,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.77,
+    "some": 0.015,
+    "borda": 50.9,
+    "razao": 1.95,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.69,
+    "some": 0.02,
+    "borda": 38.1,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.7,
+    "some": 0.024,
+    "borda": 37.2,
+    "razao": 2.16,
+    "classe": "ok"
+   }
+  },
+  "pessoas/poses": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.007,
+    "borda": 82.9,
+    "razao": 6.5,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 76.5,
+    "razao": 5.67,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 47,
+    "razao": 2.45,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.054,
+    "borda": 52.3,
+    "razao": 2.43,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 76.5,
+    "razao": 5.67,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 65.3,
+    "razao": 4.41,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.87,
+    "some": 0.018,
+    "borda": 37,
+    "razao": 2.87,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.78,
+    "some": 0.077,
+    "borda": 31.2,
+    "razao": 1.92,
+    "classe": "ok"
+   }
+  },
+  "pessoas/ocupacoes": {
+   "fundo_noite": {
+    "separa": 0.92,
+    "some": 0.012,
+    "borda": 81.6,
+    "razao": 9.83,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.94,
+    "some": 0,
+    "borda": 78.9,
+    "razao": 8.53,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.81,
+    "some": 0.004,
+    "borda": 41.7,
+    "razao": 1.4,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.54,
+    "some": 0.313,
+    "borda": 42.9,
+    "razao": 1.46,
+    "classe": "some"
+   },
+   "humor_fofinho": {
+    "separa": 0.94,
+    "some": 0,
+    "borda": 78.9,
+    "razao": 8.53,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.92,
+    "some": 0.004,
+    "borda": 79,
+    "razao": 8.14,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.85,
+    "some": 0.019,
+    "borda": 75,
+    "razao": 8.32,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.84,
+    "some": 0.048,
+    "borda": 72,
+    "razao": 9.69,
+    "classe": "ok"
+   }
+  },
+  "pessoas/multidao": {
+   "fundo_noite": {
+    "separa": 0.9,
+    "some": 0.031,
+    "borda": 80.7,
+    "razao": 4.75,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 72.3,
+    "razao": 4.1,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.001,
+    "borda": 68.2,
+    "razao": 2.79,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.92,
+    "some": 0.066,
+    "borda": 71.6,
+    "razao": 2.75,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 72.3,
+    "razao": 4.1,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.91,
+    "some": 0.003,
+    "borda": 66.5,
+    "razao": 3.88,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.79,
+    "some": 0.053,
+    "borda": 49,
+    "razao": 3.57,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.74,
+    "some": 0.09,
+    "borda": 42.2,
+    "razao": 2.43,
+    "classe": "ok"
+   }
+  },
+  "pessoas/cabelos": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0.015,
+    "borda": 90.6,
+    "razao": 10.11,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 1,
+    "some": 0,
+    "borda": 97.5,
+    "razao": 8.81,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.95,
+    "some": 0.003,
+    "borda": 40.8,
+    "razao": 1.57,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.95,
+    "some": 0.049,
+    "borda": 43.2,
+    "razao": 1.53,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 1,
+    "some": 0,
+    "borda": 97.5,
+    "razao": 8.81,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 1,
+    "some": 0,
+    "borda": 85.7,
+    "razao": 8.5,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.99,
+    "some": 0.015,
+    "borda": 76.9,
+    "razao": 8.72,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.99,
+    "some": 0.015,
+    "borda": 79.2,
+    "razao": 9.98,
+    "classe": "ok"
+   }
+  },
+  "pessoas/rostos": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.016,
+    "borda": 92.3,
+    "razao": 5.72,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 97.9,
+    "razao": 5.19,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0.002,
+    "borda": 70.7,
+    "razao": 2.44,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0.045,
+    "borda": 71.8,
+    "razao": 2.25,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 97.9,
+    "razao": 5.19,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 87,
+    "razao": 4.62,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.95,
+    "some": 0.017,
+    "borda": 56.8,
+    "razao": 3.85,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.96,
+    "some": 0.017,
+    "borda": 65.6,
+    "razao": 3.24,
+    "classe": "ok"
+   }
+  },
+  "pessoas/roupas": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0.007,
+    "borda": 93.9,
+    "razao": 5.67,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 82.4,
+    "razao": 4.99,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0.001,
+    "borda": 75.9,
+    "razao": 2.78,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.054,
+    "borda": 73.8,
+    "razao": 2.76,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 82.4,
+    "razao": 4.99,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 70.5,
+    "razao": 4.74,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.88,
+    "some": 0.015,
+    "borda": 64.8,
+    "razao": 4.01,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.89,
+    "some": 0.069,
+    "borda": 60.7,
+    "razao": 3.38,
+    "classe": "ok"
+   }
+  },
+  "pessoas/sorteados": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0.009,
+    "borda": 76.8,
+    "razao": 5,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 74.6,
+    "razao": 4.23,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 66.4,
+    "razao": 2.77,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.94,
+    "some": 0.05,
+    "borda": 57.5,
+    "razao": 2.79,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 74.6,
+    "razao": 4.23,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 67.5,
+    "razao": 4.09,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.96,
+    "some": 0.009,
+    "borda": 52.3,
+    "razao": 4.2,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.92,
+    "some": 0.018,
+    "borda": 51.4,
+    "razao": 3.27,
+    "classe": "ok"
+   }
+  },
+  "pessoas/corpos": {
+   "fundo_noite": {
+    "separa": 0.95,
+    "some": 0.041,
+    "borda": 83.3,
+    "razao": 5.7,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 71.5,
+    "razao": 5.03,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.91,
+    "some": 0.003,
+    "borda": 68.9,
+    "razao": 2.55,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.9,
+    "some": 0.101,
+    "borda": 72.1,
+    "razao": 2.56,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0.001,
+    "borda": 71.5,
+    "razao": 5.03,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.94,
+    "some": 0.002,
+    "borda": 67.2,
+    "razao": 4.68,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.84,
+    "some": 0.024,
+    "borda": 47.3,
+    "razao": 3.22,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.74,
+    "some": 0.077,
+    "borda": 46.5,
+    "razao": 2.86,
+    "classe": "ok"
+   }
+  },
+  "corpo/figado-estados": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 67.3,
+    "razao": 3.77,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 76.8,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 62.9,
+    "razao": 3.6,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 61.4,
+    "razao": 3.59,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 76.8,
+    "razao": 3.35,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 58.2,
+    "razao": 3.02,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.92,
+    "some": 0.003,
+    "borda": 32.5,
+    "razao": 2.55,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.88,
+    "some": 0.011,
+    "borda": 33.6,
+    "razao": 2.24,
+    "classe": "ok"
+   }
+  },
+  "corpo/escada-de-niveis": {
+   "fundo_noite": {
+    "separa": 0.89,
+    "some": 0.034,
+    "borda": 65,
+    "razao": 2.73,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.63,
+    "some": 0.037,
+    "borda": 53.2,
+    "razao": 2.39,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.99,
+    "some": 0.014,
+    "borda": 90.6,
+    "razao": 4.03,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.005,
+    "borda": 77.3,
+    "razao": 3.85,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.63,
+    "some": 0.037,
+    "borda": 53.2,
+    "razao": 2.39,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.58,
+    "some": 0.284,
+    "borda": 52.4,
+    "razao": 2.12,
+    "classe": "fraco"
+   },
+   "humor_serio": {
+    "separa": 0.57,
+    "some": 0.237,
+    "borda": 28,
+    "razao": 2.06,
+    "classe": "fraco"
+   },
+   "humor_tenso": {
+    "separa": 0.62,
+    "some": 0.169,
+    "borda": 28.9,
+    "razao": 1.46,
+    "classe": "ok"
+   }
+  },
+  "corpo/grade-de-celulas": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 44.8,
+    "razao": 1.99,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.6,
+    "some": 0.003,
+    "borda": 21.1,
+    "razao": 1.76,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 1,
+    "some": 0.002,
+    "borda": 91.2,
+    "razao": 7.78,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 77.7,
+    "razao": 7.71,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.6,
+    "some": 0.003,
+    "borda": 21.1,
+    "razao": 1.76,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.58,
+    "some": 0.003,
+    "borda": 21.3,
+    "razao": 1.93,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.59,
+    "some": 0.003,
+    "borda": 22.5,
+    "razao": 1.92,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.51,
+    "some": 0.008,
+    "borda": 20.4,
+    "razao": 1.68,
+    "classe": "ok"
+   }
+  },
+  "corpo/balanca-de-banheiro": {
+   "fundo_noite": {
+    "separa": 0.91,
+    "some": 0,
+    "borda": 74.1,
+    "razao": 10.42,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.87,
+    "some": 0.001,
+    "borda": 73,
+    "razao": 9.21,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.53,
+    "some": 0.068,
+    "borda": 27.1,
+    "razao": 1.17,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.47,
+    "some": 0.363,
+    "borda": 12.3,
+    "razao": 1.19,
+    "classe": "some"
+   },
+   "humor_fofinho": {
+    "separa": 0.87,
+    "some": 0.001,
+    "borda": 73,
+    "razao": 9.21,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.87,
+    "some": 0.02,
+    "borda": 74.5,
+    "razao": 10.29,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.87,
+    "some": 0.011,
+    "borda": 69.2,
+    "razao": 9.81,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.87,
+    "some": 0.008,
+    "borda": 65.5,
+    "razao": 8.31,
+    "classe": "ok"
+   }
+  },
+  "corpo/grupo-de-pessoinhas": {
+   "fundo_noite": {
+    "separa": 0.94,
+    "some": 0.008,
+    "borda": 35.9,
+    "razao": 2.08,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.61,
+    "some": 0.058,
+    "borda": 20.9,
+    "razao": 1.82,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 80.9,
+    "razao": 7.47,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 69.5,
+    "razao": 7.12,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.61,
+    "some": 0.058,
+    "borda": 20.9,
+    "razao": 1.82,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.71,
+    "some": 0.048,
+    "borda": 27.1,
+    "razao": 2.05,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.59,
+    "some": 0.056,
+    "borda": 21.2,
+    "razao": 1.84,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.46,
+    "some": 0.079,
+    "borda": 19.6,
+    "razao": 1.63,
+    "classe": "fraco"
+   }
+  },
+  "corpo/painel-de-ultrassom": {
+   "fundo_noite": {
+    "separa": 0.66,
+    "some": 0.469,
+    "borda": 24.1,
+    "razao": 1.55,
+    "classe": "some"
+   },
+   "fundo_violeta": {
+    "separa": 0.55,
+    "some": 0.006,
+    "borda": 25.1,
+    "razao": 1.31,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.86,
+    "some": 0.007,
+    "borda": 70,
+    "razao": 7.35,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.91,
+    "some": 0.001,
+    "borda": 62.2,
+    "razao": 6.85,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.55,
+    "some": 0.006,
+    "borda": 25.1,
+    "razao": 1.31,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.35,
+    "some": 0.181,
+    "borda": 12.7,
+    "razao": 1.23,
+    "classe": "fraco"
+   },
+   "humor_serio": {
+    "separa": 0.34,
+    "some": 0.644,
+    "borda": 12.8,
+    "razao": 1.39,
+    "classe": "some"
+   },
+   "humor_tenso": {
+    "separa": 0.33,
+    "some": 0.593,
+    "borda": 14.5,
+    "razao": 1.27,
+    "classe": "some"
+   }
+  },
+  "corpo/barra-de-fases": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 75.6,
+    "razao": 4.46,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 56.6,
+    "razao": 4.21,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 1,
+    "some": 0,
+    "borda": 85.5,
+    "razao": 2.26,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 60.1,
+    "razao": 2.18,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 56.6,
+    "razao": 4.21,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.012,
+    "borda": 56.7,
+    "razao": 3.62,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.97,
+    "some": 0.011,
+    "borda": 48.8,
+    "razao": 2.22,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.96,
+    "some": 0.041,
+    "borda": 52.8,
+    "razao": 1.59,
+    "classe": "ok"
+   }
+  },
+  "corpo/calendario-que-vira": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 83.7,
+    "razao": 12.81,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 77.6,
+    "razao": 12.03,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.88,
+    "some": 0.257,
+    "borda": 39.5,
+    "razao": 1.34,
+    "classe": "fraco"
+   },
+   "fundo_claro": {
+    "separa": 0.45,
+    "some": 0.034,
+    "borda": 19.7,
+    "razao": 1.47,
+    "classe": "fraco"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 77.6,
+    "razao": 12.03,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 80.1,
+    "razao": 12.59,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.99,
+    "some": 0.002,
+    "borda": 77.6,
+    "razao": 11.98,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.99,
+    "some": 0.001,
+    "borda": 72.6,
+    "razao": 10.07,
+    "classe": "ok"
+   }
+  },
+  "corpo/corte-do-figado": {
+   "fundo_noite": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 71.8,
+    "razao": 5.25,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 81.3,
+    "razao": 4.49,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.64,
+    "some": 0.014,
+    "borda": 56.8,
+    "razao": 2.77,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.64,
+    "some": 0.015,
+    "borda": 52.7,
+    "razao": 2.93,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 81.3,
+    "razao": 4.49,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 62.9,
+    "razao": 4.24,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.96,
+    "some": 0.003,
+    "borda": 39.4,
+    "razao": 3.49,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.95,
+    "some": 0.009,
+    "borda": 41.9,
+    "razao": 3.18,
+    "classe": "ok"
+   }
+  },
+  "corpo/gota-e-fio": {
+   "fundo_noite": {
+    "separa": 1,
+    "some": 0,
+    "borda": 79.6,
+    "razao": 4.24,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0.005,
+    "borda": 59.8,
+    "razao": 3.82,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 1,
+    "some": 0,
+    "borda": 93.2,
+    "razao": 2.18,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.99,
+    "some": 0.009,
+    "borda": 80.4,
+    "razao": 2.19,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.99,
+    "some": 0.005,
+    "borda": 59.8,
+    "razao": 3.82,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0.01,
+    "borda": 57.9,
+    "razao": 3.56,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.98,
+    "some": 0.013,
+    "borda": 50.1,
+    "razao": 2.77,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.98,
+    "some": 0.03,
+    "borda": 51.2,
+    "razao": 1.54,
+    "classe": "ok"
+   }
+  },
+  "personagens/barrigudo": {
+   "fundo_noite": {
+    "separa": 0.81,
+    "some": 0.056,
+    "borda": 48.3,
+    "razao": 2.17,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.9,
+    "some": 0.003,
+    "borda": 64.7,
+    "razao": 1.94,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.97,
+    "some": 0,
+    "borda": 73.8,
+    "razao": 5.87,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.97,
+    "some": 0.002,
+    "borda": 70.7,
+    "razao": 5.73,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.81,
+    "some": 0.056,
+    "borda": 48.3,
+    "razao": 2.17,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.79,
+    "some": 0.058,
+    "borda": 42.7,
+    "razao": 2.13,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.64,
+    "some": 0.079,
+    "borda": 28.8,
+    "razao": 2.02,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.53,
+    "some": 0.11,
+    "borda": 24.8,
+    "razao": 1.54,
+    "classe": "ok"
+   }
+  },
+  "corpo/figado-que-chora": {
+   "fundo_noite": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 63.8,
+    "razao": 3.77,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.99,
+    "some": 0,
+    "borda": 75.8,
+    "razao": 3.42,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 59.3,
+    "razao": 3.61,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 60.6,
+    "razao": 3.53,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 63.8,
+    "razao": 3.77,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.98,
+    "some": 0,
+    "borda": 55.9,
+    "razao": 3.57,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.94,
+    "some": 0.001,
+    "borda": 36.9,
+    "razao": 2.92,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.89,
+    "some": 0.011,
+    "borda": 36.7,
+    "razao": 2.33,
+    "classe": "ok"
+   }
+  },
+  "personagens/barrigudo-de-frente": {
+   "fundo_noite": {
+    "separa": 0.81,
+    "some": 0.081,
+    "borda": 50.8,
+    "razao": 2.12,
+    "classe": "ok"
+   },
+   "fundo_violeta": {
+    "separa": 0.91,
+    "some": 0.002,
+    "borda": 68.5,
+    "razao": 1.79,
+    "classe": "ok"
+   },
+   "fundo_dia": {
+    "separa": 0.96,
+    "some": 0.001,
+    "borda": 72.2,
+    "razao": 5.89,
+    "classe": "ok"
+   },
+   "fundo_claro": {
+    "separa": 0.96,
+    "some": 0.003,
+    "borda": 69,
+    "razao": 5.46,
+    "classe": "ok"
+   },
+   "humor_fofinho": {
+    "separa": 0.81,
+    "some": 0.081,
+    "borda": 50.8,
+    "razao": 2.12,
+    "classe": "ok"
+   },
+   "humor_neutro": {
+    "separa": 0.79,
+    "some": 0.145,
+    "borda": 43.6,
+    "razao": 2.02,
+    "classe": "ok"
+   },
+   "humor_serio": {
+    "separa": 0.61,
+    "some": 0.079,
+    "borda": 29.2,
+    "razao": 2.02,
+    "classe": "ok"
+   },
+   "humor_tenso": {
+    "separa": 0.55,
+    "some": 0.078,
+    "borda": 22.8,
+    "razao": 1.46,
+    "classe": "ok"
+   }
+  }
+ },
+ "gerado": "biblioteca 0.1.0",
+ "metodo": "folha.mjs --encaixe: só a peça, 1ª variante, 1º instante, célula de 400 px; classes como no cabeçalho de encaixe.mjs"
+}
