@@ -1,0 +1,17 @@
+{
+  "name": "modelos-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Biblioteca de modelos 3D procedurais (Three.js) no estilo do espaco-em-codigo: cel-shading, sombra roxa, luz quente. Cada modelo é um módulo independente e reutilizável.",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./nucleo/*": "./nucleo/*", "./modelos/*": "./modelos/*" },
+  "scripts": {
+    "verificar": "node ferramentas/verificar.mjs",
+    "folha": "node ferramentas/folha.mjs",
+    "ver": "node ferramentas/servir.mjs"
+  },
+  "dependencies": { "three": "0.160.0" },
+  "devDependencies": { "playwright-core": "1.49.1" },
+  "license": "MIT"
+}
