@@ -2,7 +2,7 @@
 
 ## Modelos autorais (código procedural Three.js)
 
-- `pessoas/` (adaptador, relógio, corrente, contorno), `passarinho/`, `cidade/`, `raio-trovao/` e `diversos/`: criados para este projeto, sem restrição de reuso.
+- `pessoas/` (adaptador, relógio, corrente, contorno), `passarinho/`, `cidade/`, `raio-trovao/`, `diversos/` e `ciencia/`: criados para este projeto, sem restrição de reuso.
 - `pessoas/vetor_vivo/`: código do **Vetor Vivo / LABS**, licença MIT — ver `pessoas/vetor_vivo/LICENSE`. Preserve o aviso de licença ao distribuir a cópia ou parte substancial dela.
 
 ## Arquivos GLB/OBJ (`arquivos-glb/`)

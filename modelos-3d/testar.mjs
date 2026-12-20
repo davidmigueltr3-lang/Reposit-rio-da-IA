@@ -8,6 +8,7 @@ const modulos = {
   cidade: './cidade/ambiente.mjs',
   'raio-trovao': './raio-trovao/efeitos-tempestade.mjs',
   diversos: './diversos/modelos.mjs',
+  ciencia: './ciencia/corpos.mjs',
 };
 let falhas = 0;
 const falhar = (m) => { falhas++; console.error('FALHA:', m); };

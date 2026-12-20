@@ -17,6 +17,7 @@ Rode `npm install && npm test` dentro de `modelos-3d/`. O teste de fumaça (`tes
 | `cidade/` | Céu, grama, nuvens, rua, prédios, carros animados, banco, luminária, semáforo, árvore urbana, lixeira, shader de luz | `criarCeu`, `criarGrama`, `criarNuvem`, `criarRua`, `criarPredio`, `criarCarro`, `criarMovimentoCarro`, `criarShaderIluminacao` etc. |
 | `raio-trovao/` | Nuvem de tempestade, raio, ar aquecido, ondas sonoras, chuva, relógio 3D, régua de distância, abrigo, pulso de luz | `criarRaio`, `criarNuvemTempestade`, `criarOndasSonoras`, `criarChuva`, `criarRelogio3D`, `criarReguaDistancia` etc. |
 | `diversos/` | Navio de carga, rebocador, carro e segmento de túnel imerso | `criarNavio`, `criarRebocador`, `criarCarro`, `criarSegmentoTunel` |
+| `ciencia/` | Terra, Lua, Sol, planeta anelado, foguete, satélite, átomo, DNA e célula, em estilo realista e com shaders procedurais (ver `ciencia/previa.png`) | `criarTerra`, `criarLua`, `criarSol`, `criarPlanetaAnelado`, `criarFoguete`, `criarSatelite`, `criarAtomo`, `criarDNA`, `criarCelula` |
 | `arquivos-glb/` | Arquivos GLB/OBJ externos (herói, luvas de boxe, crânio) | carregar com `GLTFLoader` (Three.js) |
 
 Cada subpasta tem seu próprio `LEIA-ME.md` com detalhes de uso (quando existia no projeto original).
