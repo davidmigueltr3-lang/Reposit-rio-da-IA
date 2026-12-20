@@ -1,0 +1,18 @@
+{
+  "title": "Série de curiosidades — 3D",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "renderFps": 15,
+  "renderScale": 0.8,
+  "outputProfile": "1080p-30fps",
+  "minimumDurationSeconds": 80,
+  "visualRevision": "v5-estrelas-volumetricas-e-ancoradas",
+  "videos": [
+    {"id":"aviao","title":"Para que serve o furinho na janela do avião?","audio":"voz/01-furinho-no-aviao.mp3","transcript":"legendas/01-furinho-no-aviao.json","hookSound":"sons/hook-aviao.wav","output":"previews/1080p/01-furinho-no-aviao.mp4"},
+    {"id":"estrelas","title":"Por que as estrelas piscam?","audio":"voz/02-estrela-piscando.mp3","transcript":"legendas/02-estrela-piscando.json","hookSound":"sons/hook-estrelas.wav","output":"previews/1080p/02-estrela-piscando.mp4"},
+    {"id":"metal","title":"Por que o metal parece mais frio?","audio":"voz/03-colher-metal.mp3","transcript":"legendas/03-colher-metal.json","hookSound":"sons/hook-metal.wav","output":"previews/1080p/03-colher-metal.mp4"},
+    {"id":"lagartixa","title":"Como a lagartixa gruda na parede?","audio":"voz/04-lagartixa-na-parede.mp3","transcript":"legendas/04-lagartixa-na-parede.json","hookSound":"sons/hook-lagartixa.wav","output":"previews/1080p/04-lagartixa-na-parede.mp4"},
+    {"id":"gelo","title":"Por que o gelo flutua?","audio":"voz/05-gelo-flutua.mp3","transcript":"legendas/05-gelo-flutua.json","hookSound":"sons/hook-gelo.wav","output":"previews/1080p/05-gelo-flutua.mp4"}
+  ]
+}

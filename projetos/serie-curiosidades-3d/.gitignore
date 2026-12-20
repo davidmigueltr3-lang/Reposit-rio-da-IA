@@ -1,0 +1,11 @@
+# Arquivos temporários de renderização interrompida
+previews/**/*.tmp.mp4
+previews/**/*-renderizando.tmp.mp4
+previews/**/*-video.tmp.mp4
+
+# MP4s legados em 540p; somente as entregas finais em previews/1080p/ vão ao repo
+previews/*.mp4
+previews/v2/
+previews/v3/
+previews/v4/
+previews/v5/
