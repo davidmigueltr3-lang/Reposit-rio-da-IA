@@ -1,0 +1,1248 @@
+{
+  "language": "pt",
+  "duration": 79.726,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.58,
+      "text": "Coloque uma colher de metal e um pedaço de madeira no mesmo ambiente.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.36,
+          "word": " Coloque"
+        },
+        {
+          "start": 0.36,
+          "end": 0.5,
+          "word": " uma"
+        },
+        {
+          "start": 0.5,
+          "end": 0.86,
+          "word": " colher"
+        },
+        {
+          "start": 0.86,
+          "end": 1.0,
+          "word": " de"
+        },
+        {
+          "start": 1.0,
+          "end": 1.4,
+          "word": " metal"
+        },
+        {
+          "start": 1.4,
+          "end": 1.68,
+          "word": " e"
+        },
+        {
+          "start": 1.68,
+          "end": 1.8,
+          "word": " um"
+        },
+        {
+          "start": 1.8,
+          "end": 2.2,
+          "word": " pedaço"
+        },
+        {
+          "start": 2.2,
+          "end": 2.34,
+          "word": " de"
+        },
+        {
+          "start": 2.34,
+          "end": 2.78,
+          "word": " madeira"
+        },
+        {
+          "start": 2.78,
+          "end": 2.96,
+          "word": " no"
+        },
+        {
+          "start": 2.96,
+          "end": 3.26,
+          "word": " mesmo"
+        },
+        {
+          "start": 3.26,
+          "end": 3.58,
+          "word": " ambiente."
+        }
+      ]
+    },
+    {
+      "start": 4.36,
+      "end": 5.02,
+      "text": "Toque nos dois.",
+      "words": [
+        {
+          "start": 4.36,
+          "end": 4.62,
+          "word": " Toque"
+        },
+        {
+          "start": 4.62,
+          "end": 4.78,
+          "word": " nos"
+        },
+        {
+          "start": 4.78,
+          "end": 5.02,
+          "word": " dois."
+        }
+      ]
+    },
+    {
+      "start": 5.68,
+      "end": 7.68,
+      "text": "O metal parece muito mais frio.",
+      "words": [
+        {
+          "start": 5.68,
+          "end": 5.8,
+          "word": " O"
+        },
+        {
+          "start": 5.8,
+          "end": 6.14,
+          "word": " metal"
+        },
+        {
+          "start": 6.14,
+          "end": 6.5,
+          "word": " parece"
+        },
+        {
+          "start": 6.5,
+          "end": 7.14,
+          "word": " muito"
+        },
+        {
+          "start": 7.14,
+          "end": 7.32,
+          "word": " mais"
+        },
+        {
+          "start": 7.32,
+          "end": 7.68,
+          "word": " frio."
+        }
+      ]
+    },
+    {
+      "start": 8.32,
+      "end": 9.76,
+      "text": "Agora encoste um termômetro.",
+      "words": [
+        {
+          "start": 8.32,
+          "end": 8.6,
+          "word": " Agora"
+        },
+        {
+          "start": 8.6,
+          "end": 9.1,
+          "word": " encoste"
+        },
+        {
+          "start": 9.1,
+          "end": 9.2,
+          "word": " um"
+        },
+        {
+          "start": 9.2,
+          "end": 9.76,
+          "word": " termômetro."
+        }
+      ]
+    },
+    {
+      "start": 10.3,
+      "end": 14.12,
+      "text": "Se eles ficaram ali por horas, podem estar quase na mesma temperatura.",
+      "words": [
+        {
+          "start": 10.3,
+          "end": 10.42,
+          "word": " Se"
+        },
+        {
+          "start": 10.42,
+          "end": 10.56,
+          "word": " eles"
+        },
+        {
+          "start": 10.56,
+          "end": 10.94,
+          "word": " ficaram"
+        },
+        {
+          "start": 10.94,
+          "end": 11.14,
+          "word": " ali"
+        },
+        {
+          "start": 11.14,
+          "end": 11.34,
+          "word": " por"
+        },
+        {
+          "start": 11.34,
+          "end": 11.76,
+          "word": " horas,"
+        },
+        {
+          "start": 12.02,
+          "end": 12.3,
+          "word": " podem"
+        },
+        {
+          "start": 12.3,
+          "end": 12.54,
+          "word": " estar"
+        },
+        {
+          "start": 12.54,
+          "end": 13.06,
+          "word": " quase"
+        },
+        {
+          "start": 13.06,
+          "end": 13.24,
+          "word": " na"
+        },
+        {
+          "start": 13.24,
+          "end": 13.58,
+          "word": " mesma"
+        },
+        {
+          "start": 13.58,
+          "end": 14.12,
+          "word": " temperatura."
+        }
+      ]
+    },
+    {
+      "start": 14.78,
+      "end": 16.8,
+      "text": "Então, por que a sua mão discorda?",
+      "words": [
+        {
+          "start": 14.78,
+          "end": 15.12,
+          "word": " Então,"
+        },
+        {
+          "start": 15.46,
+          "end": 15.6,
+          "word": " por"
+        },
+        {
+          "start": 15.6,
+          "end": 15.74,
+          "word": " que"
+        },
+        {
+          "start": 15.74,
+          "end": 15.84,
+          "word": " a"
+        },
+        {
+          "start": 15.84,
+          "end": 15.92,
+          "word": " sua"
+        },
+        {
+          "start": 15.92,
+          "end": 16.16,
+          "word": " mão"
+        },
+        {
+          "start": 16.16,
+          "end": 16.8,
+          "word": " discorda?"
+        }
+      ]
+    },
+    {
+      "start": 17.46,
+      "end": 19.76,
+      "text": "A pele não funciona como um termômetro.",
+      "words": [
+        {
+          "start": 17.46,
+          "end": 17.56,
+          "word": " A"
+        },
+        {
+          "start": 17.56,
+          "end": 17.92,
+          "word": " pele"
+        },
+        {
+          "start": 17.92,
+          "end": 18.28,
+          "word": " não"
+        },
+        {
+          "start": 18.28,
+          "end": 18.78,
+          "word": " funciona"
+        },
+        {
+          "start": 18.78,
+          "end": 19.1,
+          "word": " como"
+        },
+        {
+          "start": 19.1,
+          "end": 19.22,
+          "word": " um"
+        },
+        {
+          "start": 19.22,
+          "end": 19.76,
+          "word": " termômetro."
+        }
+      ]
+    },
+    {
+      "start": 20.18,
+      "end": 23.22,
+      "text": "Ela percebe a rapidez com que ganha ou perde calor.",
+      "words": [
+        {
+          "start": 20.18,
+          "end": 20.34,
+          "word": " Ela"
+        },
+        {
+          "start": 20.34,
+          "end": 20.86,
+          "word": " percebe"
+        },
+        {
+          "start": 20.86,
+          "end": 20.94,
+          "word": " a"
+        },
+        {
+          "start": 20.94,
+          "end": 21.44,
+          "word": " rapidez"
+        },
+        {
+          "start": 21.44,
+          "end": 21.7,
+          "word": " com"
+        },
+        {
+          "start": 21.7,
+          "end": 21.86,
+          "word": " que"
+        },
+        {
+          "start": 21.86,
+          "end": 22.38,
+          "word": " ganha"
+        },
+        {
+          "start": 22.38,
+          "end": 22.56,
+          "word": " ou"
+        },
+        {
+          "start": 22.56,
+          "end": 22.88,
+          "word": " perde"
+        },
+        {
+          "start": 22.88,
+          "end": 23.22,
+          "word": " calor."
+        }
+      ]
+    },
+    {
+      "start": 23.84,
+      "end": 27.68,
+      "text": "Quando você toca no metal, o calor da sua mão se afasta de pressa,",
+      "words": [
+        {
+          "start": 23.84,
+          "end": 24.02,
+          "word": " Quando"
+        },
+        {
+          "start": 24.02,
+          "end": 24.28,
+          "word": " você"
+        },
+        {
+          "start": 24.28,
+          "end": 24.6,
+          "word": " toca"
+        },
+        {
+          "start": 24.6,
+          "end": 24.78,
+          "word": " no"
+        },
+        {
+          "start": 24.78,
+          "end": 25.06,
+          "word": " metal,"
+        },
+        {
+          "start": 25.5,
+          "end": 25.6,
+          "word": " o"
+        },
+        {
+          "start": 25.6,
+          "end": 25.9,
+          "word": " calor"
+        },
+        {
+          "start": 25.9,
+          "end": 26.08,
+          "word": " da"
+        },
+        {
+          "start": 26.08,
+          "end": 26.24,
+          "word": " sua"
+        },
+        {
+          "start": 26.24,
+          "end": 26.48,
+          "word": " mão"
+        },
+        {
+          "start": 26.48,
+          "end": 26.64,
+          "word": " se"
+        },
+        {
+          "start": 26.64,
+          "end": 26.96,
+          "word": " afasta"
+        },
+        {
+          "start": 26.96,
+          "end": 27.14,
+          "word": " de"
+        },
+        {
+          "start": 27.14,
+          "end": 27.68,
+          "word": " pressa,"
+        }
+      ]
+    },
+    {
+      "start": 27.68,
+      "end": 30.18,
+      "text": "porque o metal conduz energia muito bem.",
+      "words": [
+        {
+          "start": 27.68,
+          "end": 28.08,
+          "word": " porque"
+        },
+        {
+          "start": 28.08,
+          "end": 28.18,
+          "word": " o"
+        },
+        {
+          "start": 28.18,
+          "end": 28.48,
+          "word": " metal"
+        },
+        {
+          "start": 28.48,
+          "end": 28.96,
+          "word": " conduz"
+        },
+        {
+          "start": 28.96,
+          "end": 29.26,
+          "word": " energia"
+        },
+        {
+          "start": 29.26,
+          "end": 29.88,
+          "word": " muito"
+        },
+        {
+          "start": 29.88,
+          "end": 30.18,
+          "word": " bem."
+        }
+      ]
+    },
+    {
+      "start": 30.7,
+      "end": 32.78,
+      "text": "A madeira conduz calor mais devagar,",
+      "words": [
+        {
+          "start": 30.7,
+          "end": 30.86,
+          "word": " A"
+        },
+        {
+          "start": 30.86,
+          "end": 31.3,
+          "word": " madeira"
+        },
+        {
+          "start": 31.3,
+          "end": 31.68,
+          "word": " conduz"
+        },
+        {
+          "start": 31.68,
+          "end": 31.94,
+          "word": " calor"
+        },
+        {
+          "start": 31.94,
+          "end": 32.28,
+          "word": " mais"
+        },
+        {
+          "start": 32.28,
+          "end": 32.78,
+          "word": " devagar,"
+        }
+      ]
+    },
+    {
+      "start": 33.14,
+      "end": 35.88,
+      "text": "então a pele perde energia menos rapidamente.",
+      "words": [
+        {
+          "start": 33.14,
+          "end": 33.46,
+          "word": " então"
+        },
+        {
+          "start": 33.46,
+          "end": 33.62,
+          "word": " a"
+        },
+        {
+          "start": 33.62,
+          "end": 33.88,
+          "word": " pele"
+        },
+        {
+          "start": 33.88,
+          "end": 34.18,
+          "word": " perde"
+        },
+        {
+          "start": 34.18,
+          "end": 34.7,
+          "word": " energia"
+        },
+        {
+          "start": 34.7,
+          "end": 35.16,
+          "word": " menos"
+        },
+        {
+          "start": 35.16,
+          "end": 35.88,
+          "word": " rapidamente."
+        }
+      ]
+    },
+    {
+      "start": 36.28,
+      "end": 39.3,
+      "text": "É essa diferença que o cérebro interpreta como frio.",
+      "words": [
+        {
+          "start": 36.28,
+          "end": 36.58,
+          "word": " É"
+        },
+        {
+          "start": 36.58,
+          "end": 36.86,
+          "word": " essa"
+        },
+        {
+          "start": 36.86,
+          "end": 37.26,
+          "word": " diferença"
+        },
+        {
+          "start": 37.26,
+          "end": 37.62,
+          "word": " que"
+        },
+        {
+          "start": 37.62,
+          "end": 37.76,
+          "word": " o"
+        },
+        {
+          "start": 37.76,
+          "end": 38.14,
+          "word": " cérebro"
+        },
+        {
+          "start": 38.14,
+          "end": 38.72,
+          "word": " interpreta"
+        },
+        {
+          "start": 38.72,
+          "end": 38.92,
+          "word": " como"
+        },
+        {
+          "start": 38.92,
+          "end": 39.3,
+          "word": " frio."
+        }
+      ]
+    },
+    {
+      "start": 39.84,
+      "end": 42.26,
+      "text": "Mas tem um teste que vira a ideia ao contrário.",
+      "words": [
+        {
+          "start": 39.84,
+          "end": 39.98,
+          "word": " Mas"
+        },
+        {
+          "start": 39.98,
+          "end": 40.14,
+          "word": " tem"
+        },
+        {
+          "start": 40.14,
+          "end": 40.3,
+          "word": " um"
+        },
+        {
+          "start": 40.3,
+          "end": 40.58,
+          "word": " teste"
+        },
+        {
+          "start": 40.58,
+          "end": 40.88,
+          "word": " que"
+        },
+        {
+          "start": 40.88,
+          "end": 41.26,
+          "word": " vira"
+        },
+        {
+          "start": 41.26,
+          "end": 41.32,
+          "word": " a"
+        },
+        {
+          "start": 41.32,
+          "end": 41.54,
+          "word": " ideia"
+        },
+        {
+          "start": 41.54,
+          "end": 41.72,
+          "word": " ao"
+        },
+        {
+          "start": 41.72,
+          "end": 42.26,
+          "word": " contrário."
+        }
+      ]
+    },
+    {
+      "start": 42.78,
+      "end": 45.2,
+      "text": "Se os dois estiverem mais quentes que sua mão,",
+      "words": [
+        {
+          "start": 42.78,
+          "end": 42.9,
+          "word": " Se"
+        },
+        {
+          "start": 42.9,
+          "end": 43.08,
+          "word": " os"
+        },
+        {
+          "start": 43.08,
+          "end": 43.26,
+          "word": " dois"
+        },
+        {
+          "start": 43.26,
+          "end": 43.78,
+          "word": " estiverem"
+        },
+        {
+          "start": 43.78,
+          "end": 44.16,
+          "word": " mais"
+        },
+        {
+          "start": 44.16,
+          "end": 44.6,
+          "word": " quentes"
+        },
+        {
+          "start": 44.6,
+          "end": 44.76,
+          "word": " que"
+        },
+        {
+          "start": 44.76,
+          "end": 44.96,
+          "word": " sua"
+        },
+        {
+          "start": 44.96,
+          "end": 45.2,
+          "word": " mão,"
+        }
+      ]
+    },
+    {
+      "start": 45.6,
+      "end": 49.06,
+      "text": "o metal também vai transferir calor para ela mais depressa",
+      "words": [
+        {
+          "start": 45.6,
+          "end": 45.72,
+          "word": " o"
+        },
+        {
+          "start": 45.72,
+          "end": 45.98,
+          "word": " metal"
+        },
+        {
+          "start": 45.98,
+          "end": 46.56,
+          "word": " também"
+        },
+        {
+          "start": 46.56,
+          "end": 46.76,
+          "word": " vai"
+        },
+        {
+          "start": 46.76,
+          "end": 47.2,
+          "word": " transferir"
+        },
+        {
+          "start": 47.2,
+          "end": 47.48,
+          "word": " calor"
+        },
+        {
+          "start": 47.48,
+          "end": 47.74,
+          "word": " para"
+        },
+        {
+          "start": 47.74,
+          "end": 48.02,
+          "word": " ela"
+        },
+        {
+          "start": 48.02,
+          "end": 48.38,
+          "word": " mais"
+        },
+        {
+          "start": 48.38,
+          "end": 49.06,
+          "word": " depressa"
+        }
+      ]
+    },
+    {
+      "start": 49.06,
+      "end": 50.66,
+      "text": "e pode parecer mais quente.",
+      "words": [
+        {
+          "start": 49.06,
+          "end": 49.26,
+          "word": " e"
+        },
+        {
+          "start": 49.26,
+          "end": 49.44,
+          "word": " pode"
+        },
+        {
+          "start": 49.44,
+          "end": 49.84,
+          "word": " parecer"
+        },
+        {
+          "start": 49.84,
+          "end": 50.24,
+          "word": " mais"
+        },
+        {
+          "start": 50.24,
+          "end": 50.66,
+          "word": " quente."
+        }
+      ]
+    },
+    {
+      "start": 51.14,
+      "end": 53.56,
+      "text": "Então, metal não é sempre frio.",
+      "words": [
+        {
+          "start": 51.14,
+          "end": 51.5,
+          "word": " Então,"
+        },
+        {
+          "start": 51.78,
+          "end": 52.28,
+          "word": " metal"
+        },
+        {
+          "start": 52.28,
+          "end": 52.68,
+          "word": " não"
+        },
+        {
+          "start": 52.68,
+          "end": 52.92,
+          "word": " é"
+        },
+        {
+          "start": 52.92,
+          "end": 53.18,
+          "word": " sempre"
+        },
+        {
+          "start": 53.18,
+          "end": 53.56,
+          "word": " frio."
+        }
+      ]
+    },
+    {
+      "start": 53.9,
+      "end": 56.16,
+      "text": "Ele troca calor com mais eficiência.",
+      "words": [
+        {
+          "start": 53.9,
+          "end": 54.1,
+          "word": " Ele"
+        },
+        {
+          "start": 54.1,
+          "end": 54.54,
+          "word": " troca"
+        },
+        {
+          "start": 54.54,
+          "end": 54.92,
+          "word": " calor"
+        },
+        {
+          "start": 54.92,
+          "end": 55.14,
+          "word": " com"
+        },
+        {
+          "start": 55.14,
+          "end": 55.5,
+          "word": " mais"
+        },
+        {
+          "start": 55.5,
+          "end": 56.16,
+          "word": " eficiência."
+        }
+      ]
+    },
+    {
+      "start": 56.16,
+      "end": 57.54,
+      "text": "E por que isso importa?",
+      "words": [
+        {
+          "start": 56.16,
+          "end": 56.8,
+          "word": " E"
+        },
+        {
+          "start": 56.8,
+          "end": 56.98,
+          "word": " por"
+        },
+        {
+          "start": 56.98,
+          "end": 57.14,
+          "word": " que"
+        },
+        {
+          "start": 57.14,
+          "end": 57.32,
+          "word": " isso"
+        },
+        {
+          "start": 57.32,
+          "end": 57.54,
+          "word": " importa?"
+        }
+      ]
+    },
+    {
+      "start": 58.26,
+      "end": 61.98,
+      "text": "A mesma lógica aparece em pisos, ferramentas e panelas.",
+      "words": [
+        {
+          "start": 58.26,
+          "end": 58.4,
+          "word": " A"
+        },
+        {
+          "start": 58.4,
+          "end": 58.72,
+          "word": " mesma"
+        },
+        {
+          "start": 58.72,
+          "end": 59.32,
+          "word": " lógica"
+        },
+        {
+          "start": 59.32,
+          "end": 59.62,
+          "word": " aparece"
+        },
+        {
+          "start": 59.62,
+          "end": 59.92,
+          "word": " em"
+        },
+        {
+          "start": 59.92,
+          "end": 60.42,
+          "word": " pisos,"
+        },
+        {
+          "start": 60.6,
+          "end": 61.34,
+          "word": " ferramentas"
+        },
+        {
+          "start": 61.34,
+          "end": 61.5,
+          "word": " e"
+        },
+        {
+          "start": 61.5,
+          "end": 61.98,
+          "word": " panelas."
+        }
+      ]
+    },
+    {
+      "start": 62.5,
+      "end": 65.7,
+      "text": "Uma peça de madeira pode estar um pouco mais fria no termômetro",
+      "words": [
+        {
+          "start": 62.5,
+          "end": 62.7,
+          "word": " Uma"
+        },
+        {
+          "start": 62.7,
+          "end": 63.0,
+          "word": " peça"
+        },
+        {
+          "start": 63.0,
+          "end": 63.12,
+          "word": " de"
+        },
+        {
+          "start": 63.12,
+          "end": 63.54,
+          "word": " madeira"
+        },
+        {
+          "start": 63.54,
+          "end": 63.72,
+          "word": " pode"
+        },
+        {
+          "start": 63.72,
+          "end": 63.96,
+          "word": " estar"
+        },
+        {
+          "start": 63.96,
+          "end": 64.1,
+          "word": " um"
+        },
+        {
+          "start": 64.1,
+          "end": 64.44,
+          "word": " pouco"
+        },
+        {
+          "start": 64.44,
+          "end": 64.66,
+          "word": " mais"
+        },
+        {
+          "start": 64.66,
+          "end": 65.02,
+          "word": " fria"
+        },
+        {
+          "start": 65.02,
+          "end": 65.12,
+          "word": " no"
+        },
+        {
+          "start": 65.12,
+          "end": 65.7,
+          "word": " termômetro"
+        }
+      ]
+    },
+    {
+      "start": 65.7,
+      "end": 68.18,
+      "text": "e ainda parecer menos gelada que o metal.",
+      "words": [
+        {
+          "start": 65.7,
+          "end": 66.08,
+          "word": " e"
+        },
+        {
+          "start": 66.08,
+          "end": 66.3,
+          "word": " ainda"
+        },
+        {
+          "start": 66.3,
+          "end": 66.66,
+          "word": " parecer"
+        },
+        {
+          "start": 66.66,
+          "end": 67.24,
+          "word": " menos"
+        },
+        {
+          "start": 67.24,
+          "end": 67.76,
+          "word": " gelada"
+        },
+        {
+          "start": 67.76,
+          "end": 67.88,
+          "word": " que"
+        },
+        {
+          "start": 67.88,
+          "end": 67.96,
+          "word": " o"
+        },
+        {
+          "start": 67.96,
+          "end": 68.18,
+          "word": " metal."
+        }
+      ]
+    },
+    {
+      "start": 68.74,
+      "end": 72.04,
+      "text": "Da próxima vez, não pergunte só qual está mais frio.",
+      "words": [
+        {
+          "start": 68.74,
+          "end": 68.9,
+          "word": " Da"
+        },
+        {
+          "start": 68.9,
+          "end": 69.16,
+          "word": " próxima"
+        },
+        {
+          "start": 69.16,
+          "end": 69.56,
+          "word": " vez,"
+        },
+        {
+          "start": 69.96,
+          "end": 70.06,
+          "word": " não"
+        },
+        {
+          "start": 70.06,
+          "end": 70.44,
+          "word": " pergunte"
+        },
+        {
+          "start": 70.44,
+          "end": 70.78,
+          "word": " só"
+        },
+        {
+          "start": 70.78,
+          "end": 71.2,
+          "word": " qual"
+        },
+        {
+          "start": 71.2,
+          "end": 71.5,
+          "word": " está"
+        },
+        {
+          "start": 71.5,
+          "end": 71.72,
+          "word": " mais"
+        },
+        {
+          "start": 71.72,
+          "end": 72.04,
+          "word": " frio."
+        }
+      ]
+    },
+    {
+      "start": 72.42,
+      "end": 76.08,
+      "text": "Pergunte para onde o calor está fluindo e quão rápido.",
+      "words": [
+        {
+          "start": 72.42,
+          "end": 72.92,
+          "word": " Pergunte"
+        },
+        {
+          "start": 72.92,
+          "end": 73.44,
+          "word": " para"
+        },
+        {
+          "start": 73.44,
+          "end": 73.84,
+          "word": " onde"
+        },
+        {
+          "start": 73.84,
+          "end": 73.96,
+          "word": " o"
+        },
+        {
+          "start": 73.96,
+          "end": 74.18,
+          "word": " calor"
+        },
+        {
+          "start": 74.18,
+          "end": 74.44,
+          "word": " está"
+        },
+        {
+          "start": 74.44,
+          "end": 74.9,
+          "word": " fluindo"
+        },
+        {
+          "start": 74.9,
+          "end": 75.32,
+          "word": " e"
+        },
+        {
+          "start": 75.32,
+          "end": 75.68,
+          "word": " quão"
+        },
+        {
+          "start": 75.68,
+          "end": 76.08,
+          "word": " rápido."
+        }
+      ]
+    },
+    {
+      "start": 76.62,
+      "end": 79.46,
+      "text": "A resposta pode mudar completamente a sensação.",
+      "words": [
+        {
+          "start": 76.62,
+          "end": 76.7,
+          "word": " A"
+        },
+        {
+          "start": 76.7,
+          "end": 77.04,
+          "word": " resposta"
+        },
+        {
+          "start": 77.04,
+          "end": 77.46,
+          "word": " pode"
+        },
+        {
+          "start": 77.46,
+          "end": 77.8,
+          "word": " mudar"
+        },
+        {
+          "start": 77.8,
+          "end": 78.7,
+          "word": " completamente"
+        },
+        {
+          "start": 78.7,
+          "end": 79.02,
+          "word": " a"
+        },
+        {
+          "start": 79.02,
+          "end": 79.46,
+          "word": " sensação."
+        }
+      ]
+    }
+  ]
+}

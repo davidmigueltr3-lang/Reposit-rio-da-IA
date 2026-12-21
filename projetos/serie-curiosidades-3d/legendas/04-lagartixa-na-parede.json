@@ -1,0 +1,1102 @@
+{
+  "language": "pt",
+  "duration": 78.028,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.12,
+      "text": "Você já viu uma lagartixa parada numa parede lisa e pensou, será que ela usa cola? Ou ventosas?",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.26,
+          "word": " Você"
+        },
+        {
+          "start": 0.26,
+          "end": 0.48,
+          "word": " já"
+        },
+        {
+          "start": 0.48,
+          "end": 0.62,
+          "word": " viu"
+        },
+        {
+          "start": 0.62,
+          "end": 0.82,
+          "word": " uma"
+        },
+        {
+          "start": 0.82,
+          "end": 1.4,
+          "word": " lagartixa"
+        },
+        {
+          "start": 1.4,
+          "end": 1.86,
+          "word": " parada"
+        },
+        {
+          "start": 1.86,
+          "end": 2.04,
+          "word": " numa"
+        },
+        {
+          "start": 2.04,
+          "end": 2.46,
+          "word": " parede"
+        },
+        {
+          "start": 2.46,
+          "end": 2.9,
+          "word": " lisa"
+        },
+        {
+          "start": 2.9,
+          "end": 3.04,
+          "word": " e"
+        },
+        {
+          "start": 3.04,
+          "end": 3.5,
+          "word": " pensou,"
+        },
+        {
+          "start": 3.86,
+          "end": 4.12,
+          "word": " será"
+        },
+        {
+          "start": 4.12,
+          "end": 4.3,
+          "word": " que"
+        },
+        {
+          "start": 4.3,
+          "end": 4.4,
+          "word": " ela"
+        },
+        {
+          "start": 4.4,
+          "end": 4.6,
+          "word": " usa"
+        },
+        {
+          "start": 4.6,
+          "end": 5.06,
+          "word": " cola?"
+        },
+        {
+          "start": 5.44,
+          "end": 5.62,
+          "word": " Ou"
+        },
+        {
+          "start": 5.62,
+          "end": 6.12,
+          "word": " ventosas?"
+        }
+      ]
+    },
+    {
+      "start": 6.92,
+      "end": 11.62,
+      "text": "A verdade é menor do que parece, tão pequena que o olho não consegue enxergar.",
+      "words": [
+        {
+          "start": 6.92,
+          "end": 7.08,
+          "word": " A"
+        },
+        {
+          "start": 7.08,
+          "end": 7.42,
+          "word": " verdade"
+        },
+        {
+          "start": 7.42,
+          "end": 7.68,
+          "word": " é"
+        },
+        {
+          "start": 7.68,
+          "end": 8.0,
+          "word": " menor"
+        },
+        {
+          "start": 8.0,
+          "end": 8.16,
+          "word": " do"
+        },
+        {
+          "start": 8.16,
+          "end": 8.24,
+          "word": " que"
+        },
+        {
+          "start": 8.24,
+          "end": 8.72,
+          "word": " parece,"
+        },
+        {
+          "start": 9.2,
+          "end": 9.34,
+          "word": " tão"
+        },
+        {
+          "start": 9.34,
+          "end": 9.88,
+          "word": " pequena"
+        },
+        {
+          "start": 9.88,
+          "end": 10.06,
+          "word": " que"
+        },
+        {
+          "start": 10.06,
+          "end": 10.18,
+          "word": " o"
+        },
+        {
+          "start": 10.18,
+          "end": 10.32,
+          "word": " olho"
+        },
+        {
+          "start": 10.32,
+          "end": 10.62,
+          "word": " não"
+        },
+        {
+          "start": 10.62,
+          "end": 11.12,
+          "word": " consegue"
+        },
+        {
+          "start": 11.12,
+          "end": 11.62,
+          "word": " enxergar."
+        }
+      ]
+    },
+    {
+      "start": 12.24,
+      "end": 16.96,
+      "text": "Os dedos têm muitas estruturas microscópicas ramificadas, chamadas cerdas.",
+      "words": [
+        {
+          "start": 12.24,
+          "end": 12.42,
+          "word": " Os"
+        },
+        {
+          "start": 12.42,
+          "end": 12.78,
+          "word": " dedos"
+        },
+        {
+          "start": 12.78,
+          "end": 12.98,
+          "word": " têm"
+        },
+        {
+          "start": 12.98,
+          "end": 13.4,
+          "word": " muitas"
+        },
+        {
+          "start": 13.4,
+          "end": 13.96,
+          "word": " estruturas"
+        },
+        {
+          "start": 13.96,
+          "end": 14.86,
+          "word": " microscópicas"
+        },
+        {
+          "start": 14.86,
+          "end": 15.68,
+          "word": " ramificadas,"
+        },
+        {
+          "start": 15.94,
+          "end": 16.32,
+          "word": " chamadas"
+        },
+        {
+          "start": 16.32,
+          "end": 16.96,
+          "word": " cerdas."
+        }
+      ]
+    },
+    {
+      "start": 17.54,
+      "end": 22.9,
+      "text": "Cada uma termina em pontas ainda menores, capazes de chegar muito perto da superfície.",
+      "words": [
+        {
+          "start": 17.54,
+          "end": 17.74,
+          "word": " Cada"
+        },
+        {
+          "start": 17.74,
+          "end": 18.04,
+          "word": " uma"
+        },
+        {
+          "start": 18.04,
+          "end": 18.5,
+          "word": " termina"
+        },
+        {
+          "start": 18.5,
+          "end": 18.66,
+          "word": " em"
+        },
+        {
+          "start": 18.66,
+          "end": 19.0,
+          "word": " pontas"
+        },
+        {
+          "start": 19.0,
+          "end": 19.36,
+          "word": " ainda"
+        },
+        {
+          "start": 19.36,
+          "end": 19.88,
+          "word": " menores,"
+        },
+        {
+          "start": 20.26,
+          "end": 20.76,
+          "word": " capazes"
+        },
+        {
+          "start": 20.76,
+          "end": 20.86,
+          "word": " de"
+        },
+        {
+          "start": 20.86,
+          "end": 21.08,
+          "word": " chegar"
+        },
+        {
+          "start": 21.08,
+          "end": 21.62,
+          "word": " muito"
+        },
+        {
+          "start": 21.62,
+          "end": 22.06,
+          "word": " perto"
+        },
+        {
+          "start": 22.06,
+          "end": 22.26,
+          "word": " da"
+        },
+        {
+          "start": 22.26,
+          "end": 22.9,
+          "word": " superfície."
+        }
+      ]
+    },
+    {
+      "start": 22.9,
+      "end": 27.68,
+      "text": "Nesse contato, entram em ação forças intermoleculares muito fracas,",
+      "words": [
+        {
+          "start": 22.9,
+          "end": 23.72,
+          "word": " Nesse"
+        },
+        {
+          "start": 23.72,
+          "end": 24.28,
+          "word": " contato,"
+        },
+        {
+          "start": 24.44,
+          "end": 24.76,
+          "word": " entram"
+        },
+        {
+          "start": 24.76,
+          "end": 24.92,
+          "word": " em"
+        },
+        {
+          "start": 24.92,
+          "end": 25.26,
+          "word": " ação"
+        },
+        {
+          "start": 25.26,
+          "end": 25.7,
+          "word": " forças"
+        },
+        {
+          "start": 25.7,
+          "end": 26.68,
+          "word": " intermoleculares"
+        },
+        {
+          "start": 26.68,
+          "end": 27.16,
+          "word": " muito"
+        },
+        {
+          "start": 27.16,
+          "end": 27.68,
+          "word": " fracas,"
+        }
+      ]
+    },
+    {
+      "start": 27.92,
+      "end": 30.02,
+      "text": "chamadas forças de van der Waals.",
+      "words": [
+        {
+          "start": 27.92,
+          "end": 28.44,
+          "word": " chamadas"
+        },
+        {
+          "start": 28.44,
+          "end": 29.02,
+          "word": " forças"
+        },
+        {
+          "start": 29.02,
+          "end": 29.24,
+          "word": " de"
+        },
+        {
+          "start": 29.24,
+          "end": 29.48,
+          "word": " van"
+        },
+        {
+          "start": 29.48,
+          "end": 29.62,
+          "word": " der"
+        },
+        {
+          "start": 29.62,
+          "end": 30.02,
+          "word": " Waals."
+        }
+      ]
+    },
+    {
+      "start": 30.58,
+      "end": 33.94,
+      "text": "Uma dessas forças, sozinha, quase não seguraria nada,",
+      "words": [
+        {
+          "start": 30.58,
+          "end": 30.8,
+          "word": " Uma"
+        },
+        {
+          "start": 30.8,
+          "end": 30.98,
+          "word": " dessas"
+        },
+        {
+          "start": 30.98,
+          "end": 31.62,
+          "word": " forças,"
+        },
+        {
+          "start": 31.72,
+          "end": 32.32,
+          "word": " sozinha,"
+        },
+        {
+          "start": 32.62,
+          "end": 32.86,
+          "word": " quase"
+        },
+        {
+          "start": 32.86,
+          "end": 33.06,
+          "word": " não"
+        },
+        {
+          "start": 33.06,
+          "end": 33.54,
+          "word": " seguraria"
+        },
+        {
+          "start": 33.54,
+          "end": 33.94,
+          "word": " nada,"
+        }
+      ]
+    },
+    {
+      "start": 34.38,
+      "end": 38.64,
+      "text": "mas as pontas são tantas que, somadas, conseguem sustentar o animal.",
+      "words": [
+        {
+          "start": 34.38,
+          "end": 34.56,
+          "word": " mas"
+        },
+        {
+          "start": 34.56,
+          "end": 34.78,
+          "word": " as"
+        },
+        {
+          "start": 34.78,
+          "end": 35.1,
+          "word": " pontas"
+        },
+        {
+          "start": 35.1,
+          "end": 35.3,
+          "word": " são"
+        },
+        {
+          "start": 35.3,
+          "end": 35.86,
+          "word": " tantas"
+        },
+        {
+          "start": 35.86,
+          "end": 36.12,
+          "word": " que,"
+        },
+        {
+          "start": 36.26,
+          "end": 36.72,
+          "word": " somadas,"
+        },
+        {
+          "start": 37.12,
+          "end": 37.66,
+          "word": " conseguem"
+        },
+        {
+          "start": 37.66,
+          "end": 38.2,
+          "word": " sustentar"
+        },
+        {
+          "start": 38.2,
+          "end": 38.38,
+          "word": " o"
+        },
+        {
+          "start": 38.38,
+          "end": 38.64,
+          "word": " animal."
+        }
+      ]
+    },
+    {
+      "start": 39.12,
+      "end": 40.88,
+      "text": "Só que isso abre outra pergunta.",
+      "words": [
+        {
+          "start": 39.12,
+          "end": 39.38,
+          "word": " Só"
+        },
+        {
+          "start": 39.38,
+          "end": 39.54,
+          "word": " que"
+        },
+        {
+          "start": 39.54,
+          "end": 39.8,
+          "word": " isso"
+        },
+        {
+          "start": 39.8,
+          "end": 40.12,
+          "word": " abre"
+        },
+        {
+          "start": 40.12,
+          "end": 40.46,
+          "word": " outra"
+        },
+        {
+          "start": 40.46,
+          "end": 40.88,
+          "word": " pergunta."
+        }
+      ]
+    },
+    {
+      "start": 41.56,
+      "end": 44.86,
+      "text": "Se os dedos grudam tanto, como a lagartixa consegue andar?",
+      "words": [
+        {
+          "start": 41.56,
+          "end": 41.66,
+          "word": " Se"
+        },
+        {
+          "start": 41.66,
+          "end": 41.8,
+          "word": " os"
+        },
+        {
+          "start": 41.8,
+          "end": 42.1,
+          "word": " dedos"
+        },
+        {
+          "start": 42.1,
+          "end": 42.5,
+          "word": " grudam"
+        },
+        {
+          "start": 42.5,
+          "end": 42.9,
+          "word": " tanto,"
+        },
+        {
+          "start": 43.38,
+          "end": 43.56,
+          "word": " como"
+        },
+        {
+          "start": 43.56,
+          "end": 43.68,
+          "word": " a"
+        },
+        {
+          "start": 43.68,
+          "end": 44.16,
+          "word": " lagartixa"
+        },
+        {
+          "start": 44.16,
+          "end": 44.5,
+          "word": " consegue"
+        },
+        {
+          "start": 44.5,
+          "end": 44.86,
+          "word": " andar?"
+        }
+      ]
+    },
+    {
+      "start": 45.46,
+      "end": 47.72,
+      "text": "A chave está no jeito de mover o pé.",
+      "words": [
+        {
+          "start": 45.46,
+          "end": 45.62,
+          "word": " A"
+        },
+        {
+          "start": 45.62,
+          "end": 46.02,
+          "word": " chave"
+        },
+        {
+          "start": 46.02,
+          "end": 46.28,
+          "word": " está"
+        },
+        {
+          "start": 46.28,
+          "end": 46.44,
+          "word": " no"
+        },
+        {
+          "start": 46.44,
+          "end": 46.78,
+          "word": " jeito"
+        },
+        {
+          "start": 46.78,
+          "end": 47.04,
+          "word": " de"
+        },
+        {
+          "start": 47.04,
+          "end": 47.36,
+          "word": " mover"
+        },
+        {
+          "start": 47.36,
+          "end": 47.54,
+          "word": " o"
+        },
+        {
+          "start": 47.54,
+          "end": 47.72,
+          "word": " pé."
+        }
+      ]
+    },
+    {
+      "start": 48.16,
+      "end": 51.92,
+      "text": "Ela muda o ângulo dos dedos e solta as cerdas aos poucos,",
+      "words": [
+        {
+          "start": 48.16,
+          "end": 48.38,
+          "word": " Ela"
+        },
+        {
+          "start": 48.38,
+          "end": 48.8,
+          "word": " muda"
+        },
+        {
+          "start": 48.8,
+          "end": 48.94,
+          "word": " o"
+        },
+        {
+          "start": 48.94,
+          "end": 49.22,
+          "word": " ângulo"
+        },
+        {
+          "start": 49.22,
+          "end": 49.46,
+          "word": " dos"
+        },
+        {
+          "start": 49.46,
+          "end": 49.84,
+          "word": " dedos"
+        },
+        {
+          "start": 49.84,
+          "end": 50.16,
+          "word": " e"
+        },
+        {
+          "start": 50.16,
+          "end": 50.6,
+          "word": " solta"
+        },
+        {
+          "start": 50.6,
+          "end": 50.82,
+          "word": " as"
+        },
+        {
+          "start": 50.82,
+          "end": 51.1,
+          "word": " cerdas"
+        },
+        {
+          "start": 51.1,
+          "end": 51.36,
+          "word": " aos"
+        },
+        {
+          "start": 51.36,
+          "end": 51.92,
+          "word": " poucos,"
+        }
+      ]
+    },
+    {
+      "start": 51.92,
+      "end": 55.52,
+      "text": "como quem destaca uma fita adesiva sem puxar tudo de uma vez.",
+      "words": [
+        {
+          "start": 51.92,
+          "end": 52.36,
+          "word": " como"
+        },
+        {
+          "start": 52.36,
+          "end": 52.54,
+          "word": " quem"
+        },
+        {
+          "start": 52.54,
+          "end": 52.98,
+          "word": " destaca"
+        },
+        {
+          "start": 52.98,
+          "end": 53.16,
+          "word": " uma"
+        },
+        {
+          "start": 53.16,
+          "end": 53.46,
+          "word": " fita"
+        },
+        {
+          "start": 53.46,
+          "end": 54.0,
+          "word": " adesiva"
+        },
+        {
+          "start": 54.0,
+          "end": 54.32,
+          "word": " sem"
+        },
+        {
+          "start": 54.32,
+          "end": 54.7,
+          "word": " puxar"
+        },
+        {
+          "start": 54.7,
+          "end": 54.98,
+          "word": " tudo"
+        },
+        {
+          "start": 54.98,
+          "end": 55.14,
+          "word": " de"
+        },
+        {
+          "start": 55.14,
+          "end": 55.26,
+          "word": " uma"
+        },
+        {
+          "start": 55.26,
+          "end": 55.52,
+          "word": " vez."
+        }
+      ]
+    },
+    {
+      "start": 56.16,
+      "end": 58.1,
+      "text": "E não é cola líquida nem sucção.",
+      "words": [
+        {
+          "start": 56.16,
+          "end": 56.26,
+          "word": " E"
+        },
+        {
+          "start": 56.26,
+          "end": 56.4,
+          "word": " não"
+        },
+        {
+          "start": 56.4,
+          "end": 56.58,
+          "word": " é"
+        },
+        {
+          "start": 56.58,
+          "end": 56.8,
+          "word": " cola"
+        },
+        {
+          "start": 56.8,
+          "end": 57.34,
+          "word": " líquida"
+        },
+        {
+          "start": 57.34,
+          "end": 57.6,
+          "word": " nem"
+        },
+        {
+          "start": 57.6,
+          "end": 58.1,
+          "word": " sucção."
+        }
+      ]
+    },
+    {
+      "start": 58.56,
+      "end": 62.86,
+      "text": "Poeira, água e a textura da superfície podem atrapalhar o contato",
+      "words": [
+        {
+          "start": 58.56,
+          "end": 59.06,
+          "word": " Poeira,"
+        },
+        {
+          "start": 59.38,
+          "end": 59.7,
+          "word": " água"
+        },
+        {
+          "start": 59.7,
+          "end": 59.94,
+          "word": " e"
+        },
+        {
+          "start": 59.94,
+          "end": 60.02,
+          "word": " a"
+        },
+        {
+          "start": 60.02,
+          "end": 60.5,
+          "word": " textura"
+        },
+        {
+          "start": 60.5,
+          "end": 60.64,
+          "word": " da"
+        },
+        {
+          "start": 60.64,
+          "end": 61.28,
+          "word": " superfície"
+        },
+        {
+          "start": 61.28,
+          "end": 61.66,
+          "word": " podem"
+        },
+        {
+          "start": 61.66,
+          "end": 62.3,
+          "word": " atrapalhar"
+        },
+        {
+          "start": 62.3,
+          "end": 62.42,
+          "word": " o"
+        },
+        {
+          "start": 62.42,
+          "end": 62.86,
+          "word": " contato"
+        }
+      ]
+    },
+    {
+      "start": 62.86,
+      "end": 65.16,
+      "text": "entre as pontas microscópicas e a parede.",
+      "words": [
+        {
+          "start": 62.86,
+          "end": 63.08,
+          "word": " entre"
+        },
+        {
+          "start": 63.08,
+          "end": 63.24,
+          "word": " as"
+        },
+        {
+          "start": 63.24,
+          "end": 63.56,
+          "word": " pontas"
+        },
+        {
+          "start": 63.56,
+          "end": 64.38,
+          "word": " microscópicas"
+        },
+        {
+          "start": 64.38,
+          "end": 64.66,
+          "word": " e"
+        },
+        {
+          "start": 64.66,
+          "end": 64.76,
+          "word": " a"
+        },
+        {
+          "start": 64.76,
+          "end": 65.16,
+          "word": " parede."
+        }
+      ]
+    },
+    {
+      "start": 65.64,
+      "end": 71.34,
+      "text": "Então, a força não está num superpé, está numa multidão de contatos invisíveis.",
+      "words": [
+        {
+          "start": 65.64,
+          "end": 65.96,
+          "word": " Então,"
+        },
+        {
+          "start": 66.32,
+          "end": 66.38,
+          "word": " a"
+        },
+        {
+          "start": 66.38,
+          "end": 66.68,
+          "word": " força"
+        },
+        {
+          "start": 66.68,
+          "end": 67.02,
+          "word": " não"
+        },
+        {
+          "start": 67.02,
+          "end": 67.36,
+          "word": " está"
+        },
+        {
+          "start": 67.36,
+          "end": 67.54,
+          "word": " num"
+        },
+        {
+          "start": 67.54,
+          "end": 68.22,
+          "word": " superpé,"
+        },
+        {
+          "start": 68.6,
+          "end": 68.88,
+          "word": " está"
+        },
+        {
+          "start": 68.88,
+          "end": 69.04,
+          "word": " numa"
+        },
+        {
+          "start": 69.04,
+          "end": 69.88,
+          "word": " multidão"
+        },
+        {
+          "start": 69.88,
+          "end": 70.04,
+          "word": " de"
+        },
+        {
+          "start": 70.04,
+          "end": 70.58,
+          "word": " contatos"
+        },
+        {
+          "start": 70.58,
+          "end": 71.34,
+          "word": " invisíveis."
+        }
+      ]
+    },
+    {
+      "start": 71.96,
+      "end": 77.7,
+      "text": "E o mesmo detalhe que permite grudar também ajuda a lagartixa a soltar cada passo com controle.",
+      "words": [
+        {
+          "start": 71.96,
+          "end": 72.1,
+          "word": " E"
+        },
+        {
+          "start": 72.1,
+          "end": 72.18,
+          "word": " o"
+        },
+        {
+          "start": 72.18,
+          "end": 72.46,
+          "word": " mesmo"
+        },
+        {
+          "start": 72.46,
+          "end": 73.04,
+          "word": " detalhe"
+        },
+        {
+          "start": 73.04,
+          "end": 73.14,
+          "word": " que"
+        },
+        {
+          "start": 73.14,
+          "end": 73.48,
+          "word": " permite"
+        },
+        {
+          "start": 73.48,
+          "end": 74.02,
+          "word": " grudar"
+        },
+        {
+          "start": 74.02,
+          "end": 74.54,
+          "word": " também"
+        },
+        {
+          "start": 74.54,
+          "end": 75.02,
+          "word": " ajuda"
+        },
+        {
+          "start": 75.02,
+          "end": 75.18,
+          "word": " a"
+        },
+        {
+          "start": 75.18,
+          "end": 75.74,
+          "word": " lagartixa"
+        },
+        {
+          "start": 75.74,
+          "end": 75.88,
+          "word": " a"
+        },
+        {
+          "start": 75.88,
+          "end": 76.2,
+          "word": " soltar"
+        },
+        {
+          "start": 76.2,
+          "end": 76.6,
+          "word": " cada"
+        },
+        {
+          "start": 76.6,
+          "end": 77.08,
+          "word": " passo"
+        },
+        {
+          "start": 77.08,
+          "end": 77.28,
+          "word": " com"
+        },
+        {
+          "start": 77.28,
+          "end": 77.7,
+          "word": " controle."
+        }
+      ]
+    }
+  ]
+}

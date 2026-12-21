@@ -1,0 +1,114 @@
+CONTEXTO PARA A PRÓXIMA IA — VÍDEOS DE CIÊNCIA E RECURSOS 3D
+Atualizado após a entrega e o envio do vídeo de raio e trovão ao GitHub.
+
+1. OBJETIVO DESTE ARQUIVO
+
+Este é um resumo de continuidade para uma IA que for trabalhar com o usuário. Não substitui as instruções mais recentes do usuário nem a inspeção dos arquivos atuais. O histórico contém várias tarefas terminadas: não retome uma delas nem modifique um vídeo pronto sem um novo pedido. Antes de agir, confira branch, git status, arquivos e instruções atuais. Pergunte se uma decisão importante não estiver clara.
+
+O usuário escreve em português brasileiro e gosta de acompanhar resultados visuais concretos. Seja transparente sobre o que realmente foi testado, especialmente se não foi possível assistir, ouvir ou testar em celular físico.
+
+2. ESTADO ATUAL E ÚLTIMA ENTREGA
+
+O trabalho mais recente foi um vídeo completo sobre por que vemos o raio antes de ouvir o trovão. O usuário disse que ficou bom e autorizou enviá-lo à pasta de vídeos no GitHub. Isso foi feito com sucesso.
+
+Arquivo no GitHub:
+https://github.com/davidmigueltr3-lang/Reposit-rio-da-IA/blob/arena/8fbcf989-reposit-rio-da-ia/videos-pedidos/completos/raio-e-trovao-completo-30fps-EM-REVISAO.mp4
+
+Caminho versionado local:
+videos-pedidos/completos/raio-e-trovao-completo-30fps-EM-REVISAO.mp4
+
+Cópia de produção local:
+projetos/raio-trovao/raio-trovao-completo-30fps-EM-REVISAO.mp4
+
+Dados verificados: vertical 1080 × 1920, H.264, 30 fps, 2.507 quadros, 83,5667 segundos, áudio AAC completo de aproximadamente 83,566 segundos, tamanho 25.270.956 bytes. O áudio da narração fornecida dura aproximadamente 83,566 segundos. A narração foi mantida inteira, com ajuste de volume e efeitos sintéticos de chuva/trovão em nível discreto. A medição final indicou cerca de −14,8 LUFS integrados e −1,4 dBTP de pico verdadeiro. O arquivo foi decodificado integralmente sem erro.
+
+A versão segue o texto cortado pelo usuário e termina com: “Se você ouvir um trovão, procure abrigo em uma construção fechada.” Não acrescentar automaticamente a parte antiga removida pelo usuário. A contagem de tempo entre clarão e trovão é aproximada e deve ser feita de local seguro. A casa no final representa uma construção fechada. Os recursos científicos, raios, ondas e movimentos são ilustrativos e não estão em escala física.
+
+Revisão e limitações que devem ser preservadas: foram inspecionadas imagens do vídeo completo em intervalos de 0,5 s e foi testada a reprodução do player no navegador. Isso não equivale a ouvir toda a mixagem, assistir ao vídeo inteiro em movimento ou testar em celular físico. O reconhecimento de fala e o alinhamento por palavra são automáticos; não foram auditados por audição e não se pode prometer precisão de ±80 ms. Alguns trechos ficaram visualmente repetitivos e há enquadramentos mais fechados nos diagramas. O arquivo ainda tem “EM-REVISAO” no nome. Apesar dessas ressalvas, o usuário o aprovou e pediu explicitamente seu envio. Não apresentar essas limitações como corrigidas sem testá-las.
+
+A página local para assistir ao vídeo usa a porta 8027:
+  node projetos/raio-trovao/servidor-video.mjs
+Abra a prévia disponibilizada pelo ambiente para a porta 8027. O servidor aceita Range e a página tem controles de vídeo e download. Um processo antigo pode ou não estar rodando; verifique antes de iniciar outro.
+
+O vídeo do passarinho foi aprovado anteriormente e não deve ser retrabalhado: o usuário disse explicitamente que usaria a versão existente e que os melhoramentos de ambiente deveriam ser gerais, não aplicados a ela. O arquivo do passarinho foi preservado:
+videos-pedidos/completos/passarinho-completo-30fps-EM-REVISAO.mp4
+Blob Git conferido: 9d2a07043c482f521e41a8ee08b3354e96fcdf1a.
+
+3. GIT, PUBLICAÇÃO E CUIDADO COM OS ARQUIVOS
+
+No momento da criação deste TXT:
+- Repositório: davidmigueltr3-lang/Reposit-rio-da-IA.
+- Branch de trabalho: arena/8fbcf989-reposit-rio-da-ia.
+- Commit enviado mais recente: d95cc7e, vídeo completo de raio e trovão.
+- Antes dele: 2455e01, áudio enviado pelo usuário; 53bde1e, vídeo do passarinho a 30 fps; 6debb2d, vídeo do tempo; 8ba6149, vídeo do túnel.
+- Pasta remota de entregas: https://github.com/davidmigueltr3-lang/Reposit-rio-da-IA/tree/arena/8fbcf989-reposit-rio-da-ia/videos-pedidos
+- A pasta videos-pedidos/completos/ contém buraco-negro.mp4 e os vídeos em revisão de panela de pressão, passarinho, tempo, túnel e raio/trovão.
+
+O workspace contém muitos arquivos e diretórios não rastreados, inclusive bibliotecas, dependências locais e projetos de produção. Não use git add indiscriminadamente e não suponha que tudo no workspace esteja no GitHub. O fato de os MP4 terem sido enviados não significa que seus códigos-fonte, modelos, áudios e dependências também tenham sido publicados. Antes de alterações remotas, faça fetch, confira o estado da branch e respeite as instruções atuais do ambiente. Não apague nem modifique trabalhos anteriores sem autorização.
+
+O usuário NÃO deu autorização geral para publicar ou enviar qualquer arquivo. Autorizações anteriores foram específicas para os vídeos então pedidos. Para futuros materiais, TXT, código ou envios ao GitHub/Drive, solicite autorização específica, salvo se o pedido atual já a conceder. Autorização para um serviço não implica autorização para outro. Não solicite nem registre senhas, tokens ou códigos de autenticação.
+
+4. PREFERÊNCIAS CRIATIVAS DO USUÁRIO
+
+- Prefere vídeos de ciência didáticos, vivos, com gancho visual forte no começo, imagens, animações 3D, sons e gráficos caprichados. A ação deve acompanhar o que é narrado: não depender somente de texto na tela.
+- Não gosta de cenas paradas, elementos pequenos, pouca variedade, legendas ausentes na parte inferior ou personagens que não fazem nada. Pediu cortes e ações perceptíveis, com atuação e expressões, sem perder clareza.
+- Quer reutilizar os modelos 3D desenvolvidos, inclusive pessoas adaptadas do Vetor Vivo, objetos, passarinho, postes, casas e recursos urbanos. Em tarefas específicas pediu “somente modelos 3D”; mantenha esse requisito quando for novamente explicitado ou permanecer aplicável.
+- Pediu modelos 3D cartunescos com contorno preto grosso; antes houve falhas de contorno em braços, pernas e cabeça e da corrente afastada do peito, depois corrigidas. Personagens devem ter função, ações e expressões, não ficar apenas apontando.
+- Quer iluminação, céu, grama, nuvens e objetos urbanos mais vivos como uma biblioteca geral, não como alteração automática do vídeo antigo do passarinho.
+- Preservar áudios e narrações finais fornecidos. Não gerar uma nova voz paga. Um arquivo ElevenLabs fornecido para “E se o Sol apagasse?” era narração, não música. Não cortar uma narração só para cumprir o limite genérico de duração.
+- Requisitos dependem do projeto: alguns pacotes e vídeos específicos exigiram testes de 10 segundos, outros foram autorizados diretamente completos. Não generalize uma autorização ou exceção de uma tarefa para todas as futuras.
+- O usuário pediu estudar profundamente o repositório Espaço em Código, lembrar o que foi aprendido e consultar as skills antes das etapas; autorizou instalar dependências quando necessário.
+
+5. REGRAS DE VÍDEO E CONFLITOS
+
+Fonte original no ambiente atual: /tmp/arena-coding-uploads/REGRAS_DE_VIDEO.md. Pode não existir em outro ambiente; confirme. A skill consultada fica em espaco-em-codigo-main/.claude/skills/video-espaco/SKILL.md. Também consultar MEMORIA_ESTUDO_ESPACO_EM_CODIGO.md e INVENTARIO_LEITURA_ESPACO.md, se disponíveis.
+
+Resumo das regras gerais de produção vertical:
+- 1080 × 1920, sem barras, cabeçalho ou rodapé; manter topo 13%, base 22% e 120 px à direita como áreas seguras para textos e rostos.
+- Objeto principal idealmente de 40% a 60% da altura; bordas sem cortes indesejados e enquadramento coerente.
+- Legendas em negrito, pelo menos 64 px em 1080p, de 3 a 6 palavras, no máximo duas linhas de 28 caracteres, situadas aproximadamente entre 60% e 68% da altura. Um texto por vez; realce de palavra idealmente sincronizado com a fala em ±80 ms.
+- Gancho nos dois primeiros segundos, planos tipicamente de 2 a 4 s, mudança visível em até 2,5 s, câmera suave e transições de 0,25–0,5 s; um herói visual e poucos elementos, com hierarquia. Faça o fenômeno acontecer visualmente em vez de usar um símbolo parado.
+- Áudio alvo em torno de −14 LUFS integrados, pico verdadeiro até −1 dBTP; voz cerca de 8–10 dB acima de eventual música. Usar efeitos e pausas adequadas sem encobrir a narração.
+- Verificação: inspecionar uma amostra a cada 0,5 s, inclusive começo e fim, áreas seguras e legibilidade em tamanho de celular, inteligibilidade sem som, volume e sincronização com a fala. A regra genérica reprova quatro quadros amostrados quase iguais; não diga que passou sem verificá-la. Informar honestamente o que não pôde ser conferido.
+- Citar fontes para valores científicos; distinguir estimativas e hipóteses de fatos. Exemplo: relógios precisam mostrar ritmos diferentes para explicar dilatação temporal; cena de resfriamento pede gelo, cidades apagando e atmosfera mudando.
+
+A regra geral original sugere 30–45 s e 24 fps, mas o usuário mais tarde pediu vídeos de aproximadamente 60–100 s mantendo a fala integral; em várias entregas específicas pediu 30 fps. A narração final fornecida e o pedido específico prevalecem sobre duração genérica. Para panela de pressão e túnel, os respectivos pacotes específicos pediam uma palavra por legenda, prevalecendo sobre a regra geral de 3–6 palavras. Não aplique essa exceção a outros projetos sem motivo. Quando regras ou instruções de momentos diferentes parecerem conflitantes, confira o pedido vigente e peça esclarecimento se necessário.
+
+6. ACERVO LOCAL DE CÓDIGO E MODELOS
+
+Grande parte dos caminhos abaixo estava não rastreada no último estado. Eles dependem do workspace atual; podem não vir de um clone limpo do GitHub.
+
+- espaco-em-codigo-main/: kit e material estudado. Ver licença e skills. A licença do kit exige o crédito/marca LABS nos vídeos exibidos a terceiros. Usar a agenda e o desenho oficiais de estudio/espaco/marca_agenda.js e a fonte estudio/espaco/fontes/Outfit.ttf; não adulterar a marca. Canal: https://www.youtube.com/channel/UC71-YIjjuj6TeVt_cRqQMGQ
+- projetos/pessoas-3d/pessoas.mjs: modelos estilizados adaptados do Vetor Vivo, com diferentes cabelos/roupas/pele, ações, expressões, relógio e corrente. contorno.mjs oferece o contorno cartunesco. Vetor Vivo tem licença MIT separada em projetos/pessoas-3d/vetor_vivo/LICENSE. São grupos articulados, não rig esquelético; poses de sentar/conversar e deslocamentos não devem ser confundidos com simulação ou lip sync.
+- projetos/passarinho-eletricidade/modelos.mjs: criarCasa, criarCasaUrbana, criarPassarinho, criarPoste, criarFio, criarArvore, criarEstruturaMetalica, criarMarcador. Passarinho tem várias ações; consultar LEIA-ME.md. Inclui também efeitos, narração, legendas, cena e render do vídeo anterior.
+- projetos/cidade-3d/ambiente.mjs: céu, grama instanciada, nuvens, rua, prédios, carros animados, banco, luminária, semáforo, árvore, lixeira, shader de luz e movimento. Demo na porta 8025. Shader é estilizado WebGL; não houve validação em WebGPU ou celular físico. Leia o LEIA-ME.md antes de reutilizar.
+- projetos/raio-trovao/efeitos-tempestade.mjs: nuvem, raio, ar aquecido, ondas, chuva, relógio, régua, abrigo e pulso de luz 3D procedurais; são ilustrações, não simulação física. Demo porta 8026. O abrigo de corte frontal é ilustração e não recomenda uma construção aberta.
+- projetos/raio-trovao/video.html e video-scene.mjs: cena do vídeo concluído, com window.__frame(t) e window.__pronto; legendas.mjs contém blocos e palavras estimados. narracao-original.mp3 é a voz fornecida. reconhecer.py, narracao-reconhecida.json e gerar-legendas.py documentam o alinhamento automático. render-video.mjs usa Chromium/Playwright e FFmpeg. FONTES-E-REVISAO.md documenta fontes e limites de QA.
+- Projetos anteriores: projetos/entrega-ia/, projetos/panela-pressao/, projetos/video-tunel/, projetos/percepcao-do-tempo/, projetos/buraco-negro-envio/ e demais diretórios de projetos. Examine os respectivos README, pacotes e instruções antes de reaproveitar; algumas revisões não foram completadas.
+- osi-salva-o-mundo4.html: jogo já corrigido em tarefa anterior; nenhuma modificação nova foi solicitada.
+
+7. DETALHES TÉCNICOS DO AMBIENTE EM QUE FOI FEITO
+
+Os caminhos são exemplos locais, não garantia de que existam em outra máquina. Raiz então usada: /home/user/Reposit-rio-da-IA. Dependências Three.js e playwright-core estavam em espaco-em-codigo-main/estudio/motor3d/node_modules/. Chromium headless de @sparticuz/chromium e FFmpeg/FFprobe estavam em espaco-em-codigo-main/estudio/ferramentas_locais/node_modules/.
+
+Para Chromium, quando disponíveis:
+  RUNTIME="$PWD/espaco-em-codigo-main/estudio/ferramentas_locais/node_modules/@sparticuz/chromium/runtime"
+  export CHROME_PATH="$RUNTIME/chromium"
+  export LD_LIBRARY_PATH="$RUNTIME/lib:$RUNTIME:$LD_LIBRARY_PATH"
+O ambiente anterior não tinha GPU acessível; foi usado SwiftShader. Renderização 3D de 2.507 quadros em 1080p levou muitos minutos. Não presuma aceleração por hardware. Use processo persistente próprio do ambiente para servidores/renders demorados, não uma chamada curta que os interrompa. Na prévia web, escute em 0.0.0.0, aceite o host de prévia e faça chamadas do navegador por caminhos relativos; localhost no browser do usuário não é o servidor remoto.
+
+FFmpeg instalado era antigo: algumas opções modernas de amix/adelay/apad não funcionavam. Mixes anteriores precisaram especificar formato e layout de canais. Confira execução real e dados do arquivo, em vez de assumir suporte ou sucesso. Os sons sintéticos foram decodificados, mas não foram ouvidos pelo agente: isso é diferente de aprovados por audição.
+
+8. FONTES IMPORTANTES
+
+- Raio/trovão: https://www.weather.gov/safety/lightning-science-thunder
+- Segurança em tempestades: https://www.weather.gov/safety/lightning-tips
+- Passarinho no fio: https://van.physics.illinois.edu/ask/listing/14603 e https://van.physics.illinois.edu/ask/listing/1341
+- Hipóteses sobre buracos negros primordiais: https://science.nasa.gov/universe/black-holes/types/
+- Visualização e forças de maré: https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/
+
+Confira fontes e especificações atuais ao assumir uma tarefa nova; não trate esses exemplos como licença para inventar números ou recomendações de segurança.
+
+9. COMO CONTINUAR
+
+A tarefa atual terminou: este TXT foi solicitado para transferir contexto. Não há render pendente conhecido e não há autorização para novos uploads. Aguarde a próxima solicitação. Para cada novo pedido: confira a branch e o estado real dos arquivos; leia a skill e as regras relevantes; use a narração, modelos e referências correspondentes; combine ações e legendas com o conteúdo; verifique tecnicamente e visualmente; informe limites de audição/sincronia/celular; e só publique mediante autorização adequada.
