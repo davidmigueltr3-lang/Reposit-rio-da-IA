@@ -3,7 +3,7 @@ previews/**/*.tmp.mp4
 previews/**/*-renderizando.tmp.mp4
 previews/**/*-video.tmp.mp4
 
-# MP4s legados em 540p; somente as entregas finais em previews/1080p/ vão ao repo
+# MP4s legados em 540p e temporários ficam fora do pacote; os masters finais ficam em ../../skills e ferramentas/
 previews/*.mp4
 previews/v2/
 previews/v3/
