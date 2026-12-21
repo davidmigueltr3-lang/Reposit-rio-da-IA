@@ -1,0 +1,95 @@
+{
+  "titulo": "Você cai num buraco negro",
+  "pergunta_mae": "Você cai num buraco negro. O que você vê nos últimos 30 segundos?",
+  "fontes": [
+    "Thorne, Kip. Black Holes and Time Warps (1994) — spaghettificação, horizonte de eventos, dilatação do tempo",
+    "Hawking, Stephen. Particle Creation by Black Holes (1975) — evaporação, 10^67 anos para buraco solar",
+    "Event Horizon Telescope Collaboration. First M87* Image (2019) — sombra do buraco negro, anel de fótons",
+    "Fermi Gamma-ray Burst Monitor catalog — detecção de flashes gamma de buracos primordiais",
+    "Kerr, Roy. Gravitational Field of a Spinning Mass (1963) — singularidade anelar em buracos girantes"
+  ],
+  "voz_guia": {
+    "mac": "Luciana",
+    "taxa": 190
+  },
+  "voz_final": {
+    "id": "Will - Slow, Confident and Distant",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "falas": [
+    {
+      "id": "A1",
+      "pausa": 0.25,
+      "pedacos": [
+        "Você cai num buraco negro|buraco,disco",
+        "O que você vê nos últimos 30 segundos?|arco_einstein"
+      ]
+    },
+    {
+      "id": "A1.2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Primeiro o céu encolhe|arco_einstein",
+        "A luz do universo inteiro comprime num anel fino|arco_einstein",
+        "acima da sua cabeça o arco de Einstein|arco_einstein",
+        "Estrelas milenares passam em segundos|estrelas_fundo",
+        "Você vê o futuro da galáxia num piscar|estrelas_fundo"
+      ]
+    },
+    {
+      "id": "A2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Seus pés puxam mais que sua cabeça|seta_mare",
+        "Diferença de gravidade dez milhões de g por metro|seta_mare",
+        "Você vira spaghettificação|corpo,cabeca,pes",
+        "esticado num fio de átomos antes de cruzar o horizonte|corpo"
+      ]
+    },
+    {
+      "id": "A3",
+      "pausa": 0.35,
+      "pedacos": [
+        "Mas pro universo lá fora você nunca cai|corpo",
+        "Sua imagem congela na borda vermelha e esticada|corpo",
+        "dimindo até sumir|corpo",
+        "O tempo parou pra você|universo",
+        "mas lá fora bilhões de anos passam|estrelas_fundo"
+      ]
+    },
+    {
+      "id": "A4",
+      "pausa": 0.3,
+      "pedacos": [
+        "E se o buraco gira você não cai no centro|singularidade_anel",
+        "Cai num anel a singularidade é um círculo não um ponto|singularidade_anel",
+        "Dentro dele espaço vira tempo|singularidade_anel",
+        "Você tem que ir pro futuro não tem como voltar|singularidade_anel"
+      ]
+    },
+    {
+      "id": "A5",
+      "pausa": 0.35,
+      "pedacos": [
+        "Hawking diz eles evaporam|buraco,disco",
+        "Radiação térmica rouba massa|buraco",
+        "Um buraco solar leva dez elevado a sessenta e sete anos|buraco",
+        "O universo acaba antes|buraco",
+        "Mas há um truque buracos primordiais do Big Bang|gamma_ray",
+        "massa de um asteróide|gamma_ray",
+        "Esses estão explodindo agora|gamma_ray",
+        "Gamma rays puros Fermi já viu flashes que batem|gamma_ray"
+      ]
+    },
+    {
+      "id": "A6",
+      "pausa": 0.2,
+      "pedacos": [
+        "Você não cai num buraco negro|buraco,disco,anel_fotons",
+        "O universo cai dentro dele|buraco",
+        "E a informação ninguém sabe onde fica|buraco",
+        "Isso quebra a física ainda|buraco"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "titulo": "Você cai num buraco negro",
+  "cauda": 2.0,
+  "estilo": "vivo",
+  "luz": { "de": "disco" },
+  "musica": { "fundo": false },
+  "objetos": {
+    "buraco": {
+      "tipo": "buraco",
+      "raio": 10.5
+    },
+    "disco": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 18,
+      "aponta": [0, 1, 0],
+      "esticar": 0.02,
+      "cor": "#ffcc66",
+      "opacidade": 0.8,
+      "mostrar": [["inicio", "fim"]]
+    },
+    "anel_fotons": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 15.2,
+      "aponta": [0, 1, 0],
+      "esticar": 0.015,
+      "cor": "#fff0cc",
+      "opacidade": 0.6,
+      "mostrar": [["inicio", "fim"]]
+    },
+    "universo": {
+      "tipo": "brilho",
+      "pos": [0, 0, -200],
+      "raio": 300,
+      "cor": "#ffffff",
+      "opacidade": 0.15
+    },
+    "arco_einstein": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 16,
+      "aponta": [0, 1, 0],
+      "esticar": 0.008,
+      "cor": "#88ccff",
+      "opacidade": 0.7,
+      "aparece": "A1.2:anel",
+      "entra": "cresce",
+      "mostrar": [["A1.2:anel", "fim"]]
+    },
+    "corpo": {
+      "tipo": "bola",
+      "pos": [0, 0, 25],
+      "raio": 0.5,
+      "cor": "#ffffff",
+      "movimentos": [
+        {
+          "de": "inicio",
+          "ate": "A2:spaghettificacao",
+          "para": [0, 0, 0],
+          "curva": "suave"
+        }
+      ]
+    },
+    "cabeca": {
+      "tipo": "bola",
+      "pos": [0, 0.8, 25],
+      "raio": 0.25,
+      "cor": "#ffeedd",
+      "movimentos": [
+        {
+          "de": "inicio",
+          "ate": "A2:spaghettificacao",
+          "para": [0, 50, 0],
+          "curva": "suave"
+        }
+      ]
+    },
+    "pes": {
+      "tipo": "bola",
+      "pos": [0, -0.8, 25],
+      "raio": 0.25,
+      "cor": "#ffeedd",
+      "movimentos": [
+        {
+          "de": "inicio",
+          "ate": "A2:spaghettificacao",
+          "para": [0, -50, 0],
+          "curva": "suave"
+        }
+      ]
+    },
+    "seta_mare": {
+      "tipo": "seta",
+      "de": "cabeca",
+      "para": "pes",
+      "largura": 0.15,
+      "cor": "#ff6666",
+      "desenha": ["A2:pes", "A2:spaghettificacao"],
+      "pos": [0, 0, 25],
+      "raio": 1
+    },
+    "singularidade_anel": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 0.5,
+      "aponta": [0, 1, 0],
+      "esticar": 0.2,
+      "cor": "#ffff00",
+      "opacidade": 0.9,
+      "aparece": "A4:anel",
+      "entra": "cresce"
+    },
+    "estrelas_fundo": {
+      "tipo": "brilho",
+      "pos": [0, 0, -500],
+      "raio": 800,
+      "cor": "#ffffff",
+      "opacidade": 0.3,
+      "movimentos": [
+        {
+          "de": "A1.2:futuro",
+          "ate": "A1.2.fim",
+          "para": [0, 0, -100],
+          "curva": "linear"
+        }
+      ]
+    },
+    "gamma_ray": {
+      "tipo": "brilho",
+      "pos": [0, 0, 0],
+      "raio": 50,
+      "cor": "#00ffff",
+      "opacidade": 0,
+      "mostrar": [["A5:explodindo", "A5:explodindo+1.5"]]
+    }
+  },
+  "planos": [
+    {
+      "de": "inicio",
+      "novo": "POV caindo: disco de acreção girando, horizonte se aproximando",
+      "heroi": "buraco",
+      "camera": {
+        "de": {
+          "alvo": "buraco",
+          "az": 0,
+          "el": -10,
+          "dist": 60,
+          "mm": 24
+        },
+        "para": {
+          "dist": 20,
+          "el": -5
+        },
+        "curva": "parte"
+      }
+    },
+    {
+      "de": "A1.2:anel",
+      "novo": "céu comprime no arco de Einstein — anel de luz no zênite",
+      "heroi": "arco_einstein",
+      "camera": {
+        "de": {
+          "alvo": "arco_einstein",
+          "az": 0,
+          "el": 85,
+          "dist": 30,
+          "mm": 18
+        },
+        "para": {
+          "el": 80,
+          "az": 15
+        },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "A1.2:futuro",
+      "novo": "galáxia envelhece rápido no anel (time-lapse extremo)",
+      "heroi": "estrelas_fundo",
+      "camera": {
+        "de": {
+          "alvo": "arco_einstein",
+          "az": 15,
+          "el": 80,
+          "dist": 30,
+          "mm": 18
+        },
+        "para": {
+          "az": 30
+        },
+        "curva": "linear"
+      }
+    },
+    {
+      "de": "A2:pes",
+      "novo": "seta de maré: pés puxados 10M g/m mais que cabeça",
+      "heroi": "seta_mare",
+      "camera": {
+        "de": {
+          "enquadrar": ["cabeca", "pes"],
+          "ocupa": 0.5,
+          "az": 90,
+          "el": 0,
+          "mm": 35
+        },
+        "para": {
+          "az": 80
+        },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "A2:spaghettificacao",
+      "novo": "corpo vira fio de átomos cruzando horizonte",
+      "heroi": "corpo",
+      "macro": true,
+      "camera": {
+        "de": {
+          "alvo": "corpo",
+          "az": 90,
+          "el": 0,
+          "dist": 10,
+          "mm": 50
+        },
+        "para": {
+          "dist": 2,
+          "az": 85
+        },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "A3:congelada",
+      "novo": "visão externa: silhueta congelada no horizonte, redshift extremo",
+      "heroi": "corpo",
+      "camera": {
+        "de": {
+          "alvo": "buraco",
+          "az": 45,
+          "el": 10,
+          "dist": 30,
+          "mm": 35
+        },
+        "para": {
+          "az": 40,
+          "dist": 25
+        },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "A3:bilhoes",
+      "novo": "universo envelhece: estrelas morrem, galáxia escurece",
+      "heroi": "estrelas_fundo",
+      "camera": {
+        "de": {
+          "alvo": "estrelas_fundo",
+          "az": 40,
+          "el": 10,
+          "dist": 25,
+          "mm": 24
+        },
+        "para": {
+          "az": 20
+        },
+        "curva": "linear"
+      }
+    },
+    {
+      "de": "A4:anel",
+      "novo": "singularidade é um anel, não ponto — câmera espiralando",
+      "heroi": "singularidade_anel",
+      "camera": {
+        "de": {
+          "alvo": "singularidade_anel",
+          "az": 0,
+          "el": 10,
+          "dist": 15,
+          "mm": 28
+        },
+        "para": {
+          "az": 360,
+          "dist": 3,
+          "el": 0
+        },
+        "curva": "suave"
+      }
+    },
+    {
+      "de": "A4:espaco_tempo",
+      "novo": "dentro do anel: setas de tempo apontando radialmente (não volta)",
+      "heroi": "singularidade_anel",
+      "camera": {
+        "de": {
+          "alvo": "singularidade_anel",
+          "az": 360,
+          "el": 0,
+          "dist": 3,
+          "mm": 28
+        },
+        "para": {
+          "dist": 1.5,
+          "el": -20
+        },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "A5:evaporacao",
+      "novo": "buraco encolhe devagar — partículas de Hawking saindo",
+      "heroi": "buraco",
+      "camera": {
+        "de": {
+          "enquadrar": ["buraco", "disco"],
+          "ocupa": 0.4,
+          "az": 30,
+          "el": 15,
+          "mm": 35
+        },
+        "para": {
+          "az": 20,
+          "el": 10
+        },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "A5:primordiais",
+      "novo": "pequeno buraco primordial brilha e explode em gamma rays",
+      "heroi": "gamma_ray",
+      "camera": {
+        "de": {
+          "alvo": "gamma_ray",
+          "az": 0,
+          "el": 0,
+          "dist": 80,
+          "mm": 50
+        },
+        "para": {
+          "dist": 30
+        },
+        "curva": "parte"
+      }
+    },
+    {
+      "de": "A5:explodindo",
+      "novo": "flash gamma detectado — mapa do céu Fermi",
+      "heroi": "gamma_ray",
+      "camera": {
+        "de": {
+          "alvo": "gamma_ray",
+          "az": 0,
+          "el": 0,
+          "dist": 30,
+          "mm": 35
+        },
+        "para": {
+          "az": 180
+        },
+        "curva": "linear"
+      }
+    },
+    {
+      "de": "A6:informacao",
+      "novo": "zoom out: galáxias caindo no buraco; interrogação no horizonte",
+      "heroi": "buraco",
+      "camera": {
+        "de": {
+          "enquadrar": ["buraco", "disco", "anel_fotons"],
+          "ocupa": 0.6,
+          "az": 20,
+          "el": 10,
+          "mm": 24
+        },
+        "para": {
+          "dist": 200,
+          "az": 10,
+          "el": 5,
+          "ocupa": 0.2
+        },
+        "curva": "suave"
+      }
+    }
+  ],
+  "eventos": [
+    {
+      "tipo": "onda",
+      "em": "A1.2:anel",
+      "alvo": "arco_einstein",
+      "raio0": 16,
+      "raio": 18,
+      "dur": 2.0,
+      "cor": "#88ccff",
+      "nome": "lensing"
+    },
+    {
+      "tipo": "clarao",
+      "em": "A2:spaghettificacao",
+      "alvo": "corpo",
+      "forca": 0.3,
+      "cor": "azul",
+      "dur": 0.5
+    },
+    {
+      "tipo": "tremor",
+      "em": "A2:spaghettificacao",
+      "forca": 0.15,
+      "dur": 1.0
+    },
+    {
+      "tipo": "pulso",
+      "nome": "tempo_para",
+      "em": "A3:congelada",
+      "ate": "A3:bilhoes",
+      "de": "corpo",
+      "para": "universo",
+      "cor": "#ffcc00",
+      "tamanho": 0.5
+    },
+    {
+      "tipo": "explosao",
+      "em": "A5:explodindo",
+      "alvo": "gamma_ray",
+      "raio": 60,
+      "cor": "azul",
+      "dur": 1.5,
+      "clarao": 0.8,
+      "tremor": 0.2,
+      "som": true
+    },
+    {
+      "tipo": "som",
+      "em": "inicio",
+      "nota": "grave"
+    },
+    {
+      "tipo": "som",
+      "em": "A1.2:anel",
+      "nota": "plim"
+    },
+    {
+      "tipo": "som",
+      "em": "A2:spaghettificacao",
+      "nota": "impacto"
+    },
+    {
+      "tipo": "som",
+      "em": "A3:congelada",
+      "nota": "grave"
+    },
+    {
+      "tipo": "som",
+      "em": "A4:anel",
+      "nota": "plim"
+    },
+    {
+      "tipo": "som",
+      "em": "A5:explodindo",
+      "nota": "impacto"
+    },
+    {
+      "tipo": "som",
+      "em": "A6:informacao",
+      "nota": "plim"
+    }
+  ]
+}

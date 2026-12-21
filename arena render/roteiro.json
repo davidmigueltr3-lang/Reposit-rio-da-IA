@@ -1,0 +1,158 @@
+{
+ "titulo": "E se você caísse em um buraco negro?",
+ "pergunta_mae": "E se você caísse em um buraco negro agora?",
+ "fontes": [
+  "Buracos negros: região onde a gravidade impede até a luz de escapar. Horizonte de eventos = borda (Schwarzschild 1916).",
+  "Raio de Schwarzschild: ~3 km por massa solar. Buraco de 10 sóis = 30 km. Supermassivo (Sgr A*, 4 mi sóis) = ~12 mi km.",
+  "Dilatação do tempo: perto do horizonte, seu tempo passa devagar; o universo lá fora acelera. Voltar = viagem pro futuro sem volta.",
+  "Espaguetificação: diferença de puxão entre pés e cabeça. Em buracos estelares, acontece FORA do horizonte. Em supermassivos, só DENTRO.",
+  "Singularidade: densidade infinita onde a relatividade quebra. Buracos reais giram (Kerr) -> anel singular + ergosphere (arrasta espaço).",
+  "Radiação de Hawking: pares quânticos no horizonte. Um cai, outro escapa = buraco evapora. Tempo: 10^67 anos (solar) a 10^100 (supermassivo)."
+ ],
+ "voz_guia": {
+  "mac": "Will - Slow, Confident and Distant",
+  "taxa": 180
+ },
+ "falas": [
+  {
+   "id": "A1",
+   "pausa": 0.3,
+   "pedacos": [
+    "E se você caísse|buraco,camera",
+    "num *buraco negro* agora?|buraco"
+   ]
+  },
+  {
+   "id": "A2",
+   "pausa": 0.3,
+   "pedacos": [
+    "O espaço não é palco fixo.|buraco,disco",
+    "Massa *dobra* o espaço.|buraco",
+    "Buraco negro *quebra* o palco.|horizonte"
+   ]
+  },
+  {
+   "id": "A3",
+   "pausa": 0.3,
+   "pedacos": [
+    "A borda se chama|horizonte",
+    "*horizonte de eventos*.|horizonte",
+    "Quem entra, *nunca mais sai*.|horizonte"
+   ]
+  },
+  {
+   "id": "B1",
+   "pausa": 0.4,
+   "pedacos": [
+    "Você se aproxima.|buraco,disco",
+    "A luz do universo|foton",
+    "curva *em volta* de você.|foton"
+   ]
+  },
+  {
+   "id": "B2",
+   "pausa": 0.4,
+   "pedacos": [
+    "Na *esfera de fótons*,|foton",
+    "a luz faz *volta completa*.|foton",
+    "Olhe pra frente:|foton",
+    "você vê a *própria nuca*.|foton"
+   ]
+  },
+  {
+   "id": "B3",
+   "pausa": 0.4,
+   "pedacos": [
+    "Mas o *tempo* também dobra.|buraco",
+    "Perto do horizonte,|buraco",
+    "seu relógio *quase para*.|buraco"
+   ]
+  },
+  {
+   "id": "C1",
+   "pausa": 0.5,
+   "pedacos": [
+    "Lá fora, o universo|universo",
+    "corre *milhões de vezes* mais rápido.|universo",
+    "Se você der a volta...|buraco",
+    "todo mundo que você ama|buraco",
+    "já *morreu há eras*.|buraco"
+   ]
+  },
+  {
+   "id": "C2",
+   "pausa": 0.4,
+   "pedacos": [
+    "Mas antes de cruzar a porta,|horizonte",
+    "seus pés sentem|setaPe",
+    "puxão *muito mais forte*|setaPe",
+    "que sua cabeça.|setaCa"
+   ]
+  },
+  {
+   "id": "C3",
+   "pausa": 0.4,
+   "pedacos": [
+    "Você vira *espaguete* humano.|setaPe,setaCa",
+    "Em buracos *pequenos*...|buraco",
+    "acontece *fora* da porta.|horizonte"
+   ]
+  },
+  {
+   "id": "D1",
+   "pausa": 0.4,
+   "pedacos": [
+    "Em *supermassivos*...|buraco",
+    "você cruza *inteiro*.|horizonte",
+    "Dentro, *toda* direção|buraco",
+    "leva pro *centro*.|singularidade"
+   ]
+  },
+  {
+   "id": "D2",
+   "pausa": 0.4,
+   "pedacos": [
+    "No centro, a *singularidade*:|singularidade",
+    "densidade *infinita*,|singularidade",
+    "a física *quebra*.|singularidade"
+   ]
+  },
+  {
+   "id": "E1",
+   "pausa": 0.4,
+   "pedacos": [
+    "Buracos *reais* giram.|buraco,ergosfera",
+    "A rotação *arrasta o espaço*.|ergosfera",
+    "Na *ergosfera*,|ergosfera",
+    "parar é *impossível*.|ergosfera"
+   ]
+  },
+  {
+   "id": "E2",
+   "pausa": 0.4,
+   "pedacos": [
+    "E no fim,|buraco",
+    "a radiação de *Hawking*|pulsoHawking",
+    "faz o buraco *sumir*.|pulsoHawking"
+   ]
+  },
+  {
+   "id": "E3",
+   "pausa": 0.4,
+   "pedacos": [
+    "Um buraco solar:|buraco",
+    "10 elevado a 67 *anos*.|buraco",
+    "Os gigantes:|buraco",
+    "10 elevado a 100.|buraco"
+   ]
+  },
+  {
+   "id": "Q1",
+   "pausa": 0.2,
+   "pedacos": [
+    "E você,|buraco",
+    "teria coragem de *pular*?|buraco"
+   ]
+  }
+ ]
+}

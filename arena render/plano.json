@@ -1,0 +1,335 @@
+{
+  "titulo": "E se você caísse em um buraco negro?",
+  "estilo": "vivo",
+  "cauda": 1.7,
+  "luz": { "de": "solLuz" },
+  "objetos": {
+    "buraco": {
+      "tipo": "buraco",
+      "raio": 1.0,
+      "pos": [0, 0, 0],
+      "halo": 0.6,
+      "marcador": true,
+      "rotacao": 0.02
+    },
+    "solLuz": {
+      "corpo": "estrelaG",
+      "pos": [-80, 10, -20],
+      "raio": 12,
+      "halo": 5,
+      "mostrar": [["inicio", "fim"]],
+      "fundo": true
+    },
+    "disco": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 2.5,
+      "espessura": 0.3,
+      "cor": "#FFCC00",
+      "rotacao": 0.08,
+      "aparece": "A2",
+      "entra": "direto"
+    },
+    "horizonte": {
+      "tipo": "brilho",
+      "em": "buraco",
+      "raio": 1.05,
+      "cor": "#000000",
+      "opacidade": 1.0,
+      "entra": "suave",
+      "mostrar": [["inicio", "fim"]],
+      "fundo": true
+    },
+    "foton": {
+      "tipo": "linha",
+      "de": [-3, 0, 5],
+      "para": [3, 0, 5],
+      "cor": "#FFFFFF",
+      "largura": 0.04,
+      "opacidade": 0.7,
+      "desenha": ["B1", "B2.fim"],
+      "mostrar": [["B1", "B2.fim"]],
+      "fundo": true
+    },
+    "fotonOrbita": {
+      "tipo": "orbita",
+      "em": "buraco",
+      "raio": 1.5,
+      "inclinacao": 0,
+      "tracejada": true,
+      "cor": "#FFFFFF",
+      "largura": 0.03,
+      "opacidade": 0.5,
+      "aparece": "B1",
+      "mostrar": [["B1", "B2.fim"]],
+      "fundo": true
+    },
+    "setaPe": {
+      "tipo": "seta",
+      "de": [0, -0.3, 1.2],
+      "para": [0, -0.8, 1.2],
+      "largura": 0.08,
+      "cor": "#FF4444",
+      "desenha": ["C2", "C2+0.8"],
+      "mostrar": [["C2", "C3.fim"]]
+    },
+    "setaCa": {
+      "tipo": "seta",
+      "de": [0, 0.3, 1.2],
+      "para": [0, 0.6, 1.2],
+      "largura": 0.05,
+      "cor": "#FF8844",
+      "desenha": ["C2.2", "C2.2+0.8"],
+      "mostrar": [["C2.2", "C3.fim"]]
+    },
+    "singularidade": {
+      "tipo": "brilho",
+      "em": "buraco",
+      "raio": 0.15,
+      "cor": "#FFFFFF",
+      "opacidade": 1.0,
+      "entra": "cresce",
+      "mostrar": [["D2", "fim"]],
+      "fundo": true
+    },
+    "ergosfera": {
+      "tipo": "casca",
+      "em": "buraco",
+      "raio": 1.8,
+      "esticar": 0.7,
+      "aponta": [0, 1, 0],
+      "cor": "#8844FF",
+      "opacidade": 0.15,
+      "aparece": "E1",
+      "entra": "suave",
+      "mostrar": [["E1", "E1.fim"]]
+    },
+    "pulsoHawking": {
+      "tipo": "brilho",
+      "em": "buraco",
+      "raio": 0.5,
+      "cor": "#00FFFF",
+      "opacidade": 0.8,
+      "entra": "cresce",
+      "sai": "direto",
+      "mostrar": [["E2", "E3.fim"]],
+      "fundo": true
+    },
+    "universo": {
+      "tipo": "brilho",
+      "pos": [0, 0, -30],
+      "raio": 5,
+      "cor": "#FFFFFF",
+      "opacidade": 0.3,
+      "mostrar": [["C1", "C1.fim"]],
+      "fundo": true
+    },
+    "camera": {
+      "tipo": "brilho",
+      "pos": [0, 0, 4],
+      "raio": 0.15,
+      "cor": "#FFFFFF",
+      "opacidade": 0.8,
+      "mostrar": [["A1", "A1.fim"]],
+      "fundo": true
+    }
+  },
+  "planos": [
+    {
+      "de": "inicio",
+      "novo": "buraco negro no centro, disco dourado, horizonte escuro",
+      "heroi": "buraco",
+      "longo": true,
+      "continuo": false,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "disco"], "ocupa": 0.55, "az": 0, "el": 10, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "disco"], "ocupa": 0.5, "az": 5, "el": 8, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "suave"
+      }
+    },
+    {
+      "de": "A2",
+      "novo": "câmera desce: espaço curvado ao redor do buraco",
+      "heroi": "buraco",
+      "longo": true,
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "disco"], "ocupa": 0.5, "az": 5, "el": 8, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco"], "ocupa": 0.45, "az": 15, "el": 15, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "A3",
+      "novo": "close no horizonte: a porta sem volta",
+      "heroi": "horizonte",
+      "macro": true,
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco"], "ocupa": 0.45, "az": 15, "el": 15, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["horizonte"], "ocupa": 0.4, "az": 10, "el": 12, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "B1",
+      "novo": "luz do universo curva em volta (esfera de fótons aparece)",
+      "heroi": "buraco",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["horizonte"], "ocupa": 0.4, "az": 10, "el": 12, "mm": 35, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "fotonOrbita"], "ocupa": 0.55, "az": 20, "el": 20, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "parte"
+      }
+    },
+    {
+      "de": "B2",
+      "novo": "na esfera de fótons: luz orbita, você vê a própria nuca",
+      "heroi": "fotonOrbita",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "fotonOrbita"], "ocupa": 0.55, "az": 20, "el": 20, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["fotonOrbita"], "ocupa": 0.5, "az": 30, "el": 25, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "B3",
+      "novo": "o tempo dobra: relógio seu quase para",
+      "heroi": "buraco",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["fotonOrbita"], "ocupa": 0.5, "az": 30, "el": 25, "mm": 35, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco"], "ocupa": 0.45, "az": 40, "el": 30, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "C1",
+      "novo": "universo lá fora acelera milhões de vezes",
+      "heroi": "universo",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco"], "ocupa": 0.45, "az": 40, "el": 30, "mm": 35, "roll": 90, "so_altura": true },
+        "para": { "pos": [0, 5, 15], "alvo": [0, 0, 0], "mm": 24 },
+        "curva": "parte"
+      }
+    },
+    {
+      "de": "C2",
+      "novo": "setas mostram puxão diferente: pés vs cabeça (espaguetificação)",
+      "heroi": "setaPe",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "pos": [0, 5, 15], "alvo": [0, 0, 0], "mm": 24 },
+        "para": { "enquadrar": ["setaPe", "setaCa", "horizonte"], "ocupa": 0.55, "az": -20, "el": 10, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "C3",
+      "novo": "buracos pequenos: espaguete fora. Supermassivos: cruza inteiro",
+      "heroi": "buraco",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["setaPe", "setaCa", "horizonte"], "ocupa": 0.55, "az": -20, "el": 10, "mm": 35, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "horizonte"], "ocupa": 0.5, "az": -10, "el": 5, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "D1",
+      "novo": "dentro: toda direção leva pro centro (singularidade)",
+      "heroi": "singularidade",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "horizonte"], "ocupa": 0.5, "az": -10, "el": 5, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["singularidade"], "ocupa": 0.3, "az": 0, "el": 0, "mm": 85, "roll": 90, "so_altura": true },
+        "curva": "chega"
+      }
+    },
+    {
+      "de": "D2",
+      "novo": "singularidade: densidade infinita, física quebra",
+      "heroi": "singularidade",
+      "macro": true,
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["singularidade"], "ocupa": 0.3, "az": 0, "el": 0, "mm": 85, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["singularidade"], "ocupa": 0.25, "az": 15, "el": 5, "mm": 85, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "E1",
+      "novo": "buracos reais giram: ergosfera arrasta espaço",
+      "heroi": "ergosfera",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["singularidade"], "ocupa": 0.25, "az": 15, "el": 5, "mm": 85, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "ergosfera", "disco"], "ocupa": 0.6, "az": 0, "el": 15, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "parte"
+      }
+    },
+    {
+      "de": "E2",
+      "novo": "radiação de Hawking: pulsos quânticos fazem buraco evaporar",
+      "heroi": "pulsoHawking",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "ergosfera", "disco"], "ocupa": 0.6, "az": 0, "el": 15, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "pulsoHawking"], "ocupa": 0.5, "az": 10, "el": 10, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "E3",
+      "novo": "tempos absurdos: 10^67 a 10^100 anos",
+      "heroi": "buraco",
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "pulsoHawking"], "ocupa": 0.5, "az": 10, "el": 10, "mm": 35, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco", "disco"], "ocupa": 0.55, "az": 20, "el": 12, "mm": 24, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    },
+    {
+      "de": "Q1",
+      "novo": "câmera continua chegando no buraco (não acaba)",
+      "heroi": "buraco",
+      "longo": true,
+      "continuo": true,
+      "compo": { "x": 0.46, "y": 0.30 },
+      "camera": {
+        "de": { "enquadrar": ["buraco", "disco"], "ocupa": 0.55, "az": 20, "el": 12, "mm": 24, "roll": 90, "so_altura": true },
+        "para": { "enquadrar": ["buraco"], "ocupa": 0.4, "az": 30, "el": 15, "mm": 35, "roll": 90, "so_altura": true },
+        "curva": "meio"
+      }
+    }
+  ],
+  "eventos": [
+    { "tipo": "clarao", "em": "A3", "alvo": "horizonte", "forca": 0.3, "dur": 0.4, "cor": "azul" },
+    { "tipo": "onda", "em": "B1", "alvo": "buraco", "raio0": 1.2, "raio": 3, "dur": 1.0, "cor": "#FFFFFF" },
+    { "tipo": "som", "em": "A1", "nota": "plim" },
+    { "tipo": "som", "em": "B2", "nota": "suspenso" },
+    { "tipo": "som", "em": "C1", "nota": "grave" },
+    { "tipo": "som", "em": "C2", "nota": "impacto" },
+    { "tipo": "som", "em": "D2", "nota": "grave" },
+    { "tipo": "som", "em": "E2", "nota": "plim" },
+    { "tipo": "som", "em": "Q1", "nota": "plim" }
+  ]
+}
