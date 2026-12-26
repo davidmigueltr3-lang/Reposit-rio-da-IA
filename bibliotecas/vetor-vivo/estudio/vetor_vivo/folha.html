@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Folha de ativos · vetor vivo</title>
+<style>html,body{margin:0;background:#07061c}canvas{display:block;width:100%}</style>
+<script type="importmap">{"imports":{"three":"/motor3d/node_modules/three/build/three.module.js","three/addons/":"/motor3d/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+const q = new URLSearchParams(location.search);
+try {
+  // humor (?humor=): troca a paleta ANTES de carregar a folha e os ativos (alguns fixam cores no topo do módulo)
+  if (q.get('humor')) { const { aplicarHumor } = await import('./kit/humor.js'); aplicarHumor(q.get('humor')); }
+  const { montarFolha } = await import('./folha.js');
+  const { canvas, relatorio } = await montarFolha(document.getElementById('c'), q.get('familia') || '_exemplo', { largura: Number(q.get('w') || 1680), celula: Number(q.get('c') || 280), itens: q.get('item') ? q.get('item').split(',') : null, camadas: q.get('camadas') ? q.get('camadas').split(',') : null, fundo: q.get('fundo') || null, uma: q.get('uma') === '1', encaixe: q.get('encaixe') === '1', silhueta: q.get('silhueta') === '1' });
+  window.__png = canvas.toDataURL('image/png');
+  window.__relatorio = relatorio;
+  window.__pronto = true;
+} catch (e) {
+  window.__erro = String((e && e.stack) || e);
+}
+</script>
+</body>
+</html>

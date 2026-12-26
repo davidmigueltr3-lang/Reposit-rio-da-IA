@@ -1,0 +1,64 @@
+// Família `espaco` (v2): ANIMAÇÃO DE ESPAÇO do estilo "vetor vivo". Tudo é código (Three.js), sem imagem. Original: sem marca, agência, bandeira,
+// insígnia nem personagem de terceiros. Arquivos: espaco.js (catálogo e este cabeçalho), espaco_base.js (esfera, sombras exatas, fitas, céu, halo,
+// órbita, câmera em loop), espaco_astros.js (planetas, Lua, estrela, planetas pequenos), espaco_cenas.js (estrelas, asteroides, cometa, galáxia,
+// buraco negro, nebulosa, sistema solar), espaco_naves.js (foguete, nave), espaco_orbita.js (estação, satélite), espaco_astronauta.js.
+//
+// ESCALA. Corpos celestes e cenas: livre (planeta de raio ~1,5; tamanhos relativos comprimidos). Foguete, nave, estação, satélite e astronauta:
+// 1 unidade = 1 metro (foguete ~29, estação 44, astronauta ~1,85; o cubesat é desenhado ~2x maior que o real, estilizado). O astronauta andando
+// tem a origem nos pés; o resto, no centro. Luz de cima, à esquerda, nos corpos redondos.
+//
+// COMO SE ANIMA (válido para todos). animar(t) é pura e todo item é um LOOP FECHADO de periodo P (16 s planetas, 24 s galáxia/asteroides/nebulosa,
+// 48 s sistema solar, 12 s estrela/nave/astronauta/buraco, 14 s foguete e cometa): só há senos de ciclo inteiro por P, ciclo() e giros em voltas
+// inteiras. Nada é linear: giros têm leve variação de velocidade (fecha em 0 e 1), pulsos usam ease, cadeias atrasam (ação sobreposta). A câmera
+// nunca para (camLoop: deriva em x e y, zoom e roll mínimo) e cada camada tem profundidade d (fundo mais lento e com bruma, primeiro plano mais rápido).
+//  Corpos (rochoso, gasoso, oceano, Lua, Sol): camadas = bokeh e estrelas (d fundo) > neblina colorida > halo em anéis (cada anel atrasa o de dentro) >
+//   órbita tracejada que desfila > corpo recortado [superfície presa à esfera que gira (lon/lat reais, pivô = eixo inclinado), camadas fixas de grão,
+//   crescente de sombra, luz de borda, especular] > luas em órbita (z troca atrás/na frente) > brilhos de 4 pontas que pulsam. Faixas do gigante deslizam
+//   em fases e sentidos diferentes; nuvens do oceano deslizam 2x mais depressa que o chão (duas cópias fecham o loop); a Lua só libra sob um terminador fixo;
+//   o Sol tem 2 jogos de raios em sentidos contrários (1 passo por loop), plumas e arcos de plasma que pulsam em sequência e faíscas.
+//  Cenas (estrelas, asteroides, cometa, galáxia, buraco negro, nebulosa, sistema solar): 3 a 7 camadas com paralaxe (cenaEmCamadas), cada uma com o
+//   próprio movimento. Asteroides: giro em voltas inteiras e deriva que volta do outro lado. Cometa: caudas e fios se ondulam em atraso, partículas
+//   escorrem, núcleo gira. Galáxia: 3 grupos em velocidades diferentes (giro diferencial: núcleo 3x mais rápido que os braços). Buraco: riscos de matéria
+//   com v ~ r^-1,5, estrela orbitante, jatos com listras que sobem. Sistema solar: Kepler (equação resolvida) com voltas inteiras por loop.
+//  Foguete: camadas céu > nuvens longe > nuvens perto > rampa e foguete > primeiro plano; pivô do braço da torre; sobe com aceleração (parábola), a câmera
+//   acompanha e volta; fumaça cresce e some; a chama pulsa em 3 frequências. Nave: asas (pivôs) e prato atrasam o casco, chamas e luzes piscam com brilho,
+//   faixas de estrelas passam em 4 velocidades. Estação e satélite: painéis (pivô no próprio eixo) seguem o sol em cadeia, roda gira, prato balança, luzes
+//   pulsam. Astronauta: ombro > cotovelo > mão atrasam, cabeça segue o tronco, piscada e boca por troca de peças, cabo em cadeia de 7 segmentos.
+//
+// O QUE É FIEL (conferido): ordem dos planetas (Mercúrio a Netuno) e tamanhos relativos em ordem; órbitas elípticas com a estrela num FOCO e a equação de
+// Kepler (mais rápido perto da estrela; voltas por loop proporcionais a a^-1,5 arredondadas); anéis finos e planos no equador, metade de trás atrás e da frente
+// na frente, faixas curvando como esfera vista de cima; Urano com anéis em pé; fases da Lua pela fórmula do terminador (crescente à direita no hemisfério norte)
+// e mesma face sempre; caudas do cometa para longe do Sol (íons retas e azuis, poeira curva e amarela; coma verde do carbono, como nos cometas reais);
+// disco de acreção com v ~ r^-1,5 e metade de trás atrás do buraco com luz entortada; painéis solares que seguem o sol; espiral logarítmica.
+// O QUE É ESTILIZADO: cores, texturas, crateras e continentes (nenhum mapa real), excentricidade exagerada, distâncias comprimidas, Júpiter e Saturno-like
+// nos "internos/externos" sem escala, espinhos do Sol, galáxia de braços rígidos, buraco negro sem a deformação completa, nebulosas e nuvens em blobs, o
+// cubesat grande, foguete/nave/estação/satélite/astronauta genéricos.
+import { planetaRochoso, planetaGasosoAneis, planetaOceano, luaFases, estrelaSol } from './espaco_astros.js';
+import { campoEstrelas, campoAsteroides, cometa, galaxiaEspiral, buracoNegro, nebulosa, sistemaSolarOrbitas } from './espaco_cenas.js';
+import { foguete, naveExploradora } from './espaco_naves.js';
+import { estacaoEspacial, satelite } from './espaco_orbita.js';
+import { astronauta } from './espaco_astronauta.js';
+
+export const familia = {
+  id: 'espaco',
+  nome: 'Espaço',
+  itens: {
+    'campo-de-estrelas': { descricao: 'Céu em 6 camadas com paralaxe (nebulosas, Via Láctea, estrelas, um corpo distante, brilhantes e bokeh), estrelas cadentes e câmera em deriva. Variantes: fria (Saturno), quente (Marte), mista (Terra).', criar: campoEstrelas, variantes: [{ tom: 'frio', semente: 1 }, { tom: 'quente', semente: 2 }, { tom: 'misto', semente: 3 }], quadros: [0, 4, 8, 12], celula: [640, 400], enquadrar: [-7, -4.4, 7, 4.4] },
+    'planeta-rochoso': { descricao: 'Planeta rochoso recortado com mares, serras, crateras em 3 escalas, raiadas e luas que giram em órbita tracejada. Variantes: cinza (tipo Mercúrio), ferrugem com calota (tipo Marte), violeta com rachaduras de lava (original).', criar: planetaRochoso, variantes: [{ tipo: 'cinza', semente: 3 }, { tipo: 'ferrugem', semente: 5 }, { tipo: 'violeta', semente: 7 }], quadros: [0, 4, 8, 12], celula: [512, 512], enquadrar: [-3.3, -3.3, 3.3, 3.3] },
+    'planeta-gasoso-aneis': { descricao: 'Gigante gasoso com faixas ondulantes em 3 tons, redemoinhos, grande tempestade, sombra do anel no globo, anéis em faixas (atrás em cima, na frente embaixo) e 3 luas em órbita. Variantes: creme, gelo, magenta.', criar: planetaGasosoAneis, variantes: [{ tipo: 'creme', semente: 2 }, { tipo: 'gelo', semente: 4 }, { tipo: 'magenta', semente: 6 }], quadros: [0, 4.5, 9, 13.5], celula: [512, 512], enquadrar: [-3.7, -3.7, 3.7, 3.7] },
+    'planeta-oceano': { descricao: 'Planeta original: continentes com água rasa, terra e planalto, rios, nuvens em blobs de 3 tons que deslizam mais depressa que o chão, aurora, reflexo do sol e uma lua. Variantes: azul, alienígena, arquipélago com gelo nos polos.', criar: planetaOceano, variantes: [{ tipo: 'azul', semente: 1 }, { tipo: 'alien', semente: 4 }, { tipo: 'arquipelago', semente: 8 }], quadros: [0, 5, 10, 15], celula: [512, 512], enquadrar: [-3.3, -3.3, 3.3, 3.3] },
+    'lua-fases': { descricao: 'Lua com mares, crateras em 3 escalas, raiada e libração; as 8 variantes são as fases: nova, crescente, quarto crescente, gibosa crescente, cheia, gibosa minguante, quarto minguante, minguante.', criar: luaFases, variantes: [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875].map((fase) => ({ fase })), quadros: [0, 8], celula: [512, 512], enquadrar: [-3.3, -3.3, 3.3, 3.3] },
+    'estrela-sol': { descricao: 'Estrela com disco de convecção, manchas, raios em dois jogos que giram ao contrário, arcos de plasma, faíscas, corona em halo que respira. Variantes: amarela, gigante vermelha com plumas, azul de raios longos.', criar: estrelaSol, variantes: [{ tipo: 'amarela', semente: 1 }, { tipo: 'vermelha', semente: 2 }, { tipo: 'azul', semente: 3 }], quadros: [0, 3, 6, 9], celula: [512, 512], enquadrar: [-4, -4, 4, 4] },
+    'cometa': { descricao: 'Núcleo rochoso, coma em blobs, cauda de íons reta com fios e cauda de poeira curva (para longe do Sol, à direita), partículas, Sol distante com reflexos de lente e paralaxe. Variantes: gelo, poeira, verde.', criar: cometa, variantes: [{ tipo: 'gelo', semente: 1 }, { tipo: 'poeira', semente: 2 }, { tipo: 'verde', semente: 3 }], quadros: [0, 3.5, 7, 10.5], celula: [640, 360], enquadrar: [-7.6, -4.3, 7.6, 4.3] },
+    'campo-de-asteroides': { descricao: 'Rochas recortadas em 4 profundidades com paralaxe (longe com bruma, meio, ação, primeiro plano), poeira, planeta gigante ao fundo e brilhos. Variantes: cinza, ferrugem, gelo.', criar: campoAsteroides, variantes: [{ tipo: 'cinza', semente: 1 }, { tipo: 'ferrugem', semente: 2 }, { tipo: 'gelo', semente: 3 }], quadros: [0, 6, 12, 18], celula: [640, 400], enquadrar: [-7, -4.4, 7, 4.4] },
+    'foguete': { descricao: 'Lançamento em loop: rampa, torre com braço que se afasta, ignição, subida com câmera que acompanha e paralaxe de nuvens e céu, fumaça e vapor. Variantes: clássico, com dois propulsores, ovo de desenho animado.', criar: foguete, variantes: [{ tipo: 'classico', semente: 1 }, { tipo: 'boosters', semente: 2 }, { tipo: 'gordo', semente: 3 }], quadros: [0, 2, 3.6, 5.2, 7, 9.4], celula: [400, 625], enquadrar: [-14.4, -9, 14.4, 36] },
+    'nave-exploradora': { descricao: 'Nave original em voo, com asas que atrasam, prato giratório, chamas, luzes e rastro, sobre planeta e estrelas em 6 camadas de paralaxe. Variantes: sonda, cargueira, veloz.', criar: naveExploradora, variantes: [{ tipo: 'sonda', semente: 1 }, { tipo: 'cargueira', semente: 2 }, { tipo: 'veloz', semente: 3 }], quadros: [0, 3, 6, 9], celula: [640, 360], enquadrar: [-13, -7.3, 13, 7.3] },
+    'estacao-espacial': { descricao: 'Estação com treliça, módulos, janelas acesas, caixas isométricas, radiadores e painéis solares que seguem o sol em cadeia, sobre um planeta. Variantes: modular, roda giratória, compacta vertical.', criar: estacaoEspacial, variantes: [{ tipo: 'modular', semente: 1 }, { tipo: 'roda', semente: 2 }, { tipo: 'compacta', semente: 3 }], quadros: [0, 6, 12, 18], celula: [600, 440], enquadrar: [-25, -18.3, 25, 18.3] },
+    'satelite': { descricao: 'Satélite com manta dourada, painéis que giram em cadeia, prato que balança e luz que pisca, em órbita sobre um planeta. Variantes: antena, telescópio, cubesat.', criar: satelite, variantes: [{ tipo: 'antena', semente: 1 }, { tipo: 'telescopio', semente: 2 }, { tipo: 'cubesat', semente: 3 }], quadros: [0, 4, 8, 12], celula: [600, 440], enquadrar: [-11, -8.05, 11, 8.05] },
+    'astronauta': { descricao: 'Astronauta genérico com viseira dourada e rosto atrás do vidro (pisca, troca a boca), mão com dedos, cabo em cadeia: flutuando, trabalhando com uma ferramenta, andando no chão lunar.', criar: astronauta, variantes: [{ pose: 'flutuando', cor: 'laranja', semente: 1 }, { pose: 'trabalhando', cor: 'turquesa', semente: 2 }, { pose: 'andando', cor: 'magenta', semente: 3 }], quadros: [0, 3, 6, 9], celula: [560, 480], enquadrar: [-2.8, -2.4, 2.8, 2.4] },
+    'galaxia-espiral': { descricao: 'Galáxia com braços em 4 camadas, poeira, estrelas em duas camadas, regiões de formação, núcleo em camadas e giro diferencial. Variantes: 2 braços de frente, 4 braços inclinada, barrada.', criar: galaxiaEspiral, variantes: [{ tipo: 'espiral', semente: 1 }, { tipo: 'inclinada', semente: 2 }, { tipo: 'barrada', semente: 3 }], quadros: [0, 6, 12, 18], celula: [512, 512], enquadrar: [-6.5, -6.5, 6.5, 6.5] },
+    'buraco-negro': { descricao: 'Sombra preta, anel de luz, disco em 5 faixas (metade de trás atrás do buraco), luz entortada em arcos, riscos de matéria (mais rápidos por dentro), estrela que orbita e jatos. Variantes: laranja, azul com jatos, magenta.', criar: buracoNegro, variantes: [{ tipo: 'laranja', semente: 1 }, { tipo: 'azul', semente: 2 }, { tipo: 'magenta', semente: 3 }], quadros: [0, 3, 6, 9], celula: [512, 512], enquadrar: [-5.4, -5.4, 5.4, 5.4] },
+    'nebulosa': { descricao: 'Nuvens em 5 profundidades (blobs de 3 tons), faixas de poeira escura, filamentos, estrelas novas com halo e pontilhado, paralaxe. Variantes: de emissão (rosa), de reflexão (azul), planetária (anel).', criar: nebulosa, variantes: [{ tipo: 'emissao', semente: 1 }, { tipo: 'reflexao', semente: 2 }, { tipo: 'planetaria', semente: 3 }], quadros: [0, 6, 12, 18], celula: [512, 512], enquadrar: [-5.5, -5.5, 5.5, 5.5] },
+    'sistema-solar-orbitas': { descricao: 'Estrela rica e 5 planetas com volume em órbitas elípticas tracejadas (estrela no foco, mais rápidos perto dela), cinturão e luas, em paralaxe. Variantes: Mercúrio a Júpiter, Marte a Netuno, sistema inventado com anã vermelha.', criar: sistemaSolarOrbitas, variantes: [{ conjunto: 'internos' }, { conjunto: 'externos' }, { conjunto: 'inventado' }], quadros: [0, 12, 24, 36], celula: [600, 400], enquadrar: [-5.8, -3.9, 5.8, 3.9] },
+  },
+};

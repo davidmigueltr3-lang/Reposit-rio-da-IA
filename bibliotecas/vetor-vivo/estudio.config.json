@@ -1,0 +1,6 @@
+{
+  "chrome": null,
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "gpu": "auto"
+}

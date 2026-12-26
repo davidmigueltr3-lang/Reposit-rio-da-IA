@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · vetor vivo</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"/motor3d/node_modules/three/build/three.module.js","three/addons/":"/motor3d/node_modules/three/examples/jsm/"}}</script>
+<style>
+/* As cores vêm de kit/cor.js (FUNDO e BASE do humor aplicado): catalogo.js escreve as variáveis abaixo antes de mostrar a página. */
+:root {
+  --fundo: #07061c; --painel: #0a0926; --painel-2: #0e0c33; --elevado: #17135a; --linha: #262350;
+  --texto: #f4f1ff; --texto-2: #bdb8de; --texto-3: #918cb8; --acento: #e6287e; --acento-suave: #3b1552; --erro: #f2384a;
+  --raio: 10px; --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: var(--fundo); color: var(--texto); }
+body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+body.iniciando .app { visibility: hidden; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+svg { display: block; }
+
+.app { display: grid; grid-template-columns: 236px minmax(0, 1fr); height: 100vh; overflow: hidden; }
+.app.com-detalhe { grid-template-columns: 236px minmax(0, 1fr) minmax(440px, 44%); }
+
+/* ---------- lateral ---------- */
+.lateral { background: var(--painel); border-right: 1px solid var(--linha); display: flex; flex-direction: column; gap: 18px; padding: 20px 14px; overflow-y: auto; }
+.marca { padding: 0 6px; }
+.marca small { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.marca h1 { margin: 2px 0 0; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+.busca { position: relative; display: block; }
+.busca svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--texto-3); pointer-events: none; }
+.busca input { width: 100%; height: 36px; padding: 0 30px 0 32px; border-radius: 8px; border: 1px solid var(--linha); background: var(--fundo); color: var(--texto); font: inherit; }
+.busca input::placeholder { color: var(--texto-3); }
+.busca input:focus { outline: none; border-color: var(--acento); }
+.busca kbd { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 11px var(--mono); color: var(--texto-3); border: 1px solid var(--linha); border-radius: 4px; padding: 0 5px; }
+.busca input:focus + kbd, .busca input:not(:placeholder-shown) + kbd { display: none; }
+.rotulo { margin: 0 6px 6px; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.familias { display: flex; flex-direction: column; gap: 2px; }
+.familia { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; padding: 8px 10px; border-radius: 8px; text-align: left; color: var(--texto-2); }
+.familia:hover { background: var(--painel-2); color: var(--texto); }
+.familia[aria-current="true"] { background: var(--acento-suave); color: var(--texto); box-shadow: inset 3px 0 0 var(--acento); }
+.familia .conta { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--texto-3); }
+.familia.com-erro .conta { color: var(--erro); }
+.lateral .nota { margin: auto 6px 0; font-size: 12px; color: var(--texto-3); }
+
+/* ---------- principal ---------- */
+.principal { display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.topo { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px 16px; padding: 18px 24px 14px; border-bottom: 1px solid var(--linha); }
+.topo > div:first-child { flex: 1 1 180px; min-width: 0; }
+.topo h2 { margin: 0; font-size: 18px; font-weight: 650; }
+.topo p { margin: 2px 0 0; font-size: 13px; color: var(--texto-2); }
+.humor-bloco { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex-shrink: 0; }
+.humores { display: flex; gap: 4px; padding: 3px; border: 1px solid var(--linha); border-radius: 10px; background: var(--painel); }
+.humor { display: flex; align-items: center; gap: 7px; padding: 5px 10px 5px 6px; border-radius: 7px; font-size: 13px; color: var(--texto-2); }
+.humor:hover { background: var(--painel-2); color: var(--texto); }
+.humor[aria-checked="true"] { background: var(--elevado); color: var(--texto); }
+.amostra { display: flex; gap: 2px; padding: 3px; border-radius: 5px; }
+.amostra i { width: 7px; height: 14px; border-radius: 2px; }
+.humor-desc { margin: 0; max-width: 400px; font-size: 12px; color: var(--texto-3); text-align: right; text-wrap: balance; }
+.rolagem { flex: 1; overflow-y: auto; padding: 18px 24px 40px; }
+.grupo + .grupo { margin-top: 26px; }
+.grupo h3 { margin: 0 0 10px; font-size: 13px; font-weight: 600; color: var(--texto-2); }
+.grupo h3 span { color: var(--texto-3); font-weight: 400; }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 14px; }
+.vazio { padding: 40px 0; color: var(--texto-2); }
+.vazio.com-erro { color: var(--erro); white-space: pre-wrap; font-family: var(--mono); font-size: 12px; }
+
+.cartao { display: flex; flex-direction: column; text-align: left; border-radius: var(--raio); background: var(--painel); border: 1px solid var(--linha); overflow: hidden; transition: border-color .12s, transform .12s; }
+.cartao:hover { border-color: color-mix(in srgb, var(--acento) 55%, var(--linha)); transform: translateY(-1px); }
+.cartao[aria-current="true"] { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
+.mini { position: relative; display: block; aspect-ratio: 16 / 10; background: var(--painel-2); }
+.mini canvas { display: block; width: 100%; height: 100%; }
+.mini-estado { position: absolute; inset: 0; display: grid; place-items: center; padding: 10px; font-size: 12px; color: var(--texto-3); text-align: center; }
+.cartao.com-erro .mini-estado { color: var(--erro); font-family: var(--mono); font-size: 11px; place-items: start; overflow: hidden; }
+.cartao.vazia .mini-estado { place-items: end start; color: var(--erro); }
+.cartao-corpo { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px 12px; }
+.cartao-nome { display: flex; justify-content: space-between; gap: 8px; font-weight: 600; font-size: 13.5px; }
+.cartao-nome em { font-style: normal; font-weight: 400; font-size: 12px; color: var(--texto-3); white-space: nowrap; }
+.cartao-desc { font-size: 12px; color: var(--texto-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---------- detalhe ---------- */
+.detalhe { display: flex; flex-direction: column; min-width: 0; background: var(--painel); border-left: 1px solid var(--linha); overflow-y: auto; }
+.detalhe[hidden] { display: none; }
+.det-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 18px 20px 12px; position: sticky; top: 0; background: var(--painel); z-index: 2; }
+.det-familia { margin: 0; font-size: 12px; color: var(--texto-3); }
+.det-nome { margin: 1px 0 2px; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+.det-id { font: 12px var(--mono); color: var(--texto-2); }
+.det-acoes { display: flex; gap: 4px; }
+.icone { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: var(--texto-2); border: 1px solid var(--linha); }
+.icone:hover { color: var(--texto); background: var(--painel-2); }
+.palco { position: relative; margin: 0 20px; display: flex; justify-content: center; }
+.palco canvas { display: block; border-radius: var(--raio); background: var(--painel-2); }
+.palco-barra { position: absolute; left: 10px; bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.tocar { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: rgba(0, 0, 0, .55); color: #fff; }
+.tocar:hover { background: rgba(0, 0, 0, .75); }
+.status { padding: 4px 9px; border-radius: 999px; background: rgba(0, 0, 0, .55); color: #fff; font-size: 12px; font-variant-numeric: tabular-nums; }
+.palco-aviso { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; border-radius: var(--raio); font-size: 13px; color: var(--texto-2); text-align: center; background: color-mix(in srgb, var(--painel-2) 82%, transparent); }
+.palco-aviso.com-erro { color: var(--erro); font-family: var(--mono); font-size: 12px; white-space: pre-wrap; text-align: left; place-items: start; overflow: auto; }
+.det-corpo { padding: 16px 20px 28px; display: flex; flex-direction: column; gap: 10px; }
+.det-corpo h3 { margin: 10px 0 0; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.variantes { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.variante { display: flex; flex-direction: column; border-radius: 8px; border: 1px solid var(--linha); background: var(--painel-2); overflow: hidden; text-align: left; }
+.variante:hover { border-color: color-mix(in srgb, var(--acento) 55%, var(--linha)); }
+.variante[aria-checked="true"] { border-color: var(--acento); box-shadow: 0 0 0 1px var(--acento); }
+.variante canvas { display: block; width: 100%; aspect-ratio: 16 / 10; background: var(--fundo); }
+.variante span { padding: 5px 7px 6px; font-size: 11.5px; color: var(--texto-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.variante[aria-checked="true"] span { color: var(--texto); }
+.variante.com-erro span { color: var(--erro); }
+.det-desc { margin: 0; color: var(--texto); font-size: 14px; }
+.camadas { display: flex; flex-wrap: wrap; gap: 6px; }
+.camada { padding: 5px 11px; border-radius: 999px; border: 1px solid var(--linha); background: var(--painel-2); color: var(--texto-3); font-size: 12px; }
+.camada:hover { color: var(--texto); }
+.camada[aria-pressed="true"] { border-color: var(--acento); color: var(--texto); background: color-mix(in srgb, var(--acento) 16%, var(--painel-2)); }
+.camada.so { border-style: dashed; }
+.usos { display: flex; flex-direction: column; gap: 8px; }
+.usos-lista { margin: 0; padding-left: 18px; color: var(--texto); font-size: 13.5px; display: flex; flex-direction: column; gap: 4px; }
+.det-meta { margin: 0; color: var(--texto-3); font-size: 12px; }
+.codigo-topo { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+.codigo-topo h3 { margin: 0; }
+.codigo { border: 1px solid var(--linha); border-radius: var(--raio); background: var(--fundo); }
+.codigo pre { margin: 0; padding: 14px 16px; white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.55 var(--mono); color: var(--texto); }
+.codigo .com { color: var(--texto-3); }
+.copiar { padding: 5px 12px; border-radius: 7px; font-size: 12px; background: var(--painel-2); border: 1px solid var(--linha); color: var(--texto-2); }
+.copiar:hover { color: var(--texto); }
+
+@media (max-width: 1180px) {
+  .app.com-detalhe { grid-template-columns: 236px minmax(0, 1fr); }
+  /* o painel começa abaixo do cabeçalho (altura medida em catalogo.js): por cima dele, cobria o seletor de humor e não dava para trocar com a peça aberta */
+  .detalhe { position: fixed; top: var(--alt-topo, 0px); right: 0; bottom: 0; width: min(620px, calc(100vw - 236px)); z-index: 10; box-shadow: -20px 0 50px rgba(0, 0, 0, .45); }
+}
+@media (max-width: 760px) {
+  .app, .app.com-detalhe { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  .lateral { flex-direction: column; gap: 10px; padding: 12px 16px; border-right: 0; border-bottom: 1px solid var(--linha); }
+  .marca h1 { font-size: 17px; }
+  .familias { flex-direction: row; overflow-x: auto; }
+  .familia { width: auto; white-space: nowrap; }
+  .lateral .nota, .lateral .rotulo { display: none; }
+  .topo { flex-direction: column; padding: 14px 16px 12px; }
+  .topo > div:first-child { flex: none; }
+  .humor-bloco { align-items: stretch; width: 100%; }
+  .humores { display: grid; grid-template-columns: 1fr 1fr; }
+  .humor-desc { max-width: none; text-align: left; }
+  .rolagem { padding: 14px 16px 30px; }
+  .grade { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .detalhe { width: 100vw; }
+  .palco { margin: 0 16px; }
+  .det-topo, .det-corpo { padding-left: 16px; padding-right: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .cartao { transition: none; } .cartao:hover { transform: none; } }
+</style>
+</head>
+<body class="iniciando">
+<div class="app" id="app">
+  <aside class="lateral">
+    <div class="marca"><small>Vetor vivo</small><h1>Catálogo</h1></div>
+    <label class="busca">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="busca" type="search" placeholder="Buscar peça" autocomplete="off" spellcheck="false" aria-label="Buscar peça pelo nome ou pela descrição">
+      <kbd>/</kbd>
+    </label>
+    <nav aria-label="Famílias">
+      <p class="rotulo">Famílias</p>
+      <div class="familias" id="familias"></div>
+    </nav>
+    <p class="nota">Clique numa peça para ver ela animada, escolher a variante e copiar o código.</p>
+  </aside>
+
+  <main class="principal">
+    <header class="topo">
+      <div>
+        <h2 id="titulo">Carregando…</h2>
+        <p id="subtitulo"></p>
+      </div>
+      <div class="humor-bloco">
+        <div class="humores" id="humores" role="radiogroup" aria-label="Humor (paleta de cores)"></div>
+        <p class="humor-desc" id="humor-desc"></p>
+      </div>
+    </header>
+    <div class="rolagem" id="rolagem"><div id="conteudo"></div></div>
+  </main>
+
+  <section class="detalhe" id="detalhe" aria-label="Detalhe da peça" hidden>
+    <header class="det-topo">
+      <div>
+        <p class="det-familia" id="det-familia"></p>
+        <h2 class="det-nome" id="det-nome"></h2>
+        <code class="det-id" id="det-id"></code>
+      </div>
+      <div class="det-acoes">
+        <button class="icone" id="det-ant" type="button" title="Peça anterior (seta para a esquerda)" aria-label="Peça anterior"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="icone" id="det-prox" type="button" title="Próxima peça (seta para a direita)" aria-label="Próxima peça"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+        <button class="icone" id="det-fechar" type="button" title="Fechar (Esc)" aria-label="Fechar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+    </header>
+    <div class="palco" id="palco">
+      <canvas id="palco-canvas" aria-label="Peça animada"></canvas>
+      <div class="palco-barra">
+        <button class="tocar" id="tocar" type="button" aria-label="Pausar"></button>
+        <span class="status" id="status"></span>
+      </div>
+      <div class="palco-aviso" id="palco-aviso" hidden></div>
+    </div>
+    <div class="det-corpo">
+      <h3>Variantes</h3>
+      <div class="variantes" id="variantes" role="radiogroup" aria-label="Variantes"></div>
+      <h3>Camadas</h3>
+      <div class="camadas" id="camadas" role="group" aria-label="Camadas da peça: escolha o que levar para a cena"></div>
+      <p class="det-desc" id="det-desc"></p>
+      <div class="usos" id="usos" hidden>
+        <h3>Quando usar</h3>
+        <ul class="usos-lista" id="usos-lista"></ul>
+        <p class="det-meta" id="usos-meta"></p>
+      </div>
+      <p class="det-meta" id="det-meta"></p>
+      <div class="codigo-topo">
+        <h3>Como usar numa cena</h3>
+        <button class="copiar" id="copiar" type="button">Copiar</button>
+      </div>
+      <div class="codigo"><pre><code id="codigo"></code></pre></div>
+    </div>
+  </section>
+</div>
+<script type="module">
+// O HUMOR troca a paleta do kit e tem de valer ANTES de importar qualquer ativo (alguns fixam cores no topo do arquivo).
+// Por isso: guarda as cores originais (para as amostras dos botões), aplica o humor e só então importa o catálogo.
+// Trocar de humor = recarregar a página com outro ?humor= (os módulos ES não recarregam).
+const q = new URLSearchParams(location.search);
+try {
+  const cor = await import('./kit/cor.js');
+  const originais = { base: { ...cor.BASE }, fundo: { ...cor.FUNDO } };
+  const { aplicarHumor, HUMORES } = await import('./kit/humor.js');
+  const pedido = q.get('humor');
+  const humor = pedido && HUMORES[pedido] ? pedido : 'fofinho';
+  aplicarHumor(humor);
+  const { iniciar } = await import('./catalogo.js');
+  await iniciar({ humor, humorPedido: pedido, originais, parametros: q });
+} catch (e) {
+  window.__catalogo = Object.assign(window.__catalogo || {}, { erroFatal: String((e && e.stack) || e) });
+  document.body.classList.remove('iniciando');
+  document.getElementById('titulo').textContent = 'A página não abriu';
+  document.getElementById('conteudo').innerHTML = '<p class="vazio com-erro"></p>';
+  document.querySelector('#conteudo .vazio').textContent = String((e && e.stack) || e);
+}
+</script>
+</body>
+</html>

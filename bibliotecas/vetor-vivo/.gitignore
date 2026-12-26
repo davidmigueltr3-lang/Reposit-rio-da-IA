@@ -1,0 +1,32 @@
+# Segredos: nunca no git
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dependências e o que o "npm run preparar" baixa
+node_modules
+estudio/ferramentas_locais/navegador/
+
+# Saídas: se refazem por comando
+estudio/**/saida/
+estudio/vetor_vivo/projetos/*/voz/
+estudio/vetor_vivo/projetos/*/voz_final/
+estudio/vetor_vivo/projetos/*/entrega/
+estudio/vetor_vivo/projetos/*/tempos.json
+estudio/vetor_vivo/projetos/*/PLANO.md
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.aiff
+*.m4a
+
+# Cópias de segurança de uma atualização do projeto
+.atualizacao/
+
+# Sistema
+.DS_Store
+Thumbs.db
