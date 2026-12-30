@@ -9,7 +9,7 @@ npm install
 npm start
 ```
 
-Abra `http://localhost:8074`. O botão **Ouvir narração** toca o MP3 original e sincroniza a cena; a barra de progresso permite navegar pelo áudio. Para assistir ao MP4 renderizado, abra `http://localhost:8074/assistir.html` (ou, na prévia do Arena, acrescente `/assistir.html` ao endereço da porta 8074).
+Abra `http://localhost:8074` para assistir ao MP4 final; o navegador pede um toque em **Play** para iniciar o vídeo e a narração. A experiência interativa 3D fica em `http://localhost:8074/index.html`; seu botão **Ouvir narração** toca o MP3 original e sincroniza as cenas.
 
 ## Render final
 

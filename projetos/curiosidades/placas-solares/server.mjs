@@ -13,7 +13,8 @@ const MIME = {
 };
 
 function resolveFile(pathname) {
-  if (pathname === '/' || pathname === '/index.html') return path.join(BASE, 'index.html');
+  if (pathname === '/') return path.join(BASE, 'assistir.html');
+  if (pathname === '/index.html') return path.join(BASE, 'index.html');
   if (pathname.startsWith('/three/')) {
     const file = path.resolve(THREE, pathname.slice('/three/'.length));
     return file.startsWith(THREE + path.sep) ? file : null;

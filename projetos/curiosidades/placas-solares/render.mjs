@@ -81,7 +81,7 @@ try {
   const pageErrors = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
   page.on('console', (message) => { if (message.type() === 'error') pageErrors.push(message.text()); });
-  await page.goto(`${base}/?render=1&quality=high`, { waitUntil: 'networkidle' });
+  await page.goto(`${base}/index.html?render=1&quality=high`, { waitUntil: 'networkidle' });
   await page.waitForFunction(() => window.__solarProof?.scenes === 19);
   await page.waitForFunction(() => document.querySelector('#voice')?.readyState >= 1);
 
