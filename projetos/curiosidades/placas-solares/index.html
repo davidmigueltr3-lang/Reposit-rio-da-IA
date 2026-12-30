@@ -37,12 +37,13 @@
     body.render main{display:block;width:100vw;height:100vh;max-width:none}
     body.render .top,body.render .controls,body.render .note{display:none}
     body.render #frame{width:100vw;height:100vh;min-height:0;max-height:none;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none}
-    body.render .caption-wrap{border:0;border-radius:0;background:linear-gradient(180deg,transparent,#081014a8 12%,#081014d9 100%);box-shadow:none;backdrop-filter:none;left:0;right:0;bottom:0;padding:8% 8% 7%}
-    body.render #caption{font-size:4.1vw;line-height:1.16}
-    body.render .caption-kicker{font-size:1.30vw}
-    body.render .eyebrow,body.render .counter{font-size:1.40vw}
-    body.render .scene-title{font-size:2.50vw}
-    body.render .detail{font-size:1.40vw}
+    body.render canvas{filter:saturate(1.14) brightness(1.04) contrast(1.02)}
+    body.render .topline{left:10%;right:10%;justify-content:center;text-align:center}
+    body.render .counter,body.render .detail,body.render .caption-kicker{display:none}
+    body.render .eyebrow{font-size:1.15vw;text-align:center}
+    body.render .scene-title{left:10%;right:10%;font-size:2.35vw;text-align:center}
+    body.render .caption-wrap{left:11%;right:11%;bottom:29%;padding:3.4% 5%;border:1px solid #e8ede62b;border-radius:22px;background:#0b1515d9;box-shadow:0 18px 54px #0006;backdrop-filter:none;text-align:center}
+    body.render #caption{font-size:4.0vw;line-height:1.16;text-align:center;letter-spacing:-.018em}
     @media(max-width:520px){body{padding:12px}#frame{height:min(75vh,764px);min-height:440px;border-radius:18px}.top{font-size:9px}.caption-wrap{border-radius:14px;padding:5.6% 5% 4.4%}.scene-title{top:9%}}
     @media(max-height:650px) and (min-width:521px){#frame{height:78vh;min-height:0}}
   </style>

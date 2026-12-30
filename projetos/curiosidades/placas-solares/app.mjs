@@ -25,7 +25,7 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: cinematicEffects, 
 renderer.setPixelRatio(1);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.10;
+renderer.toneMappingExposure = 1.18;
 renderer.shadowMap.enabled = cinematicEffects;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
@@ -80,13 +80,13 @@ const skyMaterial = new THREE.ShaderMaterial({
 const sky = new THREE.Mesh(new THREE.SphereGeometry(180, 48, 32), skyMaterial);
 sky.frustumCulled = false; sky.renderOrder = -100; world.add(sky);
 
-const hemi = new THREE.HemisphereLight(0xe1eff3, 0x53463a, 1.28); world.add(hemi);
-const sun = new THREE.DirectionalLight(0xffdfaf, 3.05); sun.position.set(-8, 13, 9); sun.castShadow = cinematicEffects;
+const hemi = new THREE.HemisphereLight(0xe8f4fa, 0x605647, 1.42); world.add(hemi);
+const sun = new THREE.DirectionalLight(0xffdfaf, 3.20); sun.position.set(-8, 13, 9); sun.castShadow = cinematicEffects;
 sun.shadow.mapSize.set(1024, 1024); sun.shadow.camera.left = -17; sun.shadow.camera.right = 17;
 sun.shadow.camera.top = 18; sun.shadow.camera.bottom = -15; sun.shadow.camera.near = .5; sun.shadow.camera.far = 60;
 sun.shadow.bias = -.00024; sun.shadow.normalBias = .025; world.add(sun);
-const fillLight = new THREE.DirectionalLight(0xb9dff1, .58); fillLight.position.set(8, 8, -9); world.add(fillLight);
-const rimLight = new THREE.DirectionalLight(0xffc58b, .40); rimLight.position.set(-11, 5, -2); world.add(rimLight);
+const fillLight = new THREE.DirectionalLight(0xb9dff1, .72); fillLight.position.set(8, 8, -9); world.add(fillLight);
+const rimLight = new THREE.DirectionalLight(0xffc58b, .48); rimLight.position.set(-11, 5, -2); world.add(rimLight);
 
 function physical(color, roughness = .5, metalness = 0, extra = {}) {
   return new THREE.MeshPhysicalMaterial({ color, roughness, metalness, envMapIntensity: .86, ...extra });
@@ -94,13 +94,13 @@ function physical(color, roughness = .5, metalness = 0, extra = {}) {
 const mat = {
   roofDeck: physical('#704333', .78, .02, { emissive: '#28110b', emissiveIntensity: .10 }), tile: physical('#ffffff', .48, .03, { vertexColors: true, clearcoat: .32, clearcoatRoughness: .30, envMapIntensity: .76, emissive: '#431b10', emissiveIntensity: .18 }),
   wall: physical('#c8b89b', .82), wallLight: physical('#decdae', .76), siding: physical('#b9a98e', .79), trim: physical('#f1e4c9', .47),
-  shingle: physical('#34383a', .62), aluminum: physical('#b9c3c2', .24, .82, { clearcoat: .54, clearcoatRoughness: .14, envMapIntensity: 1.22 }),
+  shingle: physical('#444846', .62), aluminum: physical('#b9c3c2', .24, .82, { clearcoat: .54, clearcoatRoughness: .14, envMapIntensity: 1.22 }),
   aluminumDark: physical('#48575d', .31, .82), steel: physical('#536269', .37, .76), rubber: physical('#11191d', .85),
   cell: physical('#ffffff', .23, .30, { map: null, clearcoat: .92, clearcoatRoughness: .09, envMapIntensity: 1.10 }),
   glass: physical('#7595a0', .09, .12, { transparent: true, opacity: .065, clearcoat: 1, clearcoatRoughness: .045, side: THREE.DoubleSide, depthWrite: false, envMapIntensity: 1.65 }),
   window: physical('#527282', .17, .10, { clearcoat: .85, transparent: true, opacity: .72, envMapIntensity: 1.10 }),
   wood: physical('#77513a', .69), copper: physical('#b87443', .29, .84), black: physical('#10161a', .55, .35),
-  concrete: physical('#777c78', .88), grass: physical('#344940', .93), asphalt: physical('#293136', .84),
+  concrete: physical('#898d83', .88), grass: physical('#45634a', .93), asphalt: physical('#394348', .84),
   atom: physical('#8dc2c8', .23, .18, { clearcoat: .72, clearcoatRoughness: .10, emissive: '#0c2730', emissiveIntensity: .16 }),
   bond: physical('#587784', .34, .24, { emissive: '#0c2430', emissiveIntensity: .12 }),
   dopant: physical('#dc956a', .25, .18, { emissive: '#471a10', emissiveIntensity: .35 }),
@@ -229,19 +229,19 @@ function setMood(name) {
     ? ['#081422', '#172b3a', '#0b1824']
     : night
       ? ['#071326', '#0d1e30', '#09141e']
-      : ['#3c8db8', '#f3c99a', '#788775'];
+      : ['#58a9d4', '#f6d5aa', '#91a584'];
   skyMaterial.uniforms.uTop.value.set(palette[0]);
   skyMaterial.uniforms.uHorizon.value.set(palette[1]);
   skyMaterial.uniforms.uGround.value.set(palette[2]);
   skyMaterial.uniforms.uNight.value = night ? 1 : 0;
   skyMaterial.uniforms.uSunset.value = sunsetMood ? 1 : 0;
   skyMaterial.uniforms.uLab.value = lab ? 1 : 0;
-  sun.intensity = night ? .05 : lab ? .32 : sunsetMood ? 1.55 : 3.05;
+  sun.intensity = night ? .06 : lab ? .40 : sunsetMood ? 1.72 : 3.20;
   sun.visible = !night;
-  hemi.intensity = night ? .31 : lab ? .53 : sunsetMood ? .72 : 1.28;
-  fillLight.intensity = night ? .17 : lab ? .46 : .58;
-  rimLight.intensity = night ? .10 : sunsetMood ? .62 : .40;
-  if (activeBloom) activeBloom.strength = night ? .42 : lab ? .31 : .18;
+  hemi.intensity = night ? .40 : lab ? .64 : sunsetMood ? .88 : 1.42;
+  fillLight.intensity = night ? .24 : lab ? .55 : .72;
+  rimLight.intensity = night ? .14 : sunsetMood ? .72 : .48;
+  if (activeBloom) activeBloom.strength = night ? .46 : lab ? .34 : .21;
 }
 
 function cameraShot(from, to, lookFrom, lookTo, fov = 42, sway = [0, 0, 0], roll = 0) {
@@ -329,7 +329,7 @@ function addRoofSlope(parent, withPanels = true, tileRows = 11) {
 function addTree(parent, x, z, scale = 1, kind = 'broadleaf') {
   const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(scale); parent.add(g);
   cylinder(g, .18, .32, 2.1, mat.wood, [0, 1.02, 0], [0, 0, 0], 12);
-  const leafMat = kind === 'pine' ? physical('#26473b', .86) : physical('#405a47', .91);
+  const leafMat = kind === 'pine' ? physical('#356949', .86) : physical('#54805a', .91);
   if (kind === 'pine') {
     for (let i = 0; i < 4; i++) {
       const cone = new THREE.Mesh(new THREE.ConeGeometry(1.05 - i * .16, 1.5, 12), leafMat);
@@ -392,7 +392,7 @@ function makeHouse(parent, options = {}) {
   box(g, [1.5, .045, 5.3], mat.concrete, [0, .02, 5.2]);
   box(g, [2.35, .045, 1.0], mat.concrete, [0, .025, 3.8]);
   for (let i = 0; i < 7; i++) {
-    const shrub = sphere(g, .46, physical(i % 2 ? '#3c5946' : '#50664b', .91), [-4.4 + i * 1.45, .46, 3.9], [1.3, .77, .72], 14);
+    const shrub = sphere(g, .46, physical(i % 2 ? '#4b704c' : '#637d52', .91), [-4.4 + i * 1.45, .46, 3.9], [1.3, .77, .72], 14);
     shrub.castShadow = true;
   }
   addTree(g, -6.7, 1.0, 1.05); addTree(g, 6.6, -1.3, 1.14, 'pine');
@@ -796,7 +796,7 @@ function activate(index) {
   detailLabel.textContent = active.tag || '';
   counter.textContent = `${String(sceneInfo.id).padStart(2, '0')} / ${String(SEQUENCIA.length).padStart(2, '0')}`;
   caption.textContent = sceneInfo.caption;
-  detailLabel.style.display = active.tag ? 'inline-flex' : 'none';
+  detailLabel.style.display = !renderMode && active.tag ? 'inline-flex' : 'none';
 }
 function renderAt(seconds) {
   const t = Math.max(0, Math.min(DURACAO_AUDIO - .001, Number(seconds) || 0));
