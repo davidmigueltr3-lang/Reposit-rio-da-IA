@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08131a">
+  <title>Por dentro das placas solares — Curiosidades 3D</title>
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:#081118;color:#f4f1e9}
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% 0%,#1d3139 0%,#0b151b 56%,#070c10 100%)}
+    body{min-height:100vh;display:grid;place-items:center;padding:16px}
+    main{width:min(100%,470px);display:grid;gap:12px;justify-items:center}
+    .top{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#b7c7c5;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .brand{display:flex;align-items:center;gap:8px;color:#d8e7df}.dot{width:7px;height:7px;border-radius:50%;background:#e1b467;box-shadow:0 0 14px #e1b467}
+    #frame{position:relative;width:min(100%,430px);height:min(76vh,764px);min-height:480px;aspect-ratio:9/16;overflow:hidden;isolation:isolate;border:1px solid #b8c7c522;border-radius:22px;background:#10191e;box-shadow:0 28px 90px #0009}
+    canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+    .vignette{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,transparent 45%,rgba(4,9,13,.22) 100%),linear-gradient(180deg,rgba(4,10,14,.46),transparent 18%,transparent 60%,rgba(4,9,12,.13) 72%,rgba(4,9,12,.70) 100%)}
+    .grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.075;mix-blend-mode:soft-light;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+    .topline{position:absolute;z-index:3;top:5.1%;left:6.4%;right:6.4%;display:flex;align-items:center;justify-content:space-between;gap:12px;pointer-events:none}
+    .eyebrow,.counter{font-size:clamp(9px,1.25vw,16px);font-weight:650;letter-spacing:.18em;text-transform:uppercase;text-shadow:0 2px 14px #000a;color:#eff2e9}
+    .eyebrow{color:#f4d08b}.counter{font-variant-numeric:tabular-nums;color:#e9eee8b8}
+    .scene-title{position:absolute;z-index:3;top:9.4%;left:6.4%;right:6.4%;font-size:clamp(12px,2.2vw,24px);font-weight:520;letter-spacing:.015em;color:#fffde9;opacity:.86;text-shadow:0 2px 16px #000b;pointer-events:none}
+    .detail{position:absolute;z-index:3;top:14.1%;left:6.4%;padding:.55em .85em;border:1px solid #f4ead254;border-radius:999px;background:#10181a70;backdrop-filter:blur(9px);font-size:clamp(8px,1.2vw,14px);font-weight:650;letter-spacing:.13em;text-transform:uppercase;color:#f3e6cc;text-shadow:0 1px 8px #000;pointer-events:none;transition:opacity .25s}
+    .caption-wrap{position:absolute;z-index:3;left:5.8%;right:5.8%;bottom:5.4%;padding:5.8% 5.3% 4.2%;border:1px solid #e8ede61c;border-radius:18px;background:linear-gradient(135deg,#101a1bc9,#0c1516a8);box-shadow:0 16px 45px #0004;backdrop-filter:blur(13px);pointer-events:none}
+    .caption-kicker{margin:0 0 .55em;color:#dfb977;font-size:clamp(8px,1.15vw,14px);font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+    #caption{margin:0;color:#fffdf6;font-size:clamp(17px,4.0vw,43px);font-weight:590;line-height:1.14;letter-spacing:-.025em;text-wrap:pretty;text-shadow:0 2px 18px #0009}
+    .controls{width:min(100%,430px);display:flex;align-items:center;gap:10px}
+    button{border:1px solid #9bafac44;background:#d8e0d911;color:#f1f3ed;border-radius:999px;padding:10px 16px;font:600 12px/1.1 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+    button:hover{background:#d8e0d922}button:focus-visible{outline:2px solid #dfb977;outline-offset:2px}
+    #progress{height:4px;flex:1;background:#cad5d21c;border-radius:9px;overflow:hidden;cursor:pointer}#fill{width:0;height:100%;background:linear-gradient(90deg,#dfb578,#dbe7de)}
+    .note{max-width:430px;margin:0;color:#a9b4b2;font-size:11px;line-height:1.4;text-align:center}
+    audio{display:none}
+    body.render{display:block;width:100vw;height:100vh;min-height:0;padding:0;overflow:hidden;background:#081118}
+    body.render main{display:block;width:100vw;height:100vh;max-width:none}
+    body.render .top,body.render .controls,body.render .note{display:none}
+    body.render #frame{width:100vw;height:100vh;min-height:0;max-height:none;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none}
+    body.render .caption-wrap{border:0;border-radius:0;background:linear-gradient(180deg,transparent,#081014a8 12%,#081014d9 100%);box-shadow:none;backdrop-filter:none;left:0;right:0;bottom:0;padding:8% 8% 7%}
+    body.render #caption{font-size:4.1vw;line-height:1.16}
+    body.render .caption-kicker{font-size:1.30vw}
+    body.render .eyebrow,body.render .counter{font-size:1.40vw}
+    body.render .scene-title{font-size:2.50vw}
+    body.render .detail{font-size:1.40vw}
+    @media(max-width:520px){body{padding:12px}#frame{height:min(75vh,764px);min-height:440px;border-radius:18px}.top{font-size:9px}.caption-wrap{border-radius:14px;padding:5.6% 5% 4.4%}.scene-title{top:9%}}
+    @media(max-height:650px) and (min-width:521px){#frame{height:78vh;min-height:0}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="top"><span class="brand"><i class="dot"></i> Curiosidades · energia solar</span><span>Áudio original · vertical 9:16</span></div>
+    <section id="frame" aria-label="Visualização cinematográfica 3D da explicação de energia solar on-grid">
+      <canvas id="scene"></canvas>
+      <div class="vignette"></div><div class="grain"></div>
+      <div class="topline"><span class="eyebrow">Por dentro da energia solar</span><span id="counter" class="counter">01 / 19</span></div>
+      <div id="sceneTitle" class="scene-title">Da luz à eletricidade</div>
+      <div id="detail" class="detail">Painéis fotovoltaicos · on-grid</div>
+      <div class="caption-wrap"><p class="caption-kicker">Narração original</p><p id="caption" aria-live="polite"></p></div>
+    </section>
+    <div class="controls"><button id="play" type="button">Ouvir narração</button><div id="progress" role="slider" aria-label="Progresso da narração" tabindex="0"><div id="fill"></div></div><button id="reset" type="button">Recomeçar</button></div>
+    <p class="note">19 cenas 3D sincronizadas à narração real. O sistema on-grid é mostrado conectado à rede; não há armazenamento em baterias.</p>
+    <audio id="voice" src="./placas%20solares%20roteiro.mp3" preload="auto"></audio>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>
