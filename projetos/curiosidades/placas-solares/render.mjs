@@ -9,10 +9,14 @@ import { DURACAO_AUDIO } from './sequencia.mjs';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const WORK = path.join(ROOT, '.cache');
 const FPS = 12; // amostragem de render; o encoder interpola movimento para o arquivo final de 24 fps.
+const OUTPUT_FPS = 24;
+const OUTPUT_TAIL_FRAMES = 3; // compensa a latência de flush do minterpolate sem cortar a narração.
+const OUTPUT_TAIL_SECONDS = OUTPUT_TAIL_FRAMES / OUTPUT_FPS;
 // Renderiza em 720×1280 para tornar o WebGL por software viável; o H.264 final é ampliado com Lanczos para 1080×1920.
 const WIDTH = 720;
 const HEIGHT = 1280;
 const TOTAL_FRAMES = Math.ceil(DURACAO_AUDIO * FPS);
+const OUTPUT_DURATION = TOTAL_FRAMES / FPS;
 const FRAME_LIMIT = Math.min(TOTAL_FRAMES, Number(process.env.SOLAR_RENDER_FRAMES || TOTAL_FRAMES));
 const AUDIO = path.join(ROOT, 'placas solares roteiro.mp3');
 const VIDEO_ONLY = path.join(WORK, 'solar-on-grid-mudo.mp4');
@@ -84,9 +88,9 @@ try {
   const encodeArgs = [
     '-hide_banner', '-loglevel', 'error', '-y',
     '-f', 'image2pipe', '-framerate', String(FPS), '-vcodec', 'mjpeg', '-i', 'pipe:0',
-    '-an', '-vf', 'minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale=1080:1920:flags=lanczos',
+    '-an', '-vf', `minterpolate=fps=${OUTPUT_FPS}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale=1080:1920:flags=lanczos,tpad=stop_mode=clone:stop_duration=${OUTPUT_TAIL_SECONDS}`,
     '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
-    '-r', '24', '-g', '48', '-threads', '2', '-video_track_timescale', '24000', '-movflags', '+faststart', VIDEO_ONLY,
+    '-r', String(OUTPUT_FPS), '-g', String(OUTPUT_FPS * 2), '-threads', '2', '-video_track_timescale', String(OUTPUT_FPS * 1000), '-movflags', '+faststart', VIDEO_ONLY,
   ];
   const encoder = runFfmpeg(encodeArgs, 'codificação de vídeo sem áudio');
   console.log(`Render solar: ${WIDTH}x${HEIGHT} · ${FPS} fps · ${FRAME_LIMIT}/${TOTAL_FRAMES} quadros${FRAME_LIMIT < TOTAL_FRAMES ? ' (teste parcial)' : ''} · ${DURACAO_AUDIO.toFixed(3)} s.`);
@@ -111,7 +115,7 @@ try {
     const mux = runFfmpeg([
       '-hide_banner', '-loglevel', 'error', '-y', '-i', VIDEO_ONLY, '-i', AUDIO,
       '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '44100',
-      '-t', String(DURACAO_AUDIO), '-shortest', '-movflags', '+faststart',
+      '-t', String(OUTPUT_DURATION), '-movflags', '+faststart',
       '-metadata', 'title=Por dentro das placas solares',
       '-metadata', 'comment=Vídeo vertical 3D sincronizado à narração original, sem edição do áudio-fonte',
       OUTPUT,

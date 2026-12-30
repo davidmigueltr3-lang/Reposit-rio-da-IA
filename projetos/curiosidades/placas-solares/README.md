@@ -19,7 +19,7 @@ FFMPEG_PATH=/caminho/do/ffmpeg \
 npm run render
 ```
 
-O renderer abre um servidor local temporário, gera quadros 3D com Chromium/Playwright e codifica H.264 com a narração original em AAC. O arquivo final é `placas-solares-on-grid-final-1080x1920-24fps.mp4`. O WebGL é amostrado em 720×1280 para manter o render por software viável; o encoder interpola o movimento para 24 fps e amplia com Lanczos para 1080×1920. O MP3-fonte permanece guardado sem alteração.
+O renderer abre um servidor local temporário, gera quadros 3D com Chromium/Playwright e codifica H.264 com a narração original em AAC. O arquivo final é `placas-solares-on-grid-final-1080x1920-24fps.mp4`. O WebGL é amostrado em 720×1280 para manter o render por software viável; o encoder interpola o movimento para 24 fps e amplia com Lanczos para 1080×1920. A duração visual é arredondada à grade de 24 fps e o último quadro é mantido se necessário, sem truncar o MP3-fonte, que permanece guardado sem alteração.
 
 Para validar apenas o pipeline, sem mux de áudio, defina `SOLAR_RENDER_FRAMES=24` antes de `npm run render`; esse modo salva um teste curto dentro de `.cache/` e não substitui o vídeo final.
 
