@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#081e2e}#stage{width:100%;height:100%}canvas{display:block}#legenda{position:absolute;top:61.5%;left:5.5%;width:83%;text-align:center;color:#fff;font:800 6.6vw/1.16 system-ui,sans-serif;letter-spacing:-.02em;text-shadow:-.08em -.08em 0 #061421,.08em -.08em 0 #061421,-.08em .08em 0 #061421,.08em .08em 0 #061421,0 .1em .16em #061421}.ativo{color:#ffd34f}#flash{pointer-events:none;position:absolute;inset:0;background:#102c3b;opacity:0}
+</style></head><body><div id="stage"></div><div id="flash"></div><div id="legenda"></div><script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script><script type="module">
+import * as T from 'three';import {criarPessoa} from './pessoas.mjs';
+const cena=new T.Scene();cena.background=new T.Color('#0a2635');cena.fog=new T.Fog('#0a2635',11,25);
+const camera=new T.PerspectiveCamera(35,innerWidth/innerHeight,.1,60),render=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});render.setPixelRatio(1);render.setSize(innerWidth,innerHeight);render.outputColorSpace=T.SRGBColorSpace;render.toneMapping=T.ACESFilmicToneMapping;render.toneMappingExposure=1.22;document.getElementById('stage').appendChild(render.domElement);
+cena.add(new T.HemisphereLight(0xc9e7f5,0x18334d,1.6));const light=new T.DirectionalLight(0xffe4b6,2.4);light.position.set(-3,6,7);cena.add(light);
+const mat=(c,extra={})=>new T.MeshStandardMaterial({color:c,roughness:.7,metalness:.08,...extra});const floor=new T.Mesh(new T.CylinderGeometry(2.4,2.5,.11,56),mat('#194c5a'));floor.position.y=-.06;cena.add(floor);const rim=new T.Mesh(new T.TorusGeometry(2.36,.018,8,64),mat('#43818b',{emissive:'#184454',emissiveIntensity:.25}));rim.rotation.x=Math.PI/2;rim.position.y=.005;cena.add(rim);
+const primeira=criarPessoa(T,{cabelo:'curto',corCabelo:'#281d1a',pele:'#ab6e4d',camisa:'#d48139',calca:'#30465a',relogio:true,corrente:false});const segunda=criarPessoa(T,{cabelo:'crespo',corCabelo:'#251b19',pele:'#69422d',camisa:'#d35f59',calca:'#30465a',relogio:true,corrente:false});cena.add(primeira.raiz,segunda.raiz);
+function box(w,h,d,m,p,x=0,y=0,z=0){let o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);p.add(o);return o}
+function makeClock(){const g=new T.Group(),back=mat('#e8b853',{metalness:.35,roughness:.35}),face=mat('#f2eedf'),ink=mat('#17394b');const shell=new T.Mesh(new T.CylinderGeometry(.46,.46,.12,48),back);shell.rotation.x=Math.PI/2;g.add(shell);const dial=new T.Mesh(new T.CylinderGeometry(.405,.405,.02,48),face);dial.rotation.x=Math.PI/2;dial.position.z=.071;g.add(dial);for(let i=0;i<12;i++){let angle=i*Math.PI/6,b=box(.024,i%3===0?.075:.045,.02,ink,g,Math.sin(angle)*.33,Math.cos(angle)*.33,.09);b.rotation.z=-angle}const min=new T.Group(),hr=new T.Group(),sec=new T.Group();min.position.z=hr.position.z=sec.position.z=.104;g.add(min,hr,sec);box(.025,.25,.02,ink,min,0,.11,0);box(.04,.16,.022,ink,hr,0,.07,0);box(.012,.30,.02,mat('#d26353'),sec,0,.12,0);const pivot=new T.Mesh(new T.SphereGeometry(.035,12,8),back);pivot.position.z=.13;g.add(pivot);return {g,min,hr,sec}}
+const clock=makeClock();cena.add(clock.g);const motes=[];for(let i=0;i<10;i++){const m=new T.Mesh(new T.OctahedronGeometry(.025+(i%3)*.008,0),mat(i%2?'#eebf67':'#76bdc3',{emissive:i%2?'#74501d':'#244d55',emissiveIntensity:.25}));cena.add(m);motes.push(m)}
+const legendas=[
+ {de:0,ate:1.32,linhas:[['Por',0,.16],['que',.16,.34],['o',.34,.48],['tempo',.48,.68],['voa',.68,1.32]]},
+ {de:1.32,ate:2.84,linhas:[['quando',1.32,1.54],['você',1.54,1.86],['está',1.86,2.10],['se',2.10,2.24],['divertindo?',2.24,2.84]]},
+ {de:3.76,ate:4.94,linhas:[['Duas',3.76,4.02],['pessoas',4.02,4.40],['passam',4.40,4.94]]},
+ {de:4.94,ate:6.78,linhas:[['30',4.94,5.30],['minutos',5.30,5.82],['no',5.82,6.04],['mesmo',6.04,6.34],['lugar.',6.34,6.78]]},
+ {de:7.32,ate:9.48,linhas:[['Uma',7.32,7.66],['acha',7.66,8.08],['que',8.08,8.26],['foi',8.26,8.46],['uma',8.46,8.62],['eternidade,',8.62,9.48]]}
+];const el=document.getElementById('legenda');let ultima=-2;
+const clamp=(x)=>Math.max(0,Math.min(1,x));const smooth=(x)=>{x=clamp(x);return x*x*(3-2*x)};const mix=(a,b,t)=>a+(b-a)*t;
+window.__frame=(t)=>{
+ const duo=smooth((t-3.35)/.55),bored=smooth((t-7.05)/.45);
+ primeira.raiz.position.set(mix(0,-.48,duo),0,0);primeira.expressar(t>=5.3?'triste':t>=3.35?'curiosa':'alegre');primeira.animar(t+.18,t>=7.25?'sentar':t<1.32?'celebrar':t<3.25?'conversar':'pensar');
+ segunda.raiz.visible=duo>.001&&bored<.995;segunda.raiz.position.set(.48,0,0);segunda.raiz.scale.setScalar(Math.max(.001,duo*(1-bored)));segunda.expressar('alegre');segunda.animar(t+.2,'conversar');
+ clock.g.position.set(mix(.72,0,duo)+.035*Math.sin(t*1.1),mix(2.08,2.32,duo)+.04*Math.sin(t*1.6),-.45);clock.g.scale.setScalar(mix(.78,.70,duo));clock.g.rotation.y=.12*Math.sin(t*.8);clock.hr.rotation.z=-Math.PI*.7-t*Math.PI/21600;clock.min.rotation.z=-Math.PI*.2-t*Math.PI/1800;clock.sec.rotation.z=-t*Math.PI/30;
+ for(let i=0;i<motes.length;i++){const p=motes[i],ang=i*Math.PI*2/motes.length+t*.35;p.position.set(clock.g.position.x+Math.cos(ang)*(.62+.04*Math.sin(t+i)),clock.g.position.y+Math.sin(ang)*(.58+.03*Math.cos(t+i)),clock.g.position.z+.02);p.rotation.set(t+i,t*.8,0);p.scale.setScalar(t<3.5?1:1-duo*.65)}
+ const cx=mix(0,-.32,bored),cy=mix(.92,.68,bored),z=mix(7.5,7.0,bored);camera.position.set(cx+.10*Math.sin(t*.25),1.75,z-.14*Math.sin(t*.25));camera.lookAt(cx,cy,0);
+ let j=legendas.findIndex(v=>t>=v.de&&t<v.ate);if(j!==ultima){el.innerHTML=j<0?'':legendas[j].linhas.map((w,i)=>`<span data-n="${i}">${w[0]}</span>`).join(' ');ultima=j}if(j>=0){const ws=legendas[j].linhas;el.querySelectorAll('span').forEach((e,i)=>e.classList.toggle('ativo',t>=ws[i][1]&&t<ws[i][2]));}
+ document.getElementById('flash').style.opacity=String(.25*Math.max(0,1-Math.abs(t-7.25)/.16));render.render(cena,camera);return j;
+};window.__frame(0);window.__pronto=true;
+</script></body></html>

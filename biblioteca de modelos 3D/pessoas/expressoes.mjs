@@ -1,0 +1,53 @@
+const item = (id, nome, simbolo, categoria, rosto) => ({ id, nome, simbolo, categoria, rosto });
+
+/** Biblioteca de expressões combináveis do rosto procedural, inspirada em folhas de expressão 2D. */
+export const EXPRESSOES_ROSTO = Object.freeze([
+  item('automatica', 'Automática', '✨', 'automatico', null),
+  item('neutra', 'Neutra', '😐', 'neutras', { boca: 'neutra', sobr: 0 }),
+  item('alegre', 'Alegre', '🙂', 'alegria', { boca: 'sorriso', sobr: 0.25 }),
+  item('triste', 'Triste', '😢', 'tristeza', { boca: 'triste', sobr: 0.2, olhar: [0, -0.7] }),
+  item('surpresa', 'Surpresa', '😮', 'surpresa', { boca: 'o', sobr: 0.95, piscar: 0, aberturaOlhos: 1.12 }),
+  item('brava', 'Brava', '😠', 'tensao', { boca: 'neutra', sobr: -1 }),
+  item('curiosa', 'Curiosa', '🤔', 'surpresa', { boca: 'o', sobr: 0.48, olhar: [0.5, 0.3] }),
+  item('piscando', 'Piscando', '😉', 'brincalhonas', { boca: 'sorriso', sobr: 0.28, piscar: 0, piscarLado: 1 }),
+  item('confiante', 'Confiante', '😌', 'alegria', { boca: 'sorriso', sobr: 0.1, aberturaOlhos: 0.7 }),
+  item('preocupada', 'Preocupada', '😟', 'tristeza', { boca: 'triste', sobr: 0.65, sobrAssimetria: 0.3, olhar: [0, -0.35] }),
+  item('sonolenta', 'Sonolenta', '😪', 'cansaco', { boca: 'neutra', sobr: -0.1, piscar: 0, aberturaOlhos: 0.38 }),
+  item('rindo', 'Rindo', '😆', 'alegria', { boca: 'aberta', sobr: 0.35, piscar: 1 }),
+  item('confusa', 'Confusa', '😕', 'surpresa', { boca: 'o', sobr: 0.15, sobrAssimetria: 0.8, olhar: [0.5, 0.3] }),
+  item('animada', 'Animada', '🤩', 'alegria', { boca: 'aberta', sobr: 0.85, piscar: 0, aberturaOlhos: 1.15 }),
+
+  item('sorrisoSuave', 'Sorriso suave', '☺️', 'alegria', { boca: 'sorriso', sobr: 0.08, aberturaOlhos: 0.92 }),
+  item('sorrisoDentes', 'Sorriso aberto', '😁', 'alegria', { boca: 'sorrisoDentes', sobr: 0.38, aberturaOlhos: 1.05 }),
+  item('gargalhada', 'Gargalhada', '🤣', 'alegria', { boca: 'grito', sobr: 0.72, piscar: 1 }),
+  item('encantada', 'Encantada', '😍', 'alegria', { boca: 'aberta', sobr: 0.68, aberturaOlhos: 1.22, olhar: [0, 0.1] }),
+  item('orgulhosa', 'Orgulhosa', '😏', 'alegria', { boca: 'sorriso', sobr: 0.12, sobrAng: -0.3, olhar: [0, -0.12] }),
+  item('aliviada', 'Aliviada', '😮‍💨', 'alegria', { boca: 'sorriso', sobr: -0.22, aberturaOlhos: 0.78, olhar: [0, -0.15] }),
+  item('timida', 'Tímida', '☺️', 'brincalhonas', { boca: 'sorriso', sobr: 0.1, olhar: [-0.55, -0.4], aberturaOlhos: 0.88 }),
+  item('envergonhada', 'Envergonhada', '🫣', 'brincalhonas', { boca: 'sorriso', sobr: 0.4, olhar: [0, -0.8], aberturaOlhos: 0.75 }),
+  item('cetica', 'Cética', '🤨', 'neutras', { boca: 'neutra', sobr: 0.45, sobrAssimetria: 0.8, olhar: [0.55, 0], aberturaOlhos: 0.85 }),
+  item('desconfiada', 'Desconfiada', '🧐', 'neutras', { boca: 'neutra', sobr: 0.72, sobrAssimetria: -0.8, olhar: [-0.7, -0.15] }),
+  item('concentrada', 'Concentrada', '🧐', 'neutras', { boca: 'neutra', sobr: -0.38, olhar: [0, 0], aberturaOlhos: 0.7 }),
+  item('determinada', 'Determinada', '😤', 'tensao', { boca: 'neutra', sobr: -0.7, sobrAng: -0.4, aberturaOlhos: 0.85 }),
+  item('impaciente', 'Impaciente', '🙄', 'tensao', { boca: 'neutra', sobr: -0.18, sobrAssimetria: 0.55, olhar: [0.8, 0] }),
+  item('irritada', 'Irritada', '😒', 'tensao', { boca: 'triste', sobr: -0.7, sobrAssimetria: 0.35, aberturaOlhos: 0.82 }),
+  item('furiosa', 'Furiosa', '🤬', 'tensao', { boca: 'grito', sobr: -1, sobrAng: 0.35, aberturaOlhos: 1.15 }),
+  item('nojo', 'Nojo', '🤢', 'tensao', { boca: 'biquinho', sobr: -0.2, sobrAssimetria: 0.7, olhar: [0.45, 0] }),
+  item('assustada', 'Assustada', '😧', 'surpresa', { boca: 'o', sobr: 0.9, aberturaOlhos: 1.25 }),
+  item('aterrorizada', 'Aterrorizada', '😱', 'surpresa', { boca: 'grito', sobr: 0.95, sobrAssimetria: 0.5, olhar: [0, -0.4], aberturaOlhos: 1.25 }),
+  item('chorando', 'Chorando', '😭', 'tristeza', { boca: 'triste', sobr: 0.7, sobrAssimetria: 0.3, olhar: [0, -0.85], aberturaOlhos: 0.88 }),
+  item('decepcionada', 'Decepcionada', '😞', 'tristeza', { boca: 'triste', sobr: 0.35, olhar: [0, -0.5], aberturaOlhos: 0.85 }),
+  item('melancolica', 'Melancólica', '😔', 'tristeza', { boca: 'triste', sobr: 0.1, olhar: [-0.4, -0.75], aberturaOlhos: 0.8 }),
+  item('entediada', 'Entediada', '🥱', 'cansaco', { boca: 'neutra', sobr: -0.1, olhar: [0.3, -0.8], aberturaOlhos: 0.55 }),
+  item('exausta', 'Exausta', '😩', 'cansaco', { boca: 'triste', sobr: -0.4, olhar: [0, -0.45], aberturaOlhos: 0.42 }),
+  item('bocejando', 'Bocejando', '🥱', 'cansaco', { boca: 'grito', sobr: 0.2, olhar: [0, -0.4], aberturaOlhos: 0.5 }),
+  item('piscadela', 'Piscadela', '😉', 'brincalhonas', { boca: 'sorriso', sobr: 0.18, piscar: 0, piscarLado: -1 }),
+  item('lingua', 'Língua de fora', '😛', 'brincalhonas', { boca: 'lingua', sobr: 0.3, olhar: [0.2, 0.1] }),
+  item('biquinho', 'Biquinho', '😗', 'brincalhonas', { boca: 'biquinho', sobr: 0.1, olhar: [0, 0.15] }),
+  item('mordendoLabio', 'Mordendo o lábio', '🤭', 'brincalhonas', { boca: 'sorriso', sobr: 0.15, olhar: [-0.3, 0], aberturaOlhos: 0.85 }),
+  item('sarcastica', 'Sarcástica', '😼', 'brincalhonas', { boca: 'sorrisoDentes', sobr: 0.25, sobrAssimetria: 0.85, olhar: [0.55, 0] }),
+  item('perplexa', 'Perplexa', '😵‍💫', 'surpresa', { boca: 'o', sobr: 0.8, sobrAssimetria: -0.4, olhar: [-0.3, 0.3], aberturaOlhos: 1.1 }),
+]);
+
+export const EXPRESSOES_POR_ID = Object.freeze(Object.fromEntries(EXPRESSOES_ROSTO.map(({ id, rosto }) => [id, rosto])));
+export const EXPRESSOES_NOVAS = Object.freeze(EXPRESSOES_ROSTO.slice(14));
