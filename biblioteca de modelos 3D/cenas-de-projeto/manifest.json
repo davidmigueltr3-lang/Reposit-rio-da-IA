@@ -1,0 +1,100 @@
+{
+  "tipo": "arquivos de referência, não módulos prontos para importar",
+  "copias": [
+    {
+      "arquivo": "astronomia/buraco-negro-3-completo/cena.js",
+      "origem": "projetos/buraco-negro-3-completo/cena.js"
+    },
+    {
+      "arquivo": "astronomia/buraco-negro-3-referencia/cena.js",
+      "origem": "projetos/buraco-negro-3-referencia/cena.js"
+    },
+    {
+      "arquivo": "astronomia/buraco-negro-3-referencia/correcao/cena.js",
+      "origem": "projetos/buraco-negro-3-referencia/correcao/cena.js"
+    },
+    {
+      "arquivo": "astronomia/buraco-negro-3-referencia/correcao/experimento-astros.js",
+      "origem": "projetos/buraco-negro-3-referencia/correcao/experimento-astros.js"
+    },
+    {
+      "arquivo": "astronomia/buraco-negro-envio/cena.js",
+      "origem": "projetos/buraco-negro-envio/cena.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-3d/cena.js",
+      "origem": "projetos/relogios-buraco-3d/cena.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-3d-v2/cena.js",
+      "origem": "projetos/relogios-buraco-3d-v2/cena.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-referencia/cena.js",
+      "origem": "projetos/relogios-buraco-referencia/cena.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-referencia/correcao/cena-sinais-narrativa.js",
+      "origem": "projetos/relogios-buraco-referencia/correcao/cena-sinais-narrativa.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-referencia/correcao/cena.js",
+      "origem": "projetos/relogios-buraco-referencia/correcao/cena.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-referencia/correcao/experimento-narrativo.js",
+      "origem": "projetos/relogios-buraco-referencia/correcao/experimento-narrativo.js"
+    },
+    {
+      "arquivo": "astronomia/relogios-buraco-referencia/correcao/experimento-personagens.js",
+      "origem": "projetos/relogios-buraco-referencia/correcao/experimento-personagens.js"
+    },
+    {
+      "arquivo": "astronomia/entrega-ia/cena.js",
+      "origem": "projetos/entrega-ia/cena.js"
+    },
+    {
+      "arquivo": "astronomia/entrega-ia/cena-plano.js",
+      "origem": "projetos/entrega-ia/cena-plano.js"
+    },
+    {
+      "arquivo": "astronomia/entrega-ia/cena-melhorada.js",
+      "origem": "projetos/entrega-ia/cena-melhorada.js"
+    },
+    {
+      "arquivo": "astronomia/entrega-ia/cena-completa.js",
+      "origem": "projetos/entrega-ia/cena-completa.js"
+    },
+    {
+      "arquivo": "aparelhos/panela-pressao/cena.js",
+      "origem": "projetos/panela-pressao/cena.js"
+    },
+    {
+      "arquivo": "aparelhos/panela-pressao/cena-completa.js",
+      "origem": "projetos/panela-pressao/cena-completa.js"
+    },
+    {
+      "arquivo": "arquitetura/casa-no-barranco/cena.mjs",
+      "origem": "projetos/casa-no-barranco/cena.mjs"
+    },
+    {
+      "arquivo": "revisao-videos-referencia/cena-corrigida.js",
+      "origem": "projetos/revisao-videos-referencia/cena-corrigida.js"
+    },
+    {
+      "arquivo": "curiosidades/placas-solares/app.mjs",
+      "origem": "projetos/curiosidades/placas-solares/app.mjs",
+      "arquivosAuxiliares": [
+        "curiosidades/placas-solares/sequencia.mjs"
+      ]
+    },
+    {
+      "arquivo": "curiosidades/percepcao-do-tempo/cena.html",
+      "origem": "projetos/percepcao-do-tempo/cena.html"
+    },
+    {
+      "arquivo": "curiosidades/percepcao-do-tempo/cena-completa.html",
+      "origem": "projetos/percepcao-do-tempo/cena-completa.html"
+    }
+  ]
+}

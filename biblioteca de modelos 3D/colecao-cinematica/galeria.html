@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Galeria · Coleção Cinemática 3D</title>
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js"}}</script>
+  <style>
+    :root{color-scheme:dark;--bg:#0d1827;--panel:#14243a;--panel2:#1a2c43;--ink:#f7f4ec;--muted:#b2c2c8;--line:#526372;--gold:#f2c66d;--cyan:#73d5e7;--green:#83b586}
+    *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:radial-gradient(ellipse at 52% 5%,#18364b 0%,var(--bg) 55%,#091321 100%);color:var(--ink);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    button,input{font:inherit}button{color:inherit}a{color:var(--cyan)}
+    .top{max-width:1480px;margin:0 auto;padding:28px 32px 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+    .eyebrow{color:var(--gold);font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(26px,4vw,42px);line-height:1.05;letter-spacing:-.035em;margin:6px 0 10px}
+    .lead{max-width:760px;color:var(--muted);margin:0;font-size:15px}
+    .count{flex:none;border:1px solid #79939a;border-radius:18px;padding:12px 16px;background:#112336;color:#e6f3f0;text-align:center;font-weight:800}
+    .count strong{display:block;color:var(--gold);font-size:25px;line-height:1}
+    .layout{max-width:1480px;margin:0 auto;padding:12px 32px 32px;display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.86fr);gap:18px;align-items:stretch}
+    .viewer,.side{border:1px solid #385063;border-radius:22px;background:linear-gradient(145deg,rgba(25,46,67,.96),rgba(12,26,43,.98));box-shadow:0 20px 52px rgba(0,0,0,.28);overflow:hidden}
+    .viewport{position:relative;min-height:min(72vh,760px);height:720px;background:radial-gradient(ellipse at 48% 35%,#26465a,#142b42 60%,#101b2d);overflow:hidden}
+    #scene{width:100%;height:100%;display:block}
+    .stage-top{position:absolute;left:18px;top:18px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+    .pill{border:1px solid #b7d3d4a1;border-radius:999px;background:#0d1b2bdb;padding:6px 10px;color:#e6f4ef;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;backdrop-filter:blur(8px)}
+    .viewer-hint{position:absolute;right:18px;top:18px;padding:7px 10px;border-radius:9px;color:#e6eeec;background:#091625bb;font-size:12px;pointer-events:none}
+    .viewer-controls{position:absolute;left:18px;right:18px;bottom:18px;display:flex;gap:8px;align-items:center;justify-content:space-between;pointer-events:none}
+    .viewer-controls>*{pointer-events:auto}
+    .control{border:1px solid #8aa1a7;border-radius:12px;background:#0c1929e8;padding:9px 12px;font-weight:750;cursor:pointer}
+    .control:hover,.chip:hover,.item:hover{border-color:var(--gold);background:#243a50}
+    .model-title-overlay{max-width:46%;padding:8px 12px;border:1px solid #7e9ba1;border-radius:13px;background:#0c1929e8;font-weight:800;text-align:center}
+    .side{padding:20px;display:flex;flex-direction:column;gap:15px;min-height:720px}
+    .side-head{display:flex;gap:12px;align-items:center;justify-content:space-between}
+    .side-head h2{font-size:20px;line-height:1.2;margin:0;letter-spacing:-.02em}
+    .category-tag{color:var(--gold);font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+    .desc{color:#d0dcdd;margin:0}
+    .facts{display:flex;flex-wrap:wrap;gap:7px}
+    .fact{border:1px solid #526b77;border-radius:999px;padding:5px 9px;color:#c5d8d9;font-size:12px}
+    .outline-toggle{align-self:flex-start;border-color:#75959b;background:#193344;color:#d9f5f0}
+    .features{margin:0;padding-left:18px;color:#cbd7d7;display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-size:13px}
+    .code-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px;font-weight:800;font-size:13px}
+    pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:11px 12px;border-radius:12px;background:#071321;border:1px solid #304456;color:#a7e1e7;font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+    .list-head{max-width:1480px;margin:4px auto 0;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .list-head h2{margin:0;font-size:18px}
+    #search{width:min(330px,48vw);border:1px solid #526b77;border-radius:12px;background:#12243a;color:var(--ink);padding:9px 12px;outline:none}
+    #search:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #73d5e722}
+    .filters{max-width:1480px;margin:12px auto;padding:0 32px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+    .chip{white-space:nowrap;border:1px solid #405666;border-radius:999px;background:#13243a;color:#d4e1e1;padding:7px 11px;font-size:12px;font-weight:760;cursor:pointer}
+    .chip[aria-pressed="true"]{border-color:var(--gold);background:#453a27;color:#fff2ce}
+    .grid{max-width:1480px;margin:0 auto;padding:4px 32px 48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:9px}
+    .item{min-height:68px;border:1px solid #334c60;border-radius:13px;background:#112239;color:#e6eeee;padding:10px 12px;text-align:left;cursor:pointer;transition:border-color .15s,background .15s;display:flex;flex-direction:column;justify-content:center;gap:3px}
+    .item[aria-current="true"]{border-color:var(--gold);background:linear-gradient(130deg,#443d2d,#1a3042);box-shadow:inset 3px 0 var(--gold)}
+    .item strong{font-size:13px;line-height:1.25}.item small{font-size:10px;color:#a8bdc4;letter-spacing:.07em;text-transform:uppercase}
+    .empty{grid-column:1/-1;color:var(--muted);border:1px dashed #526b77;border-radius:14px;padding:20px;text-align:center}
+    .footer{max-width:1480px;padding:0 32px 30px;margin:0 auto;color:#8ea2aa;font-size:12px}
+    @media(max-width:980px){.layout{grid-template-columns:1fr}.side{min-height:0}.viewport{height:62vh;min-height:420px}.top{align-items:flex-start}.layout,.top,.list-head,.filters,.grid,.footer{padding-left:18px;padding-right:18px}}
+    @media(max-width:560px){.top{padding-top:20px;flex-direction:column}.count{align-self:flex-start;display:flex;align-items:center;gap:10px}.count strong{display:inline;font-size:21px}.viewport{height:55vh;min-height:390px}.side{padding:16px}.viewer-hint{font-size:10px}.model-title-overlay{max-width:57%;font-size:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.item{min-height:74px;padding:9px}.features{grid-template-columns:1fr 1fr}.list-head h2{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div><div class="eyebrow">Biblioteca 3D · novas fábricas reutilizáveis</div><h1>Coleção Cinemática</h1><p class="lead">Cinquenta modelos procedurais independentes, com formas suavizadas, contorno alternável e detalhes estilizados para cidade, água e infraestrutura. Os edifícios usam cortes abertos para mostrar seus interiores. Arraste para orbitar; role para aproximar.</p></div>
+    <div class="count"><strong>50</strong> novos modelos distintos</div>
+  </header>
+  <main>
+    <section class="layout" aria-label="Visualizador de modelos">
+      <div class="viewer">
+        <div class="viewport" id="viewport">
+          <canvas id="scene" aria-label="Prévia 3D interativa do modelo selecionado"></canvas>
+          <div class="stage-top"><span class="pill" id="category">Coleção Cinemática</span><span class="pill" id="index">01 / 50</span></div>
+          <div class="viewer-hint">Órbita · zoom · arraste</div>
+          <div class="viewer-controls"><button class="control" id="reset" type="button" title="Recentrar câmera">Recentrar</button><div class="model-title-overlay" id="overlay-title">Escola comunitária</div><button class="control" id="pause" type="button" aria-pressed="false">Pausar animação</button></div>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="side-head"><div><div class="category-tag" id="detail-category">Arquitetura cívica</div><h2 id="name">Escola comunitária</h2></div></div>
+        <p class="desc" id="description"></p>
+        <div class="facts"><span class="fact" id="dimensions"></span><span class="fact" id="mesh-count"></span><span class="fact">malha procedural</span></div>
+        <button class="control outline-toggle" id="outline-toggle" type="button" aria-label="Alternar contorno das malhas" aria-pressed="true">Contorno: ligado</button>
+        <ul class="features" id="features"></ul>
+        <div class="code-head"><span>Uso programático</span><button class="control" id="copy" type="button">Copiar</button></div>
+        <pre id="snippet"></pre>
+        <p class="desc" style="font-size:12px">Dimensões e animações são ilustrativas. Não utilizar como modelo de engenharia, medição ou simulação validada.</p>
+      </aside>
+    </section>
+    <div class="list-head"><h2>Explorar a coleção</h2><input id="search" type="search" placeholder="Buscar modelo ou recurso…" autocomplete="off" aria-label="Buscar modelo"></div>
+    <nav class="filters" id="filters" aria-label="Filtrar por categoria"></nav>
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+  <footer class="footer">Modelos próprios do repositório · contornos opcionais · maquetes abertas e detalhadas para leitura visual, sem uso como projeto executivo · geometrias e paletas sem dependência de arquivos externos · instâncias criadas sob demanda.</footer>
+  <script type="module" src="/central-modelos/colecao-cinematica/galeria.mjs"></script>
+</body>
+</html>

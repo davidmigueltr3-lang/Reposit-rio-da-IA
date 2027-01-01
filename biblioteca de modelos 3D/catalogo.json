@@ -1,0 +1,269 @@
+{
+  "biblioteca": "Biblioteca de modelos 3D",
+  "pasta": "biblioteca de modelos 3D/",
+  "atualizado": "2026-12-14",
+  "politica": "Uma cópia central por asset compartilhado; os originais de produção em projetos/ permanecem intactos.",
+  "contagemReferencia": {
+    "entradasBaseReutilizaveis": 157,
+    "proceduraisOuAdaptadas": 153,
+    "malhasExternas": 4,
+    "cenasDeReferenciaNaoContadas": 23,
+    "criterio": "Conta fábricas/modelos-base e assets distintos; não conta variações de parâmetros nem duplicatas de formato/cópias de projeto."
+  },
+  "categorias": [
+    {
+      "id": "pessoas",
+      "titulo": "Pessoas e acessórios articulados",
+      "caminho": "pessoas/",
+      "origem": "projetos/pessoas-3d/",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarPessoa",
+        "criarRelogio",
+        "criarCorrente",
+        "criarContorno"
+      ],
+      "expressoesFaciais": 44,
+      "expressoesNovas": 30,
+      "licenca": "Vetor Vivo/LABS MIT; avisos preservados em pessoas/vetor_vivo/LICENSE"
+    },
+    {
+      "id": "passarinho",
+      "titulo": "Passarinho, casas e estruturas",
+      "caminho": "passarinho/",
+      "origem": "projetos/passarinho-eletricidade/",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarCasa",
+        "criarPassarinho",
+        "criarPoste",
+        "criarFio",
+        "criarMarcador",
+        "criarArvore",
+        "criarEstruturaMetalica",
+        "criarCasaUrbana",
+        "criarMaterialFolhagem",
+        "criarParticulasBrisa",
+        "criarFluxoIlustrativo"
+      ]
+    },
+    {
+      "id": "cidade",
+      "titulo": "Cidade, mobiliário e comércio imersivo",
+      "caminho": "cidade/",
+      "origem": "projetos/cidade-3d/",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarCeu",
+        "criarGrama",
+        "criarNuvem",
+        "criarRua",
+        "criarPredio",
+        "criarCarro",
+        "criarBanco",
+        "criarLuminaria",
+        "criarSemaforo",
+        "criarArvoreUrbana",
+        "criarLixeira",
+        "criarCafeteriaImersiva",
+        "criarApartamentoImersivo",
+        "criarFloriculturaImersiva",
+        "criarLivrariaImersiva",
+        "criarPadariaImersiva",
+        "criarFarmaciaImersiva",
+        "criarMercadoImersivo",
+        "criarBueiroImersivo",
+        "criarPersonagensDaCidade"
+      ]
+    },
+    {
+      "id": "raio-trovao",
+      "titulo": "Tempestade, raio e trovão",
+      "caminho": "raio-trovao/",
+      "origem": "projetos/raio-trovao/",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarCeuTempestade",
+        "criarNuvemTempestade",
+        "criarRaio",
+        "criarOndasSonoras",
+        "criarChuva",
+        "criarAbrigo",
+        "criarRelogio3D",
+        "criarPulsoLuz",
+        "criarArAquecido",
+        "criarReguaDistancia",
+        "criarOndasCanal"
+      ]
+    },
+    {
+      "id": "diversos",
+      "titulo": "Veículos e infraestrutura",
+      "caminho": "diversos/modelos.mjs",
+      "origem": "projetos/modelos-3d/modelos.mjs",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarNavio",
+        "criarRebocador",
+        "criarCarro",
+        "criarSegmentoTunel"
+      ]
+    },
+    {
+      "id": "narrativa",
+      "titulo": "Construção, hidráulica, telecomunicações e cenários",
+      "caminho": "narrativa/modelos/index.mjs",
+      "origem": "projetos/biblioteca-3d-narrativa/modelos/",
+      "formato": "Three.js procedural",
+      "quantidade": 31,
+      "licenca": "Código procedural deste repositório"
+    },
+    {
+      "id": "curiosidades",
+      "titulo": "Modelos de curiosidades científicas",
+      "caminho": "curiosidades/index.mjs",
+      "origem": "projetos/serie-curiosidades-3d/modelos/",
+      "formato": "Three.js procedural",
+      "quantidade": 6,
+      "fabricas": [
+        "criarJanelaAviao",
+        "criarAtmosferaEstrelas",
+        "criarColherTermica",
+        "criarLagartixaAderencia",
+        "criarGeloFlutua",
+        "criarPipocaEstoura"
+      ]
+    },
+    {
+      "id": "robotica",
+      "titulo": "Robô, sensores e diagramas",
+      "caminho": "robotica/",
+      "origem": "projetos/robo-militar/modelos/",
+      "formato": "Three.js procedural",
+      "fabricas": [
+        "criarRoboMilitar",
+        "criarCameraTermica",
+        "criarLidar",
+        "criarCorteSolo",
+        "criarObjetoMetalico",
+        "criarOndasSubsolo",
+        "criarAlvoTermico",
+        "criarFumaca",
+        "criarSalaLidar",
+        "criarMonitorTermico",
+        "criarDiagramaGpr",
+        "criarDiagramaLidar",
+        "criarEscalaTermicaDidatica"
+      ],
+      "limite": "Representações didáticas não operacionais, sem armas e sem engenharia real."
+    },
+    {
+      "id": "drenagem",
+      "titulo": "Diorama esquemático de drenagem pluvial",
+      "caminho": "drenagem/",
+      "origem": "projetos/chuva-no-bueiro/modelos/",
+      "formatos": [
+        ".blend",
+        ".glb",
+        ".py"
+      ],
+      "arquivos": [
+        "drenagem/drenagem-pluvial-esquematica.blend",
+        "drenagem/drenagem-pluvial-esquematica.glb",
+        "drenagem/criar_drenagem.py"
+      ],
+      "limite": "Modelo didático fora de escala; não representa a rede de Pitanga nem um destino universal."
+    },
+    {
+      "id": "colecao-cinematica",
+      "titulo": "Coleção Cinemática — 50 modelos procedurais distintos",
+      "caminho": "colecao-cinematica/index.mjs",
+      "galeria": "colecao-cinematica/galeria.html",
+      "origem": "biblioteca de modelos 3D/colecao-cinematica/",
+      "formato": "Three.js procedural estilizado; modelos nomeados e animáveis",
+      "quantidade": 50,
+      "familias": [
+        "edifícios cívicos",
+        "mobilidade urbana",
+        "equipamentos",
+        "hidráulica",
+        "infraestrutura verde",
+        "energia",
+        "ciência",
+        "obras",
+        "meteorologia",
+        "espaço público"
+      ],
+      "api": "criarModeloCinematico(THREE, id)",
+      "validacao": [
+        "50 IDs únicos",
+        "50 assinaturas geométricas distintas",
+        "50/50 construídos no navegador",
+        "testar.mjs",
+        "testar-galeria.mjs"
+      ],
+      "pesquisa": "colecao-cinematica/PESQUISA.md"
+    },
+    {
+      "id": "efeitos-cinematicos",
+      "titulo": "Efeitos procedurais de cena e síntese de áudio",
+      "caminho": "efeitos/cinematicos.mjs",
+      "demo": "projetos/laboratorio-efeitos-3d/",
+      "origem": "biblioteca de modelos 3D/efeitos/",
+      "formato": "Three.js / GLSL / Web Audio",
+      "fabricas": [
+        "criarOndaPropagacao",
+        "criarImpactoCinematico",
+        "criarNuvemParticulas",
+        "criarFeixeCinematico",
+        "criarShaderAmbiente",
+        "criarSombraSuave",
+        "criarKitEfeitosCinematicos",
+        "criarSonsSinteticos"
+      ],
+      "efeitosVisuaisNoLaboratorio": 4,
+      "roteiros": 10,
+      "contaComoModeloBase": false,
+      "limite": "Efeitos visuais e áudio sintético ilustrativos; não são medição, simulação física ou gravação real."
+    },
+    {
+      "id": "arquivos-de-malha",
+      "titulo": "GLB e OBJ prontos para carregar",
+      "caminho": "arquivos-glb/",
+      "origem": "projetos/robo-militar/modelos/arquivos-glb/ e outras cópias do repositório",
+      "formatos": [
+        ".glb",
+        ".obj"
+      ],
+      "arquivos": [
+        "arquivos-glb/heroi-canal38.glb",
+        "arquivos-glb/boxing-glove-jtoastie.glb",
+        "arquivos-glb/boxing-gloves-zsky.glb",
+        "arquivos-glb/skull-Low4K.obj"
+      ],
+      "licencas": "MIT (Canal 38), CC BY 3.0 (Poly Pizza), CC0 (OpenGameArt); ver CREDITOS.md."
+    },
+    {
+      "id": "cenas-embutidas",
+      "titulo": "Cenas de projeto com geometria embutida no código",
+      "caminho": "cenas-de-projeto/",
+      "origens": [
+        "projetos/buraco-negro-3-completo/",
+        "projetos/buraco-negro-3-referencia/",
+        "projetos/buraco-negro-envio/",
+        "projetos/relogios-buraco-3d/",
+        "projetos/relogios-buraco-3d-v2/",
+        "projetos/relogios-buraco-referencia/",
+        "projetos/entrega-ia/",
+        "projetos/panela-pressao/",
+        "projetos/casa-no-barranco/",
+        "projetos/revisao-videos-referencia/",
+        "projetos/curiosidades/placas-solares/",
+        "projetos/percepcao-do-tempo/"
+      ],
+      "formato": "Cópias de consulta de cenas completas; não são módulos independentes.",
+      "quantidade": 23,
+      "limite": "Para executar, use a fonte canônica e as dependências no projeto de origem; ver cenas-de-projeto/LEIA-ME.md."
+    }
+  ]
+}

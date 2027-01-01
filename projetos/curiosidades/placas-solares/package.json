@@ -1,0 +1,16 @@
+{
+  "name": "placas-solares-cinematico",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}

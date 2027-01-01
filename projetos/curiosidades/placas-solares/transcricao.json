@@ -1,0 +1,29 @@
+{
+  "fonte": "placas solares roteiro.mp3",
+  "idioma": "pt-BR",
+  "duracao_segundos": 79.725688,
+  "formato": "MP3 mono, 44,1 kHz",
+  "observacao": "Transcrição local Faster Whisper, preservando os tempos da fala. A menção pronunciada como “copéu” foi normalizada para o nome da distribuidora paranaense Copel. “Sol”, no segmento 69,42–69,68, completa a frase iniciada no segmento anterior e não é um corte de cena separado.",
+  "segmentos": [
+    { "start": 0.00, "end": 3.74, "text": "Como uma placa no telhado transforma a luz do Sol em eletricidade." },
+    { "start": 4.26, "end": 5.58, "text": "E para onde vai o que sobra?" },
+    { "start": 6.30, "end": 10.78, "text": "Cada painel reúne células fotovoltaicas, geralmente feitas de silício." },
+    { "start": 11.42, "end": 14.54, "text": "Os fótons da luz transferem energia para os elétrons." },
+    { "start": 15.16, "end": 18.90, "text": "Com energia suficiente, alguns elétrons se soltam dos átomos" },
+    { "start": 18.90, "end": 21.96, "text": "e deixam uma espécie de vaga chamada lacuna." },
+    { "start": 22.52, "end": 26.38, "text": "A junção de camadas diferentes cria um campo elétrico interno." },
+    { "start": 26.38, "end": 30.80, "text": "Esse campo separa as cargas e cria uma diferença de tensão." },
+    { "start": 31.34, "end": 35.64, "text": "Quando o circuito se fecha, os elétrons fluem. É corrente contínua." },
+    { "start": 36.26, "end": 42.52, "text": "Um inversor converte essa corrente em corrente alternada e sincroniza sua saída com a rede da distribuidora," },
+    { "start": 42.62, "end": 44.72, "text": "como a Copel, para alimentar a casa." },
+    { "start": 45.38, "end": 51.72, "text": "Se os painéis produzem mais do que a casa consome, o excedente é injetado na rede e registrado pelo medidor." },
+    { "start": 52.26, "end": 54.50, "text": "A compensação segue as regras vigentes." },
+    { "start": 54.50, "end": 59.20, "text": "À noite, ou quando os painéis geram pouco, a casa usa energia da rede." },
+    { "start": 59.74, "end": 63.08, "text": "O sistema on-grid permanece conectado à distribuidora." },
+    { "start": 63.52, "end": 69.42, "text": "Por isso, se a rede cai, o inversor on-grid tradicional desliga por segurança, mesmo com" },
+    { "start": 69.42, "end": 69.68, "text": "Sol." },
+    { "start": 70.18, "end": 74.04, "text": "Painéis solares sozinhos não garantem energia durante um apagão." },
+    { "start": 74.58, "end": 77.26, "text": "Agora você sabe para onde vai o excedente." },
+    { "start": 77.80, "end": 79.46, "text": "Que tecnologia quer ver por dentro?" }
+  ]
+}
